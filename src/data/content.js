@@ -63,13 +63,14 @@ export const UI_TEXT = {
     activitiesTitle: "Tourist <em>Activities</em> &amp; Experiences",
     activitiesLead: "Whether you have an hour on National Highway 6 or a slow afternoon in Chi Kraeng District, here is how to experience our hometown like a local.",
 
-    diningEyebrow: "RESTAURANT, COFFEE & BAKERY",
-    diningTitle: "Where Locals <em>Eat, Sip &amp; Gather</em>",
-    diningLead: "Stop by Gallery Coffee & Bakery near Chi Kraeng Roundabout or local coffee shops along National Highway 6.",
+    diningEyebrow: "CAFES, DINING & PHSAR KAMPONG KDEI SHOPS",
+    diningTitle: "Local <em>Cafes &amp; Market Shops</em>",
+    diningLead: "Stop by Gallery Coffee & Bakery near Chi Kraeng Roundabout or visit trusted family shops inside Phsar Kampong Kdei.",
     filterAll: "All Spots",
     filterRestaurant: "Restaurants",
     filterCoffee: "Coffee & Tea",
     filterBakery: "Bakery",
+    filterMarketShop: "Phsar Kampong Kdei",
     viewOnMap: "View on Map ↗",
 
     galleryEyebrow: "DISTRICT GALLERY",
@@ -165,13 +166,14 @@ export const UI_TEXT = {
     activitiesTitle: "<em>សកម្មភាព</em> និងបទពិសោធន៍គួរធ្វើ",
     activitiesLead: "មិនថាអ្នកមានពេល ១ ម៉ោងតាមផ្លូវជាតិលេខ៦ ឬពេលរសៀលដ៏ស្ងប់ស្ងាត់នៅស្រុកជីក្រែង នេះជាសកម្មភាពដែលភ្ញៀវទេសចរមិនគួររំលង។",
 
-    diningEyebrow: "ភោជនីយដ្ឋាន កាហ្វេ និងហាងនំប៉័ង",
-    diningTitle: "កន្លែង<em>ញ៉ាំអាហារ និងជួបជុំ</em>ពេញនិយម",
-    diningLead: "ឈប់សម្រាកនៅហ្គាឡឺរី កាហ្វេ ក្បែររង្វង់មូលជីក្រែង ឬហាងកាហ្វេតាមដងផ្លូវជាតិលេខ៦។",
+    diningEyebrow: "ហាងកាហ្វេ អាហារ និងហាងនៅផ្សារកំពង់ក្ដី",
+    diningTitle: "ហាងកាហ្វេ និង<em>ហាងល្បីៗក្នុងផ្សារកំពង់ក្ដី</em>",
+    diningLead: "ឈប់សម្រាកនៅហ្គាឡឺរី កាហ្វេ ក្បែររង្វង់មូលជីក្រែង ឬអញ្ជើញទស្សនាហាងលក់មាស-ប្លាទីនដ៏គួរឱ្យទុកចិត្តនៅផ្សារកំពង់ក្ដី។",
     filterAll: "ទាំងអស់",
     filterRestaurant: "ភោជនីយដ្ឋាន",
     filterCoffee: "កាហ្វេ និងតែ",
     filterBakery: "ហាងនំប៉័ង",
+    filterMarketShop: "ផ្សារកំពង់ក្ដី",
     viewOnMap: "មើលលើផែនទី ↗",
 
     galleryEyebrow: "បណ្ដុំរូបភាពស្រុកជីក្រែង",
@@ -271,23 +273,23 @@ export const PLACES = [
     thumb: "https://commons.wikimedia.org/wiki/Special:FilePath/Market_in_Cambodia.jpg?width=640",
     mapPin: "market",
     en: {
-      kicker: "Local Life",
-      tileTitle: "Morning Market",
-      tag: "Provincial Hub • National Road 6",
+      kicker: "Local Market",
+      tileTitle: "Phsar Kampong Kdei",
+      tag: "Central Market • National Road 6",
       sub: "ផ្សារកំពង់ក្ដី",
-      title: "Kampong Kdei Morning Market",
-      desc: "A lively rural hub where farmers and fishermen bring fresh river fish, tropical mangoes, and prahok, while sizzling woks serve steaming Num Banh Chok, Bai Sach Chrouk, and golden fried bananas.",
-      bestTime: "6:00–9:30 AM",
+      title: "Phsar Kampong Kdei (Kampong Kdei Market)",
+      desc: "The bustling heart of Chi Kraeng District commerce. Alongside fresh river fish, tropical produce, and morning Num Banh Chok stalls, Phsar Kampong Kdei is home to trusted family jewelry shops like Cheang Voeun Leang Sy Gold & Platinum.",
+      bestTime: "6:00 AM – 5:00 PM",
       entry: "Open daily"
     },
     km: {
-      kicker: "ជីវភាពអ្នកភូមិ",
+      kicker: "ផ្សារប្រចាំស្រុក",
       tileTitle: "ផ្សារកំពង់ក្ដី",
-      tag: "ផ្សារប្រចាំតំបន់ • ផ្លូវជាតិលេខ៦",
-      sub: "Kampong Kdei Market",
-      title: "ផ្សារព្រឹកកំពង់ក្ដី",
-      desc: "ជាទីផ្សារជនបទដ៏មមាញឹកដែលកសិករ និងអ្នកនេសាទយកត្រីស្ទឹងស្រស់ ផ្លែឈើតាមរដូវ និងប្រហុកមកលក់ រួមទាំងមាននំបញ្ចុក បាយសាច់ជ្រូក និងចេកចៀនក្ដៅៗឈ្ងុយឆ្ងាញ់។",
-      bestTime: "៦:០០–៩:៣០ ព្រឹក",
+      tag: "ផ្សារកណ្ដាលស្រុក • ផ្លូវជាតិលេខ៦",
+      sub: "Phsar Kampong Kdei",
+      title: "ផ្សារកំពង់ក្ដី",
+      desc: "ជាមជ្ឈមណ្ឌលពាណិជ្ជកម្មដ៏មមាញឹកនៃស្រុកជីក្រែង។ ក្រៅពីត្រីស្ទឹងស្រស់ ផ្លែឈើ និងម្ហូបពេលព្រឹក ផ្សារកំពង់ក្ដីក៏មានហាងទិញលក់មាស-ប្លាទីនដ៏ល្បីដូចជា ជាងវឿន លាងស៊ី ផងដែរ។",
+      bestTime: "៦:០០ ព្រឹក – ៥:០០ ល្ងាច",
       entry: "បើករៀងរាល់ថ្ងៃ"
     }
   },
@@ -429,6 +431,31 @@ export const ACTIVITIES = [
 ];
 
 export const DINING_SPOTS = [
+  {
+    id: "cheang-voeun-gold",
+    featured: true,
+    categories: ["market"],
+    mapPin: "market",
+    photo: "assets/cheang-voeun-banner.jpg",
+    logo: "assets/cheang-voeun-logo.jpg",
+    phones: ["092 4444 93", "068 25 25 36"],
+    en: {
+      type: "Phsar Kampong Kdei • Gold & Platinum",
+      name: "Cheang Voeun Leang Sy Jewelry",
+      price: "Gold & Platinum",
+      location: "Phsar Kampong Kdei (Kampong Kdei Market), Siem Reap",
+      desc: "Trusted family gold and platinum jewelry shop right inside Phsar Kampong Kdei — buying and selling fine Khmer gold necklaces, earrings, rings, and platinum jewelry with honest craftsmanship.",
+      hours: "Open Daily • Phsar Kampong Kdei"
+    },
+    km: {
+      type: "ផ្សារកំពង់ក្ដី • ទិញលក់មាស-ប្លាទីន",
+      name: "ជាងវឿន លាងស៊ី លក់មាស-ប្លាទីន ផ្សារកំពង់ក្ដី",
+      price: "មាស & ប្លាទីន",
+      location: "ទីតាំង ផ្សារកំពង់ក្ដី ខេត្តសៀមរាប",
+      desc: "ហាងទិញលក់មាស និងប្លាទីនដ៏គួរឱ្យទុកចិត្តនៅក្នុងផ្សារកំពង់ក្ដី — មានខ្សែក ក្រវិល ចិញ្ចៀន និងគ្រឿងអលង្ការមាស-ប្លាទីនម៉ូតស្អាតៗ គុណភាពល្អ និងតម្លៃសមរម្យ។",
+      hours: "បើករៀងរាល់ថ្ងៃ • ផ្សារកំពង់ក្ដី"
+    }
+  },
   {
     id: "gallery-coffee-bakery",
     featured: true,
@@ -683,11 +710,11 @@ export const MAP_PINS = {
     external: "https://www.google.com/maps/search/?api=1&query=Coffee+Time+by+Dara+Kampong+Kdei+Cambodia"
   },
   market: {
-    tabEn: "Market",
+    tabEn: "Phsar Kampong Kdei",
     tabKm: "ផ្សារកំពង់ក្ដី",
-    labelEn: "Kampong Kdei Market (NR6)",
-    labelKm: "ផ្សារកំពង់ក្ដី (ផ្លូវជាតិលេខ៦)",
-    coords: "13.12750° N, 104.34350° E • Chi Kraeng District",
+    labelEn: "Phsar Kampong Kdei • Cheang Voeun Leang Sy Gold & Market",
+    labelKm: "ផ្សារកំពង់ក្ដី • ជាងវឿន លាងស៊ី លក់មាស-ប្លាទីន",
+    coords: "13.12750° N, 104.34350° E • Tel: 092 4444 93 / 068 25 25 36",
     embed: "https://maps.google.com/maps?q=Kampong+Kdei+Market,+Siem+Reap,+Cambodia&t=&z=16&ie=UTF8&iwloc=&output=embed",
     external: "https://www.google.com/maps/search/?api=1&query=Kampong+Kdei+Market+Siem+Reap+Cambodia"
   },

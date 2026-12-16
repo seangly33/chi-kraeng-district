@@ -531,10 +531,10 @@ html[lang="km"] .hero-title em {
   font-weight: 600;
 }
 
-/* 4. RESTAURANTS, COFFEE & BAKERY */
+/* 4. RESTAURANTS, COFFEE & PHSAR KAMPONG KDEI SHOPS */
 .dining-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 22px;
 }
 
@@ -596,11 +596,11 @@ html[lang="km"] .hero-title em {
 }
 
 .dining-card.is-featured {
-  grid-column: span 2;
+  grid-column: span 1;
 }
 
 .dining-card.is-featured .dining-media {
-  aspect-ratio: 21 / 9;
+  aspect-ratio: 16 / 7;
 }
 
 .dining-head-wrap {
