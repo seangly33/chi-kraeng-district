@@ -41,7 +41,7 @@
 .hero-inner {
   position: relative;
   z-index: 2;
-  padding: 72px 0 64px;
+  padding-block: 72px 64px;
   color: var(--color-surface);
 }
 
@@ -479,8 +479,7 @@ html[lang="km"] .hero-title em {
 
 .bento-tile.is-active {
   opacity: 1;
-  transform: translateX(-4px);
-  box-shadow: 0 14px 30px rgba(47, 93, 62, 0.26);
+  box-shadow: 0 14px 30px rgba(47, 93, 62, 0.32), inset 0 0 0 2px rgba(214, 240, 204, 0.72);
 }
 
 .bento-tile img {
@@ -972,6 +971,24 @@ html[lang="km"] .hero-title em {
   background: var(--color-surface-tint);
 }
 
+.map-toolbar .filter-bar {
+  display: flex;
+  justify-content: flex-start;
+  padding: 0;
+  background: transparent;
+}
+
+.map-toolbar .filter-btn {
+  background: rgba(255, 255, 255, 0.78);
+  padding: 7px 13px;
+  font-size: 0.81rem;
+}
+
+.map-toolbar .filter-btn.is-active {
+  background: var(--color-primary);
+  color: var(--color-surface);
+}
+
 .map-frame-wrap {
   position: relative;
   min-height: 390px;
@@ -1175,7 +1192,24 @@ html[lang="km"] .hero-title em {
 
 @media (max-width: 680px) {
   .hero-inner {
-    padding: 48px 0 44px;
+    padding-block: 48px 44px;
+  }
+
+  .filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+  }
+
+  .map-toolbar .filter-bar {
+    justify-content: flex-start;
+  }
+
+  .filter-btn {
+    min-height: 44px;
+    padding: 8px 13px;
+    font-size: 0.82rem;
   }
 
   .hero-stats {
