@@ -16,11 +16,22 @@ html {
 body {
   margin: 0;
   font-family: var(--font-sans);
-  background: var(--color-bg);
+  background-color: var(--color-bg);
+  background-image:
+    linear-gradient(180deg, rgba(250, 248, 244, 0.88) 0%, rgba(244, 240, 232, 0.9) 55%, rgba(250, 248, 244, 0.92) 100%),
+    url("https://commons.wikimedia.org/wiki/Special:FilePath/Cambodia%27s_rice_fields.jpg?width=1600");
+  background-size: cover;
+  background-position: center top;
   color: var(--color-ink);
   line-height: 1.6;
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
+}
+
+@media (min-width: 1024px) {
+  body {
+    background-attachment: fixed;
+  }
 }
 
 html[lang="km"] body {
