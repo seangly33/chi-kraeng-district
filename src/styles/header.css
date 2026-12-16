@@ -5,10 +5,10 @@
 /* Top Utility Bar */
 .top-utility-bar {
   background: var(--color-primary-hover);
-  color: rgba(255, 255, 255, 0.88);
-  font-size: 0.74rem;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 0.8rem;
   font-weight: 500;
-  padding: 6px 0;
+  padding: 7px 0;
 }
 
 .top-utility-inner {
