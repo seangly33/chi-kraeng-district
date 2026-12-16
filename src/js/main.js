@@ -123,6 +123,17 @@ function initInteractions() {
       if (!tile) return;
       state.activePlaceId = tile.dataset.place;
       renderPlaces(state);
+
+      // On mobile/tablet, ensure the updated featured card is smoothly visible below the sticky header
+      if (window.innerWidth <= 1024) {
+        const featured = document.querySelector(".bento-featured");
+        if (featured) {
+          const rect = featured.getBoundingClientRect();
+          if (rect.top < 72 || rect.bottom > window.innerHeight) {
+            featured.scrollIntoView({ behavior: "smooth", block: "nearest" });
+          }
+        }
+      }
     });
   }
 

@@ -355,6 +355,7 @@ html[lang="km"] .hero-title em {
   align-items: flex-end;
   background: #1d2b22;
   box-shadow: var(--shadow-lg);
+  scroll-margin-top: 80px;
 }
 
 .bento-featured img {
@@ -1280,41 +1281,64 @@ html[lang="km"] .hero-title em {
     font-size: 0.82rem;
   }
 
+  .bento-showcase {
+    gap: 12px;
+  }
+
+  /* Place selector ABOVE the featured card on phone so tapping never requires scrolling up */
+  .bento-stack {
+    order: -1;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: auto;
+    gap: 8px;
+  }
+
+  .bento-tile {
+    min-height: 54px;
+    border-radius: var(--radius-sm);
+  }
+
+  .tile-kicker {
+    display: none;
+  }
+
+  .tile-text {
+    padding: 8px 12px;
+    justify-content: center;
+  }
+
+  .tile-text h4 {
+    font-size: 0.86rem;
+    line-height: 1.25;
+  }
+
   .bento-featured {
-    min-height: 390px;
+    min-height: 330px;
+    scroll-margin-top: 74px;
   }
 
   .bento-featured-content {
-    padding: 20px 18px;
+    padding: 18px 16px;
+  }
+
+  .bento-featured-content h3 {
+    font-size: 1.32rem;
+    margin-bottom: 6px;
+  }
+
+  .bento-featured-content p {
+    font-size: 0.87rem;
+    margin-bottom: 14px;
   }
 
   .bento-footer {
     flex-direction: column;
     align-items: stretch;
-    gap: 12px;
+    gap: 10px;
   }
 
   .bento-footer .btn {
     width: 100%;
-  }
-
-  /* Keep 2-column compact photo tiles on phone for easy thumb switching */
-  .bento-stack {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    grid-template-rows: auto;
-    gap: 10px;
-  }
-
-  .bento-tile {
-    min-height: 96px;
-  }
-
-  .tile-text {
-    padding: 10px 12px;
-  }
-
-  .tile-text h4 {
-    font-size: 0.94rem;
   }
 
   .story-chapters,
