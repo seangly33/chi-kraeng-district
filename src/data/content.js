@@ -79,7 +79,7 @@ export const UI_TEXT = {
 
     foodEyebrow: "WHAT YOU MUST TRY",
     foodTitle: "Authentic Flavors of <em>Chi Kraeng</em>",
-    foodLead: "Do not leave Chi Kraeng District without tasting smoky bamboo sticky rice, fresh morning noodles, and sizzling local snacks.",
+    foodLead: "Do not leave Chi Kraeng District without tasting fresh morning noodles, crispy Banh Chev, and sizzling grilled fish.",
     foodFilterAll: "All Flavors",
     foodFilterSnacks: "Roadside Snacks",
     foodFilterBowls: "Morning Bowls",
@@ -182,7 +182,7 @@ export const UI_TEXT = {
 
     foodEyebrow: "ម្ហូបដែលអ្នកត្រូវតែសាក",
     foodTitle: "រសជាតិដើមនៃ<em>ស្រុកជីក្រែង</em>",
-    foodLead: "មកដល់ស្រុកជីក្រែង កុំភ្លេចភ្លក្សក្រឡានដុតឈ្ងុយៗ នំបញ្ចុកស្រុកស្រែ និងបង្អែមតាមផ្លូវ។",
+    foodLead: "មកដល់ស្រុកជីក្រែង កុំភ្លេចភ្លក្សនំបញ្ចុកស្រុកស្រែ បាញ់ឆែវស្រួយៗ និងត្រីអាំងឈ្ងុយឆ្ងាញ់។",
     foodFilterAll: "ម្ហូបទាំងអស់",
     foodFilterSnacks: "នំតាមផ្លូវ",
     foodFilterBowls: "អាហារពេលព្រឹក",
@@ -382,11 +382,11 @@ export const ACTIVITIES = [
     durationKm: "១ ម៉ោង • ៦:៣០–៩:០០ ព្រឹក",
     en: {
       title: "Morning Market Tasting Walk",
-      desc: "Join villagers at Kampong Kdei Market for steaming Num Banh Chok, smoky Bai Sach Chrouk, crispy sesame fried bananas, and warm bamboo-roasted Kralan."
+      desc: "Join villagers at Kampong Kdei Market for steaming Num Banh Chok, smoky Bai Sach Chrouk, crispy sesame fried bananas, and freshly made Banh Chev."
     },
     km: {
       title: "ដើរភ្លក្សអាហារពេលព្រឹកនៅផ្សារកំពង់ក្ដី",
-      desc: "ចូលរួមជាមួយអ្នកភូមិនៅផ្សារកំពង់ក្ដី ភ្លក្សនំបញ្ចុកសម្លខ្មែរ បាយសាច់ជ្រូកអាំង ចេកចៀនល្ង និងក្រឡានដុតក្ដៅៗ។"
+      desc: "ចូលរួមជាមួយអ្នកភូមិនៅផ្សារកំពង់ក្ដី ភ្លក្សនំបញ្ចុកសម្លខ្មែរ បាយសាច់ជ្រូកអាំង ចេកចៀនល្ង និងបាញ់ឆែវស្រួយៗ។"
     }
   },
   {
@@ -480,29 +480,6 @@ export const DINING_SPOTS = [
       desc: "ហាងកាហ្វេ នំប៉័ង និងអាហារដ៏ពេញនិយមនៅកំពង់ក្ដី — មានកាហ្វេឡាតេ តែបៃតងម៉ាតឆា តែផ្លែឈើ ភីហ្សា បឺហ្គឺ មីហឹរ ស៊ុប បុកល្ហុងគ្រឿងសមុទ្រ និងបាយឆាដ៏ឈ្ងុយឆ្ងាញ់។",
       hours: "បើករៀងរាល់ថ្ងៃ • អ្នកតាមដាន 4.7K"
     }
-  },
-  {
-    id: "coffee-time",
-    featured: false,
-    categories: ["coffee"],
-    mapPin: "coffee",
-    photo: "https://commons.wikimedia.org/wiki/Special:FilePath/A_cup_of_cappuccino_at_Miettes_Bakery,_Graceville,_Queensland,_2023.jpg?width=800",
-    en: {
-      type: "Coffee Shop",
-      name: "Coffee Time by Dara",
-      price: "$1.50–$3",
-      location: "National Highway 6, Kampong Kdei",
-      desc: "A popular local stop for creamy Khmer iced milk coffee (Kafe Tuk Dos Ko), espresso lattes, and iced matcha — ideal for resting before exploring the ancient bridge.",
-      hours: "6:30 AM – 6:30 PM"
-    },
-    km: {
-      type: "ហាងកាហ្វេ",
-      name: "កាហ្វេថាម បាយ តារា",
-      price: "៦,០០០–១២,០០០៛",
-      location: "ផ្លូវជាតិលេខ៦ កំពង់ក្ដី",
-      desc: "ហាងកាហ្វេដ៏ពេញនិយមនៅកំពង់ក្ដី មានកាហ្វេទឹកដោះគោទឹកកក ឡាតេ និងតែបៃតងត្រជាក់ៗ ល្អសម្រាប់សម្រាកមុនចូលទស្សនាស្ពានបុរាណ។",
-      hours: "៦:៣០ ព្រឹក – ៦:៣០ ល្ងាច"
-    }
   }
 ];
 
@@ -530,13 +507,6 @@ export const GALLERY_ITEMS = [
   },
   {
     wide: false,
-    src: "https://commons.wikimedia.org/wiki/Special:FilePath/Roadside_kralan_vendor,_Siem_Reap_Province,_2018_(02).jpg?width=1200",
-    thumb: "https://commons.wikimedia.org/wiki/Special:FilePath/Roadside_kralan_vendor,_Siem_Reap_Province,_2018_(02).jpg?width=640",
-    en: { title: "Roadside Kralan Bamboo Rice", loc: "National Highway 6 • Siem Reap" },
-    km: { title: "ក្រឡានដុតតាមដងផ្លូវជាតិ", loc: "ផ្លូវជាតិលេខ៦ • ខេត្តសៀមរាប" }
-  },
-  {
-    wide: false,
     src: "https://commons.wikimedia.org/wiki/Special:FilePath/Phnom_Krom_Pagoda.jpg?width=1200",
     thumb: "https://commons.wikimedia.org/wiki/Special:FilePath/Phnom_Krom_Pagoda.jpg?width=640",
     en: { title: "Golden Pagoda Rooflines", loc: "Siem Reap Buddhist Heritage" },
@@ -560,26 +530,6 @@ export const GALLERY_ITEMS = [
 
 export const MUST_TRY_FOODS = [
   {
-    category: "snacks",
-    photo: "https://commons.wikimedia.org/wiki/Special:FilePath/Roadside_kralan_vendor,_Siem_Reap_Province,_2018_(02).jpg?width=800",
-    en: {
-      badge: "Must-Try Snack",
-      name: "Kralan",
-      sub: "ក្រឡាន",
-      desc: "Sticky rice, black beans, and coconut cream stuffed inside fresh bamboo tubes and slow-roasted over glowing charcoal.",
-      where: "Roadside stalls near bridge",
-      time: "All day"
-    },
-    km: {
-      badge: "នំត្រូវតែសាក",
-      name: "ក្រឡាន",
-      sub: "Kralan",
-      desc: "អង្ករដំណើប សណ្ដែកខ្មៅ និងខ្ទិះដូង ញាត់ក្នុងបំពង់ឫស្សី រួចដុតលើធ្យូងក្ដៅៗរហូតដល់ឈ្ងុយឆ្ងាញ់។",
-      where: "តូបតាមផ្លូវក្បែរស្ពាន",
-      time: "ពេញមួយថ្ងៃ"
-    }
-  },
-  {
     category: "bowls",
     photo: "https://commons.wikimedia.org/wiki/Special:FilePath/Num_Banh_Chok.jpg?width=800",
     en: {
@@ -587,7 +537,7 @@ export const MUST_TRY_FOODS = [
       name: "Num Banh Chok",
       sub: "នំបញ្ចុក",
       desc: "Hand-made fermented rice noodles topped with fragrant lemongrass-fish kroeung gravy, banana blossom, and crisp village herbs.",
-      where: "Kampong Kdei Market",
+      where: "Phsar Kampong Kdei",
       time: "6:00–10:00 AM"
     },
     km: {
@@ -624,16 +574,16 @@ export const MUST_TRY_FOODS = [
     tone: "tone-sage",
     en: {
       kicker: "River Specialty",
-      name: "Grilled Chi Kraeng Fish",
-      sub: "ត្រីអាំងក្រឿង",
-      desc: "Whole freshwater catfish from local waterways stuffed with aromatic lemongrass kroeung, charcoal-grilled with green mango salad.",
+      name: "Fish Grilled",
+      sub: "ត្រីអាំង",
+      desc: "Freshwater fish from Chi Kraeng waterways stuffed with aromatic lemongrass kroeung, charcoal-grilled and served with tangy green mango salad.",
       where: "Market & riverside",
       time: "Lunch & Dinner"
     },
     km: {
       kicker: "ម្ហូបប្រចាំស្ទឹង",
-      name: "ត្រីស្ទឹងអាំងក្រឿង",
-      sub: "Grilled River Fish",
+      name: "ត្រីអាំង",
+      sub: "Fish Grilled",
       desc: "ត្រីទឹកសាបស្រស់ពីស្ទឹងជីក្រែង ញាត់គ្រឿងស្លឹកគ្រៃ អាំងលើធ្យូងក្ដៅៗ ញ៉ាំជាមួយទឹកត្រីស្វាយខ្ចី។",
       where: "ផ្សារ និងមាត់ស្ទឹង",
       time: "ថ្ងៃត្រង់ និងល្ងាច"
@@ -663,18 +613,18 @@ export const MUST_TRY_FOODS = [
     category: "river",
     tone: "tone-clay",
     en: {
-      kicker: "Savory Market Bites",
-      name: "Banh Chev & Nom Kachay",
-      sub: "បាញ់ឆែវ & នំគូឆាយ",
-      desc: "Turmeric-crisp Khmer crepes stuffed with prawns and bean sprouts alongside pan-fried garlic-chive cakes with sweet-tangy sauce.",
+      kicker: "Savory Market Favorite",
+      name: "Banh Chev",
+      sub: "បាញ់ឆែវ",
+      desc: "Turmeric-crisp Khmer savory crepe stuffed with prawns, minced pork, and bean sprouts, wrapped in fresh herbs with sweet-tangy dipping sauce.",
       where: "Open-air eateries",
       time: "Afternoon & Evening"
     },
     km: {
       kicker: "អាហារសម្រន់ឆ្ងាញ់",
-      name: "បាញ់ឆែវ និងនំគូឆាយ",
-      sub: "Banh Chev & Chive Cakes",
-      desc: "បាញ់ឆែវសំបកស្រួយលឿងស្អាត និងនំគូឆាយចៀនឈ្ងុយ ញ៉ាំផ្ទាប់បន្លែស្រស់ និងទឹកត្រីផ្អែមជូរហឹរ។",
+      name: "បាញ់ឆែវ",
+      sub: "Banh Chev",
+      desc: "បាញ់ឆែវសំបកស្រួយលឿងស្អាត ញ៉ាំផ្ទាប់បន្លែស្រស់ និងទឹកត្រីផ្អែមជូរហឹរ។",
       where: "ហាងក្បែរផ្សារកំពង់ក្ដី",
       time: "រសៀល និងល្ងាច"
     }
@@ -699,15 +649,6 @@ export const MAP_PINS = {
     coords: "200m West of Chi Kraeng Roundabout • Tel: 099 98 59 59 / 060 98 98 79",
     embed: "https://maps.google.com/maps?q=Gallery+Coffee+%26+Bakery+Kampong+Kdei+Chi+Kraeng+Siem+Reap+Cambodia&t=&z=16&ie=UTF8&iwloc=&output=embed",
     external: "https://www.google.com/maps/search/?api=1&query=Gallery+Coffee+%26+Bakery+Kampong+Kdei+Siem+Reap+Cambodia"
-  },
-  coffee: {
-    tabEn: "Coffee Time",
-    tabKm: "កាហ្វេថាម",
-    labelEn: "Coffee Time by Dara",
-    labelKm: "កាហ្វេថាម បាយ តារា",
-    coords: "National Highway 6 • Kampong Kdei Town",
-    embed: "https://maps.google.com/maps?q=Coffee+Time+by+Dara+Kampong+Kdei+Cambodia&t=&z=16&ie=UTF8&iwloc=&output=embed",
-    external: "https://www.google.com/maps/search/?api=1&query=Coffee+Time+by+Dara+Kampong+Kdei+Cambodia"
   },
   market: {
     tabEn: "Phsar Kampong Kdei",
