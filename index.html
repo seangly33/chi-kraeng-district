@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kampong Kdei — Hometown Guide in Siem Reap, Cambodia</title>
+  <meta name="description" content="Explore Kampong Kdei Village (ភូមិកំពង់ក្ដី) in Chi Kraeng District, Siem Reap — Spean Praptos ancient bridge, local restaurants, coffee shops, bakeries, photo gallery, must-try Khmer food, and a live Google Map." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Kantumruy+Pro:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="src/styles/tokens.css" />
+  <link rel="stylesheet" href="src/styles/base.css" />
+  <link rel="stylesheet" href="src/styles/header.css" />
+  <link rel="stylesheet" href="src/styles/sections.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="skipLink">Skip to main content</a>
+
+  <!-- Top Location Announcement Bar -->
+  <div class="top-utility-bar">
+    <div class="container top-utility-inner">
+      <span class="top-utility-loc" data-i18n="topBarLoc">Chi Kraeng District, Siem Reap Province • National Highway 6</span>
+      <span class="top-utility-info" data-i18n="topBarInfo">60 km Southeast of Siem Reap • Free Entry to Spean Praptos</span>
+    </div>
+  </div>
+
+  <!-- Full-Width Architectural Sticky Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Kampong Kdei Home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 36 36" width="26" height="26" fill="none">
+            <path d="M5 24.5C9 17.5 13 14.5 18 14.5C23 14.5 27 17.5 31 24.5" stroke="#FAF8F4" stroke-width="2.4" stroke-linecap="round" />
+            <path d="M10 24.5C12.5 20.4 15.2 18.6 18 18.6C20.8 18.6 23.5 20.4 26 24.5" stroke="#B6DFAD" stroke-width="2" stroke-linecap="round" />
+            <circle cx="18" cy="10" r="2.2" fill="#F5E6D3" />
+          </svg>
+        </span>
+        <span class="brand-labels">
+          <span class="brand-name" data-i18n="brandName">Kampong Kdei</span>
+          <span class="brand-sub" data-i18n="brandSub">ភូមិកំពង់ក្ដី • Siem Reap</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <a href="#home" data-i18n="navHome">Home</a>
+        <a href="#places" data-i18n="navPlaces">Places</a>
+        <a href="#dining" data-i18n="navDining">Eat &amp; Coffee</a>
+        <a href="#visit-map" data-i18n="navMap">Map</a>
+      </nav>
+
+      <div class="header-utils">
+        <div class="lang-switch" role="group" aria-label="Language Switcher">
+          <button type="button" class="lang-btn is-active" data-lang-btn="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang-btn="km" aria-pressed="false" lang="km">ខ្មែរ</button>
+        </div>
+        <a href="#visit-map" class="btn btn-primary btn-sm header-cta-desktop" data-i18n="ctaVisit">Visit Map</a>
+        <button type="button" class="menu-toggle" id="menuToggleBtn" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Open menu">
+          <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Slide-Over Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop" aria-hidden="true"></div>
+  <aside class="mobile-drawer" id="mobileDrawer" aria-label="Mobile Navigation">
+    <div class="drawer-head">
+      <span class="brand-name" data-i18n="brandName">Kampong Kdei</span>
+      <button type="button" class="drawer-close" id="drawerCloseBtn" aria-label="Close menu">&times;</button>
+    </div>
+    <nav class="drawer-links">
+      <a href="#home" data-i18n="navHome">Home</a>
+      <a href="#places" data-i18n="navPlaces">Places</a>
+      <a href="#dining" data-i18n="navDining">Eat &amp; Coffee</a>
+      <a href="#visit-map" data-i18n="navMap">Map</a>
+    </nav>
+    <div class="drawer-footer">
+      <div class="lang-switch" role="group" aria-label="Mobile Language Switcher">
+        <button type="button" class="lang-btn is-active" data-lang-btn="en" aria-pressed="true">English</button>
+        <button type="button" class="lang-btn" data-lang-btn="km" aria-pressed="false" lang="km">ភាសាខ្មែរ</button>
+      </div>
+      <a href="#visit-map" class="btn btn-primary" data-i18n="ctaVisit">Visit Map</a>
+    </div>
+  </aside>
+
+  <main id="main-content">
+    <!-- 1. FULL-BLEED HERO -->
+    <section class="hero" id="home" aria-labelledby="hero-heading">
+      <div class="hero-bg">
+        <img
+          src="https://commons.wikimedia.org/wiki/Special:FilePath/Spean_Praptos_ancient_bridge_in_Cambodia_Kampong_Kdei.jpg?width=1600"
+          alt="Spean Praptos 12th-century stone bridge in Kampong Kdei, Siem Reap"
+          width="1600"
+          height="900"
+          fetchpriority="high"
+        />
+        <div class="hero-scrim" aria-hidden="true"></div>
+      </div>
+
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <span class="hero-badge">
+            <span class="hero-badge-dot" aria-hidden="true"></span>
+            <span data-i18n="heroBadge">Chi Kraeng District • Siem Reap Province, Cambodia</span>
+          </span>
+          <h1 id="hero-heading" class="hero-title" data-i18n-html="heroTitle">
+            Where Ancient <em>Stone</em><br />Meets Warm <em>Village</em> Life
+          </h1>
+          <p class="hero-subtitle" data-i18n="heroSubtitle">
+            Welcome to my hometown, Kampong Kdei — home to the 12th-century Spean Praptos stone bridge, roadside iced coffee stops, warm morning bakeries, and timeless Khmer countryside.
+          </p>
+          <div class="hero-actions">
+            <a href="#places" class="btn btn-primary" data-i18n="heroCtaExplore">Explore Kampong Kdei</a>
+            <a href="#visit-map" class="btn btn-glass" data-i18n="heroCtaMap">Open Live Map</a>
+          </div>
+
+          <div class="hero-stats" aria-label="Kampong Kdei key facts">
+            <div class="hero-stat">
+              <strong data-i18n="stat1Val">12th C.</strong>
+              <span data-i18n="stat1Lbl">King Jayavarman VII</span>
+            </div>
+            <div class="hero-stat">
+              <strong data-i18n="stat2Val">21 Arches</strong>
+              <span data-i18n="stat2Lbl">86m Laterite Bridge</span>
+            </div>
+            <div class="hero-stat">
+              <strong data-i18n="stat3Val">60 km</strong>
+              <span data-i18n="stat3Lbl">Southeast of Siem Reap</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. HOMETOWN STORY -->
+    <section class="section-pad" id="story" aria-labelledby="story-heading">
+      <div class="container story-grid">
+        <div class="story-collage">
+          <figure class="collage-primary">
+            <img
+              src="https://commons.wikimedia.org/wiki/Special:FilePath/The_corbel_span_of_Spean_Praptos.JPG?width=1000"
+              alt="Corbeled stone arches of Spean Praptos in Kampong Kdei"
+              width="1000"
+              height="667"
+              loading="lazy"
+            />
+          </figure>
+          <figure class="collage-secondary">
+            <img
+              src="https://commons.wikimedia.org/wiki/Special:FilePath/Spean_Praptos,_2018_(09).jpg?width=600"
+              alt="Sandstone Naga guardian sculpture at Spean Praptos"
+              width="600"
+              height="600"
+              loading="lazy"
+            />
+          </figure>
+          <div class="collage-badge">
+            <strong data-i18n="banknoteTop">5,000 Riel Icon</strong>
+            <span data-i18n="banknoteSub">Featured on Cambodia's banknote</span>
+          </div>
+        </div>
+
+        <div class="story-text">
+          <p class="eyebrow" data-i18n="storyEyebrow">MY HOMETOWN • កំពង់ក្ដី</p>
+          <h2 id="story-heading" class="section-title" data-i18n-html="storyTitle">
+            A Living Piece of <em>Angkorian</em> History
+          </h2>
+          <p data-i18n="storyP1">
+            About an hour southeast of Siem Reap city along National Highway 6 sits Kampong Kdei, the historic heart of Chi Kraeng District.
+          </p>
+          <p data-i18n="storyP2">
+            Our village's pride is Spean Praptos — one of the longest surviving corbeled stone-arch bridges on Earth.
+          </p>
+          <a href="#activities" class="inline-link">
+            <span data-i18n="storyLink">Explore places, activities &amp; cafes</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- 3-Chapter Village Heritage Timeline -->
+      <div class="container">
+        <div class="story-chapters">
+          <article class="chapter-card">
+            <span class="chapter-year" data-i18n="storyCh1Year">12th Century</span>
+            <h3 data-i18n="storyCh1Title">The Ancient Royal Highway</h3>
+            <p data-i18n="storyCh1Body"></p>
+          </article>
+          <article class="chapter-card">
+            <span class="chapter-year" data-i18n="storyCh2Year">1960s – Today</span>
+            <h3 data-i18n="storyCh2Title">Preserved 5,000 Riel Icon</h3>
+            <p data-i18n="storyCh2Body"></p>
+          </article>
+          <article class="chapter-card">
+            <span class="chapter-year" data-i18n="storyCh3Year">Living Village</span>
+            <h3 data-i18n="storyCh3Title">Warm Chi Kraeng Hospitality</h3>
+            <p data-i18n="storyCh3Body"></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. WHAT WE HAVE — BORDERLESS BENTO SHOWCASE -->
+    <section class="section-pad section-tint" id="places" aria-labelledby="places-heading">
+      <div class="container">
+        <div class="section-header-split">
+          <div>
+            <p class="eyebrow" data-i18n="placesEyebrow">WHAT WE HAVE</p>
+            <h2 id="places-heading" class="section-title" data-i18n-html="placesTitle">
+              Places That Define <em>Kampong Kdei</em>
+            </h2>
+          </div>
+          <p class="section-lead" data-i18n="placesLead">
+            Tap any landmark to explore its local story and pin it directly on the live Google Map.
+          </p>
+        </div>
+
+        <div class="bento-showcase">
+          <article class="bento-featured" aria-live="polite">
+            <img id="featuredPhoto" src="" alt="" width="1200" height="800" />
+            <div class="bento-featured-scrim" aria-hidden="true"></div>
+            <div class="bento-featured-content">
+              <div class="bento-meta">
+                <span class="glass-tag" id="featuredTag"></span>
+                <span class="bento-sub-khmer" id="featuredSub"></span>
+              </div>
+              <h3 id="featuredTitle"></h3>
+              <p id="featuredDesc"></p>
+              <div class="bento-footer">
+                <div class="bento-tips" id="featuredTips"></div>
+                <button type="button" class="btn btn-light btn-sm" id="featuredMapBtn" data-pin="bridge"></button>
+              </div>
+            </div>
+          </article>
+
+          <div class="bento-stack" id="bentoStack" role="tablist" aria-label="Kampong Kdei landmarks"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3B. TOURIST ACTIVITIES & THINGS TO DO -->
+    <section class="section-pad" id="activities" aria-labelledby="activities-heading">
+      <div class="container">
+        <div class="section-header-split">
+          <div>
+            <p class="eyebrow" data-i18n="activitiesEyebrow">THINGS TO DO</p>
+            <h2 id="activities-heading" class="section-title" data-i18n-html="activitiesTitle">
+              Tourist <em>Activities</em> &amp; Experiences
+            </h2>
+          </div>
+          <p class="section-lead" data-i18n="activitiesLead">
+            Whether you have an hour on National Highway 6 or a slow afternoon in Chi Kraeng, here is how to experience Kampong Kdei like a local.
+          </p>
+        </div>
+
+        <div class="activities-grid" id="activitiesGrid"></div>
+      </div>
+    </section>
+
+    <!-- 4. RESTAURANTS, COFFEE & BAKERY -->
+    <section class="section-pad section-tint" id="dining" aria-labelledby="dining-heading">
+      <div class="container">
+        <div class="section-header-center">
+          <p class="eyebrow" data-i18n="diningEyebrow">RESTAURANT, COFFEE &amp; BAKERY</p>
+          <h2 id="dining-heading" class="section-title" data-i18n-html="diningTitle">
+            Where Locals <em>Eat, Sip &amp; Gather</em>
+          </h2>
+          <p class="section-lead" data-i18n="diningLead">
+            From family Khmer kitchens near the bridge to roadside iced coffee spots and fresh morning bakeries along National Highway 6.
+          </p>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter restaurants, coffee, and bakeries">
+            <button type="button" class="filter-btn is-active" data-dining-filter="all" role="tab" aria-selected="true" data-i18n="filterAll">All Spots</button>
+            <button type="button" class="filter-btn" data-dining-filter="restaurant" role="tab" aria-selected="false" data-i18n="filterRestaurant">Restaurants</button>
+            <button type="button" class="filter-btn" data-dining-filter="coffee" role="tab" aria-selected="false" data-i18n="filterCoffee">Coffee &amp; Tea</button>
+            <button type="button" class="filter-btn" data-dining-filter="bakery" role="tab" aria-selected="false" data-i18n="filterBakery">Bakery</button>
+          </div>
+        </div>
+
+        <div class="dining-grid" id="diningGrid"></div>
+      </div>
+    </section>
+
+    <!-- 5. VILLAGE PHOTO GALLERY -->
+    <section class="section-pad section-tint" id="gallery" aria-labelledby="gallery-heading">
+      <div class="container">
+        <div class="section-header-split">
+          <div>
+            <p class="eyebrow" data-i18n="galleryEyebrow">VILLAGE GALLERY</p>
+            <h2 id="gallery-heading" class="section-title" data-i18n-html="galleryTitle">
+              Postcards from <em>Kampong Kdei</em>
+            </h2>
+          </div>
+          <p class="section-lead" data-i18n="galleryLead">
+            Click any photograph to open the full-screen gallery viewer.
+          </p>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid"></div>
+      </div>
+    </section>
+
+    <!-- 6. WHAT YOU MUST TRY (LOCAL FOOD) -->
+    <section class="section-pad" id="must-try" aria-labelledby="food-heading">
+      <div class="container">
+        <div class="section-header-center">
+          <p class="eyebrow" data-i18n="foodEyebrow">WHAT YOU MUST TRY</p>
+          <h2 id="food-heading" class="section-title" data-i18n-html="foodTitle">
+            Authentic Flavors of <em>Our Market</em>
+          </h2>
+          <p class="section-lead" data-i18n="foodLead">
+            Do not leave Kampong Kdei without tasting smoky bamboo sticky rice, fresh morning noodles, and sizzling village snacks.
+          </p>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter must-try dishes">
+            <button type="button" class="filter-btn is-active" data-food-filter="all" role="tab" aria-selected="true" data-i18n="foodFilterAll">All Flavors</button>
+            <button type="button" class="filter-btn" data-food-filter="snacks" role="tab" aria-selected="false" data-i18n="foodFilterSnacks">Roadside Snacks</button>
+            <button type="button" class="filter-btn" data-food-filter="bowls" role="tab" aria-selected="false" data-i18n="foodFilterBowls">Morning Bowls</button>
+            <button type="button" class="filter-btn" data-food-filter="river" role="tab" aria-selected="false" data-i18n="foodFilterRiver">River &amp; Grill</button>
+          </div>
+        </div>
+
+        <div class="food-grid" id="foodGrid"></div>
+      </div>
+    </section>
+
+    <!-- 7. LIVE GOOGLE MAP & VISITOR JOURNAL -->
+    <section class="section-pad section-tint" id="visit-map" aria-labelledby="map-heading">
+      <div class="container">
+        <div class="section-header-split">
+          <div>
+            <p class="eyebrow" data-i18n="mapEyebrow">PLAN YOUR VISIT</p>
+            <h2 id="map-heading" class="section-title" data-i18n-html="mapTitle">
+              Find Us on <em>Google Maps</em>
+            </h2>
+          </div>
+          <p class="section-lead" data-i18n="mapLead">
+            Switch pins below to locate Spean Praptos Bridge, local cafes, Kampong Kdei Market, and Wat Kampong Kdei.
+          </p>
+        </div>
+
+        <div class="map-layout">
+          <div class="map-card">
+            <div class="map-toolbar">
+              <div class="filter-bar" id="mapPinTabs" role="tablist" aria-label="Google Map locations"></div>
+            </div>
+
+            <div class="map-frame-wrap">
+              <iframe
+                id="googleMapFrame"
+                title="Google Map of Kampong Kdei"
+                src="https://maps.google.com/maps?q=13.12667,104.33889+(Spean+Praptos+Kampong+Kdei+Bridge)&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen
+              ></iframe>
+            </div>
+
+            <div class="map-footer">
+              <div class="map-coords">
+                <strong id="activePinLabel">Spean Praptos Ancient Bridge</strong>
+                <span id="activePinCoords">13.12667° N, 104.33889° E • Plus Code: 48GQ+MM3</span>
+              </div>
+              <div class="map-links">
+                <a id="openGoogleMapsLink" class="btn btn-primary btn-sm" href="https://www.google.com/maps/search/?api=1&query=13.12667,104.33889" target="_blank" rel="noopener noreferrer" data-i18n="openGoogleMaps">
+                  Open in Google Maps ↗
+                </a>
+                <a class="btn btn-soft btn-sm" href="https://www.google.com/maps/dir/Siem+Reap,+Cambodia/Spean+Praptos,+Kampong+Kdei,+Cambodia" target="_blank" rel="noopener noreferrer" data-i18n="directionsSiemReap">
+                  Directions from Siem Reap
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <aside class="visitor-card" aria-label="Visitor Information">
+            <p class="eyebrow" data-i18n="guideEyebrow">VISITOR JOURNAL</p>
+            <h3 data-i18n="guideTitle">Tips for Your Trip</h3>
+
+            <ul class="guide-list">
+              <li>
+                <span class="guide-num" aria-hidden="true">01</span>
+                <div>
+                  <strong data-i18n="guide1Title">Getting Here</strong>
+                  <p data-i18n="guide1Body"></p>
+                </div>
+              </li>
+              <li>
+                <span class="guide-num" aria-hidden="true">02</span>
+                <div>
+                  <strong data-i18n="guide2Title">Best Time to Visit</strong>
+                  <p data-i18n="guide2Body"></p>
+                </div>
+              </li>
+              <li>
+                <span class="guide-num" aria-hidden="true">03</span>
+                <div>
+                  <strong data-i18n="guide3Title">Easy Road-Trip Pairing</strong>
+                  <p data-i18n="guide3Body"></p>
+                </div>
+              </li>
+              <li>
+                <span class="guide-num" aria-hidden="true">04</span>
+                <div>
+                  <strong data-i18n="guide4Title">Local Etiquette</strong>
+                  <p data-i18n="guide4Body"></p>
+                </div>
+              </li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. PANORAMIC CLOSING QUOTE -->
+    <section class="closing-banner" aria-label="Hometown closing quote">
+      <img
+        src="https://commons.wikimedia.org/wiki/Special:FilePath/Cambodia%27s_rice_fields.jpg?width=1600"
+        alt="Sunlit rice fields and sugar palms in Siem Reap Province"
+        width="1600"
+        height="600"
+        loading="lazy"
+      />
+      <div class="closing-scrim" aria-hidden="true"></div>
+      <div class="container">
+        <blockquote class="closing-quote">
+          <p data-i18n-html="closingQuote">
+            Every stone arch holds eight centuries of memory,<br />and every smile in <em>Kampong Kdei</em> welcomes you home.
+          </p>
+        </blockquote>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <span class="footer-brand" data-i18n="brandName">Kampong Kdei</span>
+        <span> • </span>
+        <span data-i18n="footerLocation">Chi Kraeng District, Siem Reap Province, Cambodia</span>
+      </div>
+      <div data-i18n="footerGreeting" lang="km">សូមស្វាគមន៍មកកាន់ភូមិកំពង់ក្ដី</div>
+    </div>
+  </footer>
+
+  <!-- Full-Screen Photo Gallery Lightbox -->
+  <div class="lightbox" id="galleryLightbox" role="dialog" aria-modal="true" aria-label="Photo gallery viewer" hidden>
+    <div class="lightbox-stage">
+      <img id="lightboxImg" src="" alt="" />
+      <div class="lightbox-bar">
+        <div>
+          <strong id="lightboxTitle"></strong>
+          <span id="lightboxLoc"></span>
+        </div>
+        <div class="lightbox-controls">
+          <button type="button" class="lb-btn" id="lightboxPrev" aria-label="Previous photo">←</button>
+          <button type="button" class="lb-btn" id="lightboxNext" aria-label="Next photo">→</button>
+          <button type="button" class="lb-btn" id="lightboxClose" aria-label="Close gallery">&times;</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="src/js/main.js"></script>
+</body>
+</html>
