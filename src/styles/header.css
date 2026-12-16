@@ -274,6 +274,18 @@
 }
 
 @media (max-width: 640px) {
+  .top-utility-bar {
+    display: none;
+  }
+
+  .site-header {
+    height: 60px;
+  }
+
+  .brand-name {
+    font-size: 1.08rem;
+  }
+
   .desktop-nav {
     display: none;
   }

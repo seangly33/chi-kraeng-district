@@ -54,7 +54,7 @@ export const UI_TEXT = {
 
     placesEyebrow: "WHAT WE HAVE",
     placesTitle: "Places That Define <em>Chi Kraeng District</em>",
-    placesLead: "Tap any of our 6 tourist spots to read its local story and pin it directly on the live Google Map.",
+    placesLead: "Tap any of our 5 Chi Kraeng District spots to read its local story and pin it directly on the live Google Map.",
     pinOnMap: "Pin on Map",
     bestTimeLabel: "Best Time",
     entryLabel: "Entry",
@@ -96,8 +96,8 @@ export const UI_TEXT = {
     guide1Body: "60 km southeast of Siem Reap city along National Highway 6 — about 1 hour by private car, taxi, or motorbike.",
     guide2Title: "Best Time to Visit",
     guide2Body: "Arrive 6:30–9:00 AM for golden light on the Naga carvings, fresh morning coffee, and the lively Kampong Kdei Market.",
-    guide3Title: "Easy Road-Trip Pairing",
-    guide3Body: "Combine Chi Kraeng District with Kampong Khleang stilt village or continue along NR6 to Sambor Prei Kuk temples.",
+    guide3Title: "Getting Around Chi Kraeng",
+    guide3Body: "Spean Praptos, Kampong Kdei Market, Wat Kampong Kdei, and Gallery Coffee & Bakery are all within minutes of Chi Kraeng Roundabout; Tom Nob Mkak is a short ride north.",
     guide4Title: "Local Etiquette",
     guide4Body: "Entry to Spean Praptos is free. Dress respectfully at shrines and Wat Kampong Kdei, and carry small Riel notes.",
 
@@ -156,7 +156,7 @@ export const UI_TEXT = {
 
     placesEyebrow: "អ្វីដែលយើងមាន",
     placesTitle: "ទីកន្លែងទេសចរណ៍នៅ<em>ស្រុកជីក្រែង</em>",
-    placesLead: "ចុចលើទីកន្លែងទាំង ៦ ខាងក្រោម ដើម្បីអានរឿងរ៉ាវក្នុងស្រុក និងបង្ហាញទីតាំងលើផែនទី Google ផ្ទាល់។",
+    placesLead: "ចុចលើទីកន្លែងទាំង ៥ ក្នុងស្រុកជីក្រែងខាងក្រោម ដើម្បីអានរឿងរ៉ាវក្នុងស្រុក និងបង្ហាញទីតាំងលើផែនទី Google ផ្ទាល់។",
     pinOnMap: "មើលលើផែនទី",
     bestTimeLabel: "ពេលវេលាល្អ",
     entryLabel: "ការចូលទស្សនា",
@@ -198,8 +198,8 @@ export const UI_TEXT = {
     guide1Body: "ចម្ងាយ ៦០ គ.ម ភាគអាគ្នេយ៍ក្រុងសៀមរាប តាមផ្លូវជាតិលេខ៦ ប្រើពេលប្រហែល ១ ម៉ោងដោយរថយន្ត ឬម៉ូតូ។",
     guide2Title: "ពេលវេលាល្អបំផុត",
     guide2Body: "គួរមកចន្លោះម៉ោង ៦:៣០–៩:០០ ព្រឹក ដើម្បីទទួលបានពន្លឺស្អាតលើក្បាលនាគ កាហ្វេពេលព្រឹក និងបរិយាកាសផ្សារកំពង់ក្ដី។",
-    guide3Title: "ដំណើរកម្សាន្តបន្ត",
-    guide3Body: "អាចភ្ជាប់ដំណើរទៅភូមិកំពង់ឃ្លាំង ឬបន្តតាមផ្លូវជាតិលេខ៦ ទៅទស្សនាប្រាសាទសំបូរព្រៃគុក។",
+    guide3Title: "ការធ្វើដំណើរក្នុងស្រុកជីក្រែង",
+    guide3Body: "ស្ពានប្រាប់ទិស ផ្សារកំពង់ក្ដី វត្តកំពង់ក្ដី និងហ្គាឡឺរី កាហ្វេ សុទ្ធតែស្ថិតក្បែររង្វង់មូលជីក្រែង ហើយទំនប់ម្កាក់ស្ថិតនៅភាគខាងជើងបន្តិចប៉ុណ្ណោះ។",
     guide4Title: "សុជីវធម៌ក្នុងភូមិ",
     guide4Body: "ចូលទស្សនាស្ពានប្រាប់ទិសដោយឥតគិតថ្លៃ។ សូមស្លៀកពាក់សមរម្យពេលចូលវត្ត និងដាក់ប្រាក់រៀលរាយសម្រាប់ទិញនំផ្សារ។",
 
@@ -344,33 +344,6 @@ export const PLACES = [
       bestTime: "ពេលព្រឹក ឬរសៀល",
       entry: "ឥតគិតថ្លៃ"
     }
-  },
-  {
-    id: "day-trips",
-    num: "06",
-    photo: "https://commons.wikimedia.org/wiki/Special:FilePath/The_corbel_span_of_Spean_Praptos.JPG?width=1200",
-    thumb: "https://commons.wikimedia.org/wiki/Special:FilePath/The_corbel_span_of_Spean_Praptos.JPG?width=640",
-    mapPin: "bridge",
-    en: {
-      kicker: "Nearby Detours",
-      tileTitle: "Day-Trip Gateway",
-      tag: "Tonle Sap & Pre-Angkor Route",
-      sub: "កំពង់ឃ្លាំង & សំបូរព្រៃគុក",
-      title: "Gateway to Kampong Khleang & Sambor Prei Kuk",
-      desc: "Kampong Kdei is the ideal base or midpoint between Siem Reap's towering Kampong Khleang stilt village on Tonle Sap Lake and the UNESCO brick temples of Sambor Prei Kuk in Kampong Thom.",
-      bestTime: "Full-day overland loop",
-      entry: "30–75 min drive from village"
-    },
-    km: {
-      kicker: "ដំណើរកម្សាន្តជិតខាង",
-      tileTitle: "ច្រកទៅតំបន់ជិតខាង",
-      tag: "បឹងទន្លេសាប និងសំបូរព្រៃគុក",
-      sub: "Kampong Khleang & Sambor Prei Kuk",
-      title: "ច្រកតភ្ជាប់ទៅកំពង់ឃ្លាំង និងសំបូរព្រៃគុក",
-      desc: "កំពង់ក្ដីជាចំណុចឈប់សម្រាកដ៏ល្អបំផុតរវាងភូមិបណ្ដែតទឹកកំពង់ឃ្លាំងលើបឹងទន្លេសាប និងប្រាសាទឥដ្ឋបុរាណសំបូរព្រៃគុកនៅខេត្តកំពង់ធំ។",
-      bestTime: "ដំណើរកម្សាន្តពេញមួយថ្ងៃ",
-      entry: "ចម្ងាយ ៣០–៧៥ នាទីពីភូមិ"
-    }
   }
 ];
 
@@ -442,15 +415,15 @@ export const ACTIVITIES = [
   },
   {
     num: "06",
-    durationEn: "Half/Full Day • Road Trip",
-    durationKm: "កន្លះថ្ងៃ ឬពេញមួយថ្ងៃ",
+    durationEn: "45 min • Sunset",
+    durationKm: "៤៥ នាទី • ពេលល្ងាច",
     en: {
-      title: "Overland Heritage Loop from Siem Reap",
-      desc: "Turn your visit into an unforgettable countryside road trip linking Kampong Kdei Bridge with Kampong Khleang floating village or Sambor Prei Kuk temples."
+      title: "Golden Hour Walk Along Chi Kraeng River",
+      desc: "Stroll along the breezy Chi Kraeng riverbanks near Kampong Kdei as fishing boats return, lanterns glow in wooden stilt houses, and golden light softens the rice fields."
     },
     km: {
-      title: "ដំណើរកម្សាន្តបេតិកភណ្ឌតាមផ្លូវជាតិលេខ៦",
-      desc: "រៀបចំដំណើរកម្សាន្តពីក្រុងសៀមរាប ឈប់ទស្សនាស្ពានកំពង់ក្ដី រួចបន្តទៅភូមិកំពង់ឃ្លាំង ឬប្រាសាទសំបូរព្រៃគុក។"
+      title: "ដើរលេងគយគន់ថ្ងៃលិចតាមដងស្ទឹងជីក្រែង",
+      desc: "ដើរលេងស្រូបខ្យល់អាកាសបរិសុទ្ធតាមមាត់ស្ទឹងជីក្រែង មើលទូកនេសាទត្រឡប់មកវិញ និងពន្លឺថ្ងៃលិចដ៏ស្រស់ស្អាតលើវាលស្រែ។"
     }
   }
 ];

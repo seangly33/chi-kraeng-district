@@ -457,6 +457,10 @@ html[lang="km"] .hero-title em {
   gap: 12px;
 }
 
+.bento-stack .bento-tile:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+}
+
 .bento-tile {
   position: relative;
   border: 0;
@@ -1191,8 +1195,72 @@ html[lang="km"] .hero-title em {
 }
 
 @media (max-width: 680px) {
+  .section-pad {
+    padding: 48px 0;
+  }
+
+  .hero {
+    min-height: 490px;
+  }
+
   .hero-inner {
-    padding-block: 48px 44px;
+    padding-block: 38px 34px;
+  }
+
+  .hero-badge {
+    font-size: 0.72rem;
+    padding: 5px 11px;
+    margin-bottom: 14px;
+  }
+
+  .hero-subtitle {
+    font-size: 0.94rem;
+    margin-bottom: 22px;
+  }
+
+  .hero-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 26px;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+    padding: 11px 12px;
+    font-size: 0.85rem;
+  }
+
+  .hero-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+    padding-top: 18px;
+  }
+
+  .hero-stat strong {
+    font-size: 1.08rem;
+  }
+
+  .hero-stat span {
+    font-size: 0.72rem;
+    line-height: 1.35;
+  }
+
+  .story-collage {
+    padding: 0 12px 26px 0;
+  }
+
+  .collage-secondary {
+    width: 104px;
+    height: 104px;
+  }
+
+  .collage-badge {
+    left: 10px;
+    bottom: 36px;
+    padding: 8px 11px;
+    max-width: 190px;
   }
 
   .filter-bar {
@@ -1212,34 +1280,49 @@ html[lang="km"] .hero-title em {
     font-size: 0.82rem;
   }
 
-  .hero-stats {
-    gap: 20px;
-  }
-
-  .collage-secondary {
-    width: 124px;
-    height: 124px;
-  }
-
-  .collage-badge {
-    bottom: 44px;
-    max-width: 200px;
-  }
-
   .bento-featured {
-    min-height: 430px;
+    min-height: 390px;
   }
 
   .bento-featured-content {
-    padding: 22px 20px;
+    padding: 20px 18px;
+  }
+
+  .bento-footer {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .bento-footer .btn {
+    width: 100%;
+  }
+
+  /* Keep 2-column compact photo tiles on phone for easy thumb switching */
+  .bento-stack {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: auto;
+    gap: 10px;
+  }
+
+  .bento-tile {
+    min-height: 96px;
+  }
+
+  .tile-text {
+    padding: 10px 12px;
+  }
+
+  .tile-text h4 {
+    font-size: 0.94rem;
   }
 
   .story-chapters,
   .activities-grid,
-  .bento-stack,
   .dining-grid,
   .food-grid {
     grid-template-columns: 1fr;
+    gap: 14px;
   }
 
   .dining-card.is-featured {
@@ -1250,12 +1333,66 @@ html[lang="km"] .hero-title em {
     aspect-ratio: 16 / 9;
   }
 
+  .gallery-grid {
+    gap: 10px;
+  }
+
   .gallery-item,
   .gallery-item.is-wide {
     grid-column: span 12;
+    aspect-ratio: 16 / 10;
   }
 
   .map-frame-wrap {
-    min-height: 310px;
+    min-height: 290px;
+  }
+
+  .map-footer {
+    padding: 14px 16px;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .map-links {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .map-links .btn {
+    width: 100%;
+  }
+
+  .visitor-card {
+    padding: 22px 18px;
+  }
+
+  .closing-banner {
+    min-height: 220px;
+  }
+
+  .closing-quote {
+    padding: 32px 0;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+
+  .lightbox {
+    padding: 14px;
+  }
+
+  .lightbox-bar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .lb-btn {
+    width: 44px;
+    height: 44px;
   }
 }
