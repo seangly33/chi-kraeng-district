@@ -5,12 +5,12 @@
 
 export const UI_TEXT = {
   en: {
-    metaTitle: "Kampong Kdei — Hometown Guide in Siem Reap, Cambodia",
+    metaTitle: "Chi Kraeng District — Kampong Kdei Guide in Siem Reap, Cambodia",
     skipLink: "Skip to main content",
     topBarLoc: "Chi Kraeng District, Siem Reap Province • National Highway 6",
     topBarInfo: "60 km Southeast of Siem Reap • Free Entry to Spean Praptos",
-    brandName: "Kampong Kdei",
-    brandSub: "ភូមិកំពង់ក្ដី • Siem Reap",
+    brandName: "Chi Kraeng District",
+    brandSub: "ស្រុកជីក្រែង • Siem Reap",
     navHome: "Home",
     navStory: "Story",
     navPlaces: "Places",
@@ -23,8 +23,8 @@ export const UI_TEXT = {
     heroBadge: "Chi Kraeng District • Siem Reap Province, Cambodia",
     heroTitle: "Where Ancient <em>Stone</em><br />Meets Warm <em>Village</em> Life",
     heroSubtitle:
-      "Welcome to my hometown, Kampong Kdei — home to the 12th-century Spean Praptos stone bridge, roadside iced coffee stops, warm morning bakeries, and timeless Khmer countryside.",
-    heroCtaExplore: "Explore Kampong Kdei",
+      "Welcome to Chi Kraeng District and Kampong Kdei — home to the 12th-century Spean Praptos stone bridge, Gallery Coffee & Bakery, Tom Nob Mkak reservoir, and timeless Khmer countryside.",
+    heroCtaExplore: "Explore Chi Kraeng",
     heroCtaMap: "Open Live Map",
     stat1Val: "12th C.",
     stat1Lbl: "King Jayavarman VII",
@@ -33,12 +33,12 @@ export const UI_TEXT = {
     stat3Val: "60 km",
     stat3Lbl: "Southeast of Siem Reap",
 
-    storyEyebrow: "MY HOMETOWN • កំពង់ក្ដី",
+    storyEyebrow: "CHI KRAENG DISTRICT • ស្រុកជីក្រែង",
     storyTitle: "A Living Piece of <em>Angkorian</em> History",
     storyP1:
-      "About an hour southeast of Siem Reap city along National Highway 6 sits Kampong Kdei, the historic heart of Chi Kraeng District. Centuries ago, this river crossing was a vital gateway on the royal highway linking Angkor to Kampong Thom.",
+      "About an hour southeast of Siem Reap city along National Highway 6 lies Chi Kraeng District, with historic Kampong Kdei at its heart. Centuries ago, this river crossing was a vital gateway on the royal highway linking Angkor to Kampong Thom.",
     storyP2:
-      "Our village's pride is Spean Praptos — one of the longest surviving corbeled stone-arch bridges on Earth. Today, heavy trucks use a nearby bypass so villagers can stroll, cycle, and gather beside its sandstone Nagas in peace.",
+      "Our district's pride is Spean Praptos — one of the longest surviving corbeled stone-arch bridges on Earth. Today, heavy trucks use a nearby bypass so locals and visitors can stroll, cycle, and gather beside its sandstone Nagas in peace.",
     storyLink: "Explore places, activities & cafes",
     storyCh1Year: "12th Century",
     storyCh1Title: "The Ancient Royal Highway",
@@ -46,14 +46,14 @@ export const UI_TEXT = {
     storyCh2Year: "1960s – Today",
     storyCh2Title: "Preserved 5,000 Riel Icon",
     storyCh2Body: "Restored by archaeologist Bernard Philippe Groslier and later protected with a modern bypass, Spean Praptos is honored on Cambodia's 5,000 Riel banknote.",
-    storyCh3Year: "Living Village",
+    storyCh3Year: "Living District",
     storyCh3Title: "Warm Chi Kraeng Hospitality",
     storyCh3Body: "From dawn market woks and sugar-palm rice fields to evening incense at the Naga shrines, everyday village life beats gently around eight centuries of stone.",
     banknoteTop: "5,000 Riel Icon",
     banknoteSub: "Featured on Cambodia's banknote",
 
     placesEyebrow: "WHAT WE HAVE",
-    placesTitle: "Places That Define <em>Kampong Kdei</em>",
+    placesTitle: "Places That Define <em>Chi Kraeng District</em>",
     placesLead: "Tap any of our 6 tourist spots to read its local story and pin it directly on the live Google Map.",
     pinOnMap: "Pin on Map",
     bestTimeLabel: "Best Time",
@@ -61,24 +61,24 @@ export const UI_TEXT = {
 
     activitiesEyebrow: "THINGS TO DO",
     activitiesTitle: "Tourist <em>Activities</em> &amp; Experiences",
-    activitiesLead: "Whether you have an hour on National Highway 6 or a slow afternoon in Chi Kraeng, here is how to experience Kampong Kdei like a local.",
+    activitiesLead: "Whether you have an hour on National Highway 6 or a slow afternoon in Chi Kraeng District, here is how to experience our hometown like a local.",
 
     diningEyebrow: "RESTAURANT, COFFEE & BAKERY",
     diningTitle: "Where Locals <em>Eat, Sip &amp; Gather</em>",
-    diningLead: "From family Khmer kitchens near the bridge to roadside iced coffee spots and fresh morning bakeries along National Highway 6.",
+    diningLead: "Stop by Gallery Coffee & Bakery near Chi Kraeng Roundabout or local coffee shops along National Highway 6.",
     filterAll: "All Spots",
     filterRestaurant: "Restaurants",
     filterCoffee: "Coffee & Tea",
     filterBakery: "Bakery",
     viewOnMap: "View on Map ↗",
 
-    galleryEyebrow: "VILLAGE GALLERY",
-    galleryTitle: "Postcards from <em>Kampong Kdei</em>",
+    galleryEyebrow: "DISTRICT GALLERY",
+    galleryTitle: "Postcards from <em>Chi Kraeng</em>",
     galleryLead: "Click any photograph to open the full-screen gallery viewer.",
 
     foodEyebrow: "WHAT YOU MUST TRY",
-    foodTitle: "Authentic Flavors of <em>Our Market</em>",
-    foodLead: "Do not leave Kampong Kdei without tasting smoky bamboo sticky rice, fresh morning noodles, and sizzling village snacks.",
+    foodTitle: "Authentic Flavors of <em>Chi Kraeng</em>",
+    foodLead: "Do not leave Chi Kraeng District without tasting smoky bamboo sticky rice, fresh morning noodles, and sizzling local snacks.",
     foodFilterAll: "All Flavors",
     foodFilterSnacks: "Roadside Snacks",
     foodFilterBowls: "Morning Bowls",
@@ -86,7 +86,7 @@ export const UI_TEXT = {
 
     mapEyebrow: "PLAN YOUR VISIT",
     mapTitle: "Find Us on <em>Google Maps</em>",
-    mapLead: "Switch pins below to locate Spean Praptos Bridge, local cafes, Kampong Kdei Market, and Wat Kampong Kdei.",
+    mapLead: "Switch pins below to locate Spean Praptos Bridge, Gallery Coffee & Bakery, Kampong Kdei Market, and Wat Kampong Kdei.",
     openGoogleMaps: "Open in Google Maps ↗",
     directionsSiemReap: "Directions from Siem Reap",
 
@@ -95,24 +95,24 @@ export const UI_TEXT = {
     guide1Title: "Getting Here",
     guide1Body: "60 km southeast of Siem Reap city along National Highway 6 — about 1 hour by private car, taxi, or motorbike.",
     guide2Title: "Best Time to Visit",
-    guide2Body: "Arrive 6:30–9:00 AM for golden light on the Naga carvings, fresh bakery baguettes, and the lively morning market.",
+    guide2Body: "Arrive 6:30–9:00 AM for golden light on the Naga carvings, fresh morning coffee, and the lively Kampong Kdei Market.",
     guide3Title: "Easy Road-Trip Pairing",
-    guide3Body: "Combine Kampong Kdei with Kampong Khleang stilt village or continue along NR6 to Sambor Prei Kuk temples.",
+    guide3Body: "Combine Chi Kraeng District with Kampong Khleang stilt village or continue along NR6 to Sambor Prei Kuk temples.",
     guide4Title: "Local Etiquette",
     guide4Body: "Entry to Spean Praptos is free. Dress respectfully at shrines and Wat Kampong Kdei, and carry small Riel notes.",
 
-    closingQuote: "Every stone arch holds eight centuries of memory,<br />and every smile in <em>Kampong Kdei</em> welcomes you home.",
-    footerLocation: "Chi Kraeng District, Siem Reap Province, Cambodia",
-    footerGreeting: "សូមស្វាគមន៍មកកាន់ភូមិកំពង់ក្ដី"
+    closingQuote: "Every stone arch holds eight centuries of memory,<br />and every smile in <em>Chi Kraeng District</em> welcomes you home.",
+    footerLocation: "Kampong Kdei • Siem Reap Province, Cambodia",
+    footerGreeting: "សូមស្វាគមន៍មកកាន់ស្រុកជីក្រែង"
   },
 
   km: {
-    metaTitle: "កំពង់ក្ដី — ភូមិកំណើតដ៏ស្រស់ស្អាតនៅខេត្តសៀមរាប",
+    metaTitle: "ស្រុកជីក្រែង — មគ្គុទ្ទេសក៍ទេសចរណ៍កំពង់ក្ដី ខេត្តសៀមរាប",
     skipLink: "រំលងទៅមាតិកាសំខាន់",
     topBarLoc: "ស្រុកជីក្រែង ខេត្តសៀមរាប • ផ្លូវជាតិលេខ៦",
     topBarInfo: "ចម្ងាយ ៦០ គ.ម ពីក្រុងសៀមរាប • ចូលទស្សនាស្ពានបុរាណដោយឥតគិតថ្លៃ",
-    brandName: "កំពង់ក្ដី",
-    brandSub: "ស្រុកជីក្រែង • ខេត្តសៀមរាប",
+    brandName: "ស្រុកជីក្រែង",
+    brandSub: "កំពង់ក្ដី • ខេត្តសៀមរាប",
     navHome: "ទំព័រដើម",
     navStory: "ប្រវត្តិ",
     navPlaces: "ទីកន្លែង",
@@ -125,8 +125,8 @@ export const UI_TEXT = {
     heroBadge: "ស្រុកជីក្រែង • ខេត្តសៀមរាប ប្រទេសកម្ពុជា",
     heroTitle: "ទីកន្លែងដែល<em>ស្ពានបុរាណ</em><br />រស់នៅជាមួយ<em>ភាពកក់ក្ដៅ</em>នៃភូមិខ្មែរ",
     heroSubtitle:
-      "សូមស្វាគមន៍មកកាន់ភូមិកំណើតខ្ញុំ កំពង់ក្ដី — ជាទីតាំងនៃស្ពានប្រាប់ទិសសតវត្សទី១២ ហាងកាហ្វេតាមផ្លូវជាតិ ហាងនំប៉័ងក្ដៅៗពេលព្រឹក និងសម្រស់ជនបទខ្មែរដ៏ស្ងប់ស្ងាត់។",
-    heroCtaExplore: "ស្វែងយល់ពីកំពង់ក្ដី",
+      "សូមស្វាគមន៍មកកាន់ស្រុកជីក្រែង និងភូមិកំពង់ក្ដី — ជាទីតាំងនៃស្ពានប្រាប់ទិសសតវត្សទី១២ ហ្គាឡឺរី កាហ្វេ ទំនប់ម្កាក់ និងសម្រស់ជនបទខ្មែរដ៏ស្ងប់ស្ងាត់។",
+    heroCtaExplore: "ស្វែងយល់ពីស្រុកជីក្រែង",
     heroCtaMap: "បើកផែនទី Google",
     stat1Val: "សតវត្សទី១២",
     stat1Lbl: "រជ្ជកាលព្រះបាទជ័យវរ្ម័នទី៧",
@@ -135,27 +135,27 @@ export const UI_TEXT = {
     stat3Val: "៦០ គ.ម",
     stat3Lbl: "ភាគអាគ្នេយ៍ក្រុងសៀមរាប",
 
-    storyEyebrow: "ភូមិកំណើតរបស់ខ្ញុំ • KAMPONG KDEI",
+    storyEyebrow: "ស្រុកជីក្រែង • CHI KRAENG DISTRICT",
     storyTitle: "មរតក<em>សម័យអង្គរ</em>ដែលនៅរស់រវើក",
     storyP1:
-      "ស្ថិតនៅចម្ងាយប្រមាណមួយម៉ោងភាគអាគ្នេយ៍ពីក្រុងសៀមរាប តាមបណ្ដោយផ្លូវជាតិលេខ៦ កំពង់ក្ដីគឺជាទីរួមស្រុកជីក្រែងដ៏មានប្រវត្តិសាស្ត្រ។ កាលពីសម័យបុរាណ ទីនេះជាផ្លូវហ្លួងដ៏សំខាន់តភ្ជាប់ពីអង្គរទៅកាន់ខេត្តកំពង់ធំ។",
+      "ស្ថិតនៅចម្ងាយប្រមាណមួយម៉ោងភាគអាគ្នេយ៍ពីក្រុងសៀមរាប តាមបណ្ដោយផ្លូវជាតិលេខ៦ ស្រុកជីក្រែងដែលមានទីរួមស្រុកកំពង់ក្ដី គឺជាតំបន់ដ៏មានប្រវត្តិសាស្ត្រ។ កាលពីសម័យបុរាណ ទីនេះជាផ្លូវហ្លួងដ៏សំខាន់តភ្ជាប់ពីអង្គរទៅកាន់ខេត្តកំពង់ធំ។",
     storyP2:
-      "មោទនភាពរបស់អ្នកភូមិយើងគឺ ស្ពានប្រាប់ទិស (ស្ពានកំពង់ក្ដី) ដែលជាស្ពានថ្មបុរាណវែងជាងគេមួយលើពិភពលោក។ បច្ចុប្បន្នរថយន្តធំៗត្រូវបានបង្វែរទៅផ្លូវវាង ដើម្បីឱ្យអ្នកភូមិ និងភ្ញៀវទេសចរអាចដើរលេង និងថតរូបក្បែរក្បាលនាគថ្មភក់ដោយសុវត្ថិភាព។",
+      "មោទនភាពរបស់ប្រជាជនស្រុកជីក្រែងគឺ ស្ពានប្រាប់ទិស (ស្ពានកំពង់ក្ដី) ដែលជាស្ពានថ្មបុរាណវែងជាងគេមួយលើពិភពលោក។ បច្ចុប្បន្នរថយន្តធំៗត្រូវបានបង្វែរទៅផ្លូវវាង ដើម្បីឱ្យអ្នកភូមិ និងភ្ញៀវទេសចរអាចដើរលេង និងថតរូបក្បែរក្បាលនាគថ្មភក់ដោយសុវត្ថិភាព។",
     storyLink: "មើលទីកន្លែង សកម្មភាព និងហាងកាហ្វេ",
     storyCh1Year: "សតវត្សទី១២",
     storyCh1Title: "ផ្លូវហ្លួងសម័យអង្គរ",
-    storyCh1Body: "សាងសង់ឡើងក្នុងរជ្ជកាលព្រះបាទជ័យវរ្ម័នទី៧ តភ្ជាប់ពីអង្គរទៅប្រាសាទសំបូរព្រៃគុក ដោយមានធម្មសាលា និងមន្ទីរពេទ្យបុរាណតាមដងផ្លូវ។",
+    storyCh1Body: "សាងសង់ឡើងក្នុងរជ្ជកាលព្រះបាទជ័យវរ្ម័នទី៧ តភ្ជាប់ពីអង្គរទៅប្រាសាទសំបូរព្រៃគុក ដោយមានធម្មសាលា និងអរោគ្យសាលា (មន្ទីរពេទ្យបុរាណ) តាមដងផ្លូវ។",
     storyCh2Year: "ទសវត្ស១៩៦០ – បច្ចុប្បន្ន",
     storyCh2Title: "និមិត្តរូបក្រដាសប្រាក់ ៥,០០០ រៀល",
     storyCh2Body: "ត្រូវបានជួសជុលអភិរក្ស និងបង្វែរផ្លូវរថយន្តធំៗចេញ ហើយស្ពានប្រាប់ទិសត្រូវបានដាក់បង្ហាញយ៉ាងមានមោទនភាពលើក្រដាសប្រាក់ ៥,០០០ រៀល។",
     storyCh3Year: "ជីវភាពបច្ចុប្បន្ន",
     storyCh3Title: "ភាពកក់ក្ដៅនៃអ្នកស្រុកជីក្រែង",
-    storyCh3Body: "ចាប់ពីផ្សារព្រឹក វាលស្រែដើមត្នោត រហូតដល់ការអុជធូបក្បែរក្បាលនាគ ជីវភាពប្រចាំថ្ងៃរបស់អ្នកភូមិនៅតែផ្សារភ្ជាប់នឹងប្រវត្តិសាស្ត្រ៨០០ឆ្នាំ។",
+    storyCh3Body: "ចាប់ពីផ្សារព្រឹក វាលស្រែដើមត្នោត រហូតដល់ការអុជធូបក្បែរក្បាលនាគ ជីវភាពប្រចាំថ្ងៃរបស់អ្នកស្រុកនៅតែផ្សារភ្ជាប់នឹងប្រវត្តិសាស្ត្រ៨០០ឆ្នាំ។",
     banknoteTop: "ក្រដាសប្រាក់ ៥,០០០ រៀល",
     banknoteSub: "រូបស្ពានកំពង់ក្ដីលើក្រដាសប្រាក់ជាតិ",
 
     placesEyebrow: "អ្វីដែលយើងមាន",
-    placesTitle: "ទីកន្លែងទេសចរណ៍នៅ<em>កំពង់ក្ដី</em>",
+    placesTitle: "ទីកន្លែងទេសចរណ៍នៅ<em>ស្រុកជីក្រែង</em>",
     placesLead: "ចុចលើទីកន្លែងទាំង ៦ ខាងក្រោម ដើម្បីអានរឿងរ៉ាវក្នុងស្រុក និងបង្ហាញទីតាំងលើផែនទី Google ផ្ទាល់។",
     pinOnMap: "មើលលើផែនទី",
     bestTimeLabel: "ពេលវេលាល្អ",
@@ -163,24 +163,24 @@ export const UI_TEXT = {
 
     activitiesEyebrow: "សកម្មភាពទេសចរណ៍",
     activitiesTitle: "<em>សកម្មភាព</em> និងបទពិសោធន៍គួរធ្វើ",
-    activitiesLead: "មិនថាអ្នកមានពេល ១ ម៉ោងតាមផ្លូវជាតិលេខ៦ ឬពេលរសៀលដ៏ស្ងប់ស្ងាត់ នេះជាសកម្មភាពដែលភ្ញៀវទេសចរមិនគួររំលង។",
+    activitiesLead: "មិនថាអ្នកមានពេល ១ ម៉ោងតាមផ្លូវជាតិលេខ៦ ឬពេលរសៀលដ៏ស្ងប់ស្ងាត់នៅស្រុកជីក្រែង នេះជាសកម្មភាពដែលភ្ញៀវទេសចរមិនគួររំលង។",
 
     diningEyebrow: "ភោជនីយដ្ឋាន កាហ្វេ និងហាងនំប៉័ង",
     diningTitle: "កន្លែង<em>ញ៉ាំអាហារ និងជួបជុំ</em>ពេញនិយម",
-    diningLead: "ចាប់ពីភោជនីយដ្ឋានគ្រួសារក្បែរស្ពាននាគ ដល់ហាងកាហ្វេត្រជាក់ៗ និងហាងនំប៉័ងក្ដៅៗតាមផ្លូវជាតិលេខ៦។",
+    diningLead: "ឈប់សម្រាកនៅហ្គាឡឺរី កាហ្វេ ក្បែររង្វង់មូលជីក្រែង ឬហាងកាហ្វេតាមដងផ្លូវជាតិលេខ៦។",
     filterAll: "ទាំងអស់",
     filterRestaurant: "ភោជនីយដ្ឋាន",
     filterCoffee: "កាហ្វេ និងតែ",
     filterBakery: "ហាងនំប៉័ង",
     viewOnMap: "មើលលើផែនទី ↗",
 
-    galleryEyebrow: "បណ្ដុំរូបភាពភូមិ",
-    galleryTitle: "ទិដ្ឋភាពដ៏ស្រស់ស្អាតនៃ<em>កំពង់ក្ដី</em>",
+    galleryEyebrow: "បណ្ដុំរូបភាពស្រុកជីក្រែង",
+    galleryTitle: "ទិដ្ឋភាពដ៏ស្រស់ស្អាតនៃ<em>ស្រុកជីក្រែង</em>",
     galleryLead: "ចុចលើរូបភាពណាមួយ ដើម្បីពង្រីកមើលពេញអេក្រង់។",
 
     foodEyebrow: "ម្ហូបដែលអ្នកត្រូវតែសាក",
-    foodTitle: "រសជាតិដើមនៃ<em>ផ្សារកំពង់ក្ដី</em>",
-    foodLead: "មកដល់កំពង់ក្ដី កុំភ្លេចភ្លក្សក្រឡានដុតឈ្ងុយៗ នំបញ្ចុកស្រុកស្រែ និងបង្អែមតាមផ្លូវ។",
+    foodTitle: "រសជាតិដើមនៃ<em>ស្រុកជីក្រែង</em>",
+    foodLead: "មកដល់ស្រុកជីក្រែង កុំភ្លេចភ្លក្សក្រឡានដុតឈ្ងុយៗ នំបញ្ចុកស្រុកស្រែ និងបង្អែមតាមផ្លូវ។",
     foodFilterAll: "ម្ហូបទាំងអស់",
     foodFilterSnacks: "នំតាមផ្លូវ",
     foodFilterBowls: "អាហារពេលព្រឹក",
@@ -188,7 +188,7 @@ export const UI_TEXT = {
 
     mapEyebrow: "រៀបចំដំណើរកម្សាន្ត",
     mapTitle: "ស្វែងរកយើងលើ<em>ផែនទី Google</em>",
-    mapLead: "ចុចជ្រើសរើសទីតាំងខាងក្រោម ដើម្បីមើលស្ពានប្រាប់ទិស ហាងកាហ្វេ ផ្សារកំពង់ក្ដី និងវត្តកំពង់ក្ដី។",
+    mapLead: "ចុចជ្រើសរើសទីតាំងខាងក្រោម ដើម្បីមើលស្ពានប្រាប់ទិស ហ្គាឡឺរី កាហ្វេ ផ្សារកំពង់ក្ដី និងវត្តកំពង់ក្ដី។",
     openGoogleMaps: "បើកក្នុង Google Maps ↗",
     directionsSiemReap: "ផ្លូវទៅពីក្រុងសៀមរាប",
 
@@ -197,15 +197,15 @@ export const UI_TEXT = {
     guide1Title: "ការធ្វើដំណើរ",
     guide1Body: "ចម្ងាយ ៦០ គ.ម ភាគអាគ្នេយ៍ក្រុងសៀមរាប តាមផ្លូវជាតិលេខ៦ ប្រើពេលប្រហែល ១ ម៉ោងដោយរថយន្ត ឬម៉ូតូ។",
     guide2Title: "ពេលវេលាល្អបំផុត",
-    guide2Body: "គួរមកចន្លោះម៉ោង ៦:៣០–៩:០០ ព្រឹក ដើម្បីទទួលបានពន្លឺស្អាតលើក្បាលនាគ នំប៉័ងក្ដៅៗ និងបរិយាកាសផ្សារព្រឹក។",
+    guide2Body: "គួរមកចន្លោះម៉ោង ៦:៣០–៩:០០ ព្រឹក ដើម្បីទទួលបានពន្លឺស្អាតលើក្បាលនាគ កាហ្វេពេលព្រឹក និងបរិយាកាសផ្សារកំពង់ក្ដី។",
     guide3Title: "ដំណើរកម្សាន្តបន្ត",
     guide3Body: "អាចភ្ជាប់ដំណើរទៅភូមិកំពង់ឃ្លាំង ឬបន្តតាមផ្លូវជាតិលេខ៦ ទៅទស្សនាប្រាសាទសំបូរព្រៃគុក។",
     guide4Title: "សុជីវធម៌ក្នុងភូមិ",
     guide4Body: "ចូលទស្សនាស្ពានប្រាប់ទិសដោយឥតគិតថ្លៃ។ សូមស្លៀកពាក់សមរម្យពេលចូលវត្ត និងដាក់ប្រាក់រៀលរាយសម្រាប់ទិញនំផ្សារ។",
 
-    closingQuote: "រាល់ប្រឡោះស្ពានថ្មផ្ទុកនូវការចងចាំប្រាំបីសតវត្ស<br />ហើយស្នាមញញឹមអ្នក<em>កំពង់ក្ដី</em>តែងស្វាគមន៍អ្នកជានិច្ច។",
-    footerLocation: "ស្រុកជីក្រែង ខេត្តសៀមរាប ប្រទេសកម្ពុជា",
-    footerGreeting: "Welcome to Kampong Kdei Village"
+    closingQuote: "រាល់ប្រឡោះស្ពានថ្មផ្ទុកនូវការចងចាំប្រាំបីសតវត្ស<br />ហើយស្នាមញញឹមអ្នក<em>ស្រុកជីក្រែង</em>តែងស្វាគមន៍អ្នកជានិច្ច។",
+    footerLocation: "កំពង់ក្ដី • ខេត្តសៀមរាប ប្រទេសកម្ពុជា",
+    footerGreeting: "Welcome to Chi Kraeng District"
   }
 };
 
@@ -299,21 +299,21 @@ export const PLACES = [
     mapPin: "village",
     en: {
       kicker: "Lakeside Picnic",
-      tileTitle: "Tom Nob Makak",
+      tileTitle: "Tom Nob Mkak",
       tag: "Reservoir • Local Weekend Spot",
-      sub: "ទំនប់មកាក់",
-      title: "Tom Nob Makak Reservoir",
-      desc: "Just north of National Highway 6 in Chi Kraeng lies Tom Nob Makak — a wide, breezy irrigation reservoir surrounded by rice fields where Kampong Kdei families gather for sunset views and lakeside picnics.",
+      sub: "ទំនប់ម្កាក់",
+      title: "Tom Nob Mkak Reservoir",
+      desc: "Just north of National Highway 6 in Chi Kraeng District lies Tom Nob Mkak — a wide, breezy irrigation reservoir surrounded by rice fields where local families gather for sunset views and lakeside picnics.",
       bestTime: "Late afternoon (4:00–6:00 PM)",
       entry: "Free public lakeside"
     },
     km: {
-      kicker: "កន្លែងពិនិក",
-      tileTitle: "ទំនប់មកាក់",
+      kicker: "កន្លែងកម្សាន្ត",
+      tileTitle: "ទំនប់ម្កាក់",
       tag: "អាងទឹកធម្មជាតិ • លំហែចុងសប្ដាហ៍",
-      sub: "Tom Nob Makak",
-      title: "ទំនប់មកាក់",
-      desc: "ស្ថិតនៅភាគខាងជើងផ្លូវជាតិលេខ៦ ក្នុងស្រុកជីក្រែង ទំនប់មកាក់ជាអាងទឹកធំទូលាយមានខ្យល់អាកាសបរិសុទ្ធ អមដោយវាលស្រែ ដែលអ្នកភូមិនិយមមកអង្គុយលេង និងមើលថ្ងៃលិច។",
+      sub: "Tom Nob Mkak",
+      title: "ទំនប់ម្កាក់",
+      desc: "ស្ថិតនៅភាគខាងជើងផ្លូវជាតិលេខ៦ ក្នុងស្រុកជីក្រែង ទំនប់ម្កាក់ជាអាងទឹកធំទូលាយមានខ្យល់អាកាសបរិសុទ្ធ អមដោយវាលស្រែ ដែលអ្នកស្រុកនិយមមកអង្គុយលេងកម្សាន្ត និងមើលថ្ងៃលិច។",
       bestTime: "ពេលរសៀល (៤:០០–៦:០០)",
       entry: "ឥតគិតថ្លៃ"
     }
@@ -419,12 +419,12 @@ export const ACTIVITIES = [
     durationEn: "1–2 hrs • Afternoon",
     durationKm: "១–២ ម៉ោង • ពេលរសៀល",
     en: {
-      title: "Coffee Break & Sunset Picnic at Tom Nob Makak",
-      desc: "Grab iced lattes, matcha, or pastries from Gallery Coffee & Bakery, then relax by the breezy Tom Nob Makak reservoir as the sun sets over the water."
+      title: "Coffee Break & Sunset Picnic at Tom Nob Mkak",
+      desc: "Grab iced lattes, matcha, or pastries from Gallery Coffee & Bakery, then relax by the breezy Tom Nob Mkak reservoir as the sun sets over the water."
     },
     km: {
-      title: "សម្រាកផឹកកាហ្វេ និងពិនិកនៅទំនប់មកាក់",
-      desc: "ទិញកាហ្វេឡាតេ តែបៃតង ឬនំប៉័ងពីហ្គាឡឺរី កាហ្វេ រួចទៅអង្គុយលំហែស្រូបខ្យល់បរិសុទ្ធ និងមើលថ្ងៃលិចនៅទំនប់មកាក់។"
+      title: "សម្រាកផឹកកាហ្វេ និងដើរលេងនៅទំនប់ម្កាក់",
+      desc: "ទិញកាហ្វេឡាតេ តែបៃតង ឬនំប៉័ងពីហ្គាឡឺរី កាហ្វេ រួចទៅអង្គុយលំហែស្រូបខ្យល់បរិសុទ្ធ និងមើលថ្ងៃលិចនៅទំនប់ម្កាក់។"
     }
   },
   {
@@ -728,12 +728,12 @@ export const MAP_PINS = {
     external: "https://www.google.com/maps/search/?api=1&query=Wat+Kampong+Kdei+Siem+Reap+Cambodia"
   },
   village: {
-    tabEn: "Village Area",
-    tabKm: "ទូទាំងភូមិ",
-    labelEn: "Kampong Kdei Village & Chi Kraeng District",
-    labelKm: "ភូមិកំពង់ក្ដី និងស្រុកជីក្រែង",
+    tabEn: "Chi Kraeng Area",
+    tabKm: "ស្រុកជីក្រែង",
+    labelEn: "Chi Kraeng District & Kampong Kdei",
+    labelKm: "ស្រុកជីក្រែង និងភូមិកំពង់ក្ដី",
     coords: "13.12770° N, 104.34260° E • 60 km SE of Siem Reap",
-    embed: "https://maps.google.com/maps?q=Kampong+Kdei,+Siem+Reap,+Cambodia&t=&z=14&ie=UTF8&iwloc=&output=embed",
-    external: "https://www.google.com/maps/search/?api=1&query=Kampong+Kdei+Siem+Reap+Cambodia"
+    embed: "https://maps.google.com/maps?q=Chi+Kraeng+District,+Siem+Reap,+Cambodia&t=&z=13&ie=UTF8&iwloc=&output=embed",
+    external: "https://www.google.com/maps/search/?api=1&query=Chi+Kraeng+District+Siem+Reap+Cambodia"
   }
 };
