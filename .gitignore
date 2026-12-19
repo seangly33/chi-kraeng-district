@@ -1,4 +1,19 @@
+# OS & Editor
 .DS_Store
 Thumbs.db
-*.log
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Dependencies & Logs
 node_modules/
+*.log
+
+# Environment & Build
+.env
+.env.*
+.vercel/
+dist/
+
+# Local Tooling
+.impeccable/
