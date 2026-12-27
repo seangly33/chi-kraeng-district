@@ -1498,6 +1498,12 @@
   transition: none;
 }
 
+.lightbox-viewport img[src$=".svg"] {
+  background: var(--color-map-paper);
+  padding: var(--space-4);
+  border-radius: var(--radius-sm);
+}
+
 .lightbox-bar {
   display: flex;
   flex-wrap: wrap;
@@ -1698,11 +1704,64 @@
   font-weight: 500;
 }
 
-/* 7. REAL LIVE GOOGLE MAP, DISTRICT SIZE & BORDERS */
+/* 7. REAL LIVE GOOGLE MAP, OFFICIAL BOUNDARY MAP, DISTRICT SIZE & BORDERS */
 .district-scale-band {
   margin-top: var(--space-10);
   padding: var(--space-8) 0 var(--space-4);
   border-top: 1px solid var(--color-hairline);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+
+.official-map-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: var(--space-8);
+  align-items: start;
+}
+
+.official-map-figure {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.official-map-trigger {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: var(--space-4);
+  border: 1px solid var(--color-hairline);
+  border-radius: var(--radius-md);
+  background: var(--color-map-paper);
+  cursor: zoom-in;
+  transition: border-color 0.16s ease;
+}
+
+.official-map-trigger:hover {
+  border-color: var(--color-primary);
+}
+
+.official-map-trigger:hover .photo-zoom-pill,
+.official-map-trigger:focus-visible .photo-zoom-pill {
+  opacity: 1;
+}
+
+.official-map-trigger img {
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-xs);
+}
+
+.official-map-caption {
+  font-size: var(--text-meta);
+  color: var(--color-ink-muted);
+  line-height: 1.6;
+}
+
+.official-map-details {
   display: flex;
   flex-direction: column;
   gap: var(--space-6);
@@ -1723,8 +1782,8 @@
 
 .borders-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: var(--space-8);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-6);
 }
 
 .border-cell {
@@ -2202,6 +2261,7 @@
   .story-grid,
   .bento-showcase,
   .activities-editorial,
+  .official-map-layout,
   .map-layout,
   .guestbook-layout {
     grid-template-columns: minmax(0, 1fr);

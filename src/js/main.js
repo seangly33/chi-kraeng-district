@@ -5,9 +5,9 @@
  * district 2D & Google maps, guestbook, mobile drawer & lightbox.
  */
 
-import { GALLERY_ITEMS, PLACES } from "../data/content.js?v=26";
-import { getInitialLang, applyLanguage } from "./i18n.js?v=26";
-import { getInitialTheme, applyTheme } from "./theme.js?v=26";
+import { GALLERY_ITEMS, PLACES } from "../data/content.js?v=27";
+import { getInitialLang, applyLanguage } from "./i18n.js?v=27";
+import { getInitialTheme, applyTheme } from "./theme.js?v=27";
 import {
   renderDistrictOverview,
   renderPlaces,
@@ -19,12 +19,12 @@ import {
   renderDistrictMapScale,
   renderMapTabs,
   updateMapIframe
-} from "./renderers.js?v=26";
-import { createLightbox } from "./lightbox.js?v=26";
-import { createWeatherWidget } from "./weather.js?v=26";
-import { createExplorerSearch } from "./search.js?v=26";
-import { createGuestbook } from "./guestbook.js?v=26";
-import { createCommuneModal } from "./communeModal.js?v=26";
+} from "./renderers.js?v=27";
+import { createLightbox } from "./lightbox.js?v=27";
+import { createWeatherWidget } from "./weather.js?v=27";
+import { createExplorerSearch } from "./search.js?v=27";
+import { createGuestbook } from "./guestbook.js?v=27";
+import { createCommuneModal } from "./communeModal.js?v=27";
 
 const initialParams = new URLSearchParams(window.location.search);
 
@@ -377,6 +377,24 @@ function initInteractions() {
       syncUrlState();
     });
   });
+
+  const officialMapBtn = document.getElementById("officialMapZoomBtn");
+  if (officialMapBtn) {
+    const officialMapItems = [
+      {
+        src: "https://commons.wikimedia.org/wiki/Special:FilePath/1704_Chi_Kraeng_District.svg",
+        en: {
+          title: "Official Chi Kraeng District Boundary Map (Code 1704)",
+          loc: "2,315 km², 12 Communes & 155 Villages — NCDD / Wikimedia Commons"
+        },
+        km: {
+          title: "ផែនទីព្រំប្រទល់រដ្ឋបាលផ្លូវការនៃស្រុកជីក្រែង (កូដ ១៧០៤)",
+          loc: "ផ្ទៃដី ២,៣១៥ គ.ម² មាន ១២ ឃុំ និង ១៥៥ ភូមិ (NCDD / Wikimedia Commons)"
+        }
+      }
+    ];
+    officialMapBtn.addEventListener("click", () => lightbox.open(0, officialMapItems));
+  }
 
   // Live Google Map pin tabs (Landmarks + All 12 Communes)
   const mapCard = document.getElementById("googleMapCard");

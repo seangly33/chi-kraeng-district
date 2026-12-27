@@ -9,10 +9,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Battambang:wght@400;700&family=Inter:wght@400;500;600;700&family=Lora:wght@500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="src/styles/tokens.css?v=26" />
-  <link rel="stylesheet" href="src/styles/base.css?v=26" />
-  <link rel="stylesheet" href="src/styles/header.css?v=26" />
-  <link rel="stylesheet" href="src/styles/sections.css?v=26" />
+  <link rel="stylesheet" href="src/styles/tokens.css?v=27" />
+  <link rel="stylesheet" href="src/styles/base.css?v=27" />
+  <link rel="stylesheet" href="src/styles/header.css?v=27" />
+  <link rel="stylesheet" href="src/styles/sections.css?v=27" />
 </head>
 <body>
   <a class="skip-link" href="#main-content" data-i18n="skipLink">Skip to main content</a>
@@ -510,14 +510,40 @@
           </aside>
         </div>
 
-        <!-- District Size, 4-Direction Borders & Landscape Scale -->
+        <!-- Official Administrative Boundary Map, District Size & Borders -->
         <div class="district-scale-band">
-          <div class="scale-head">
-            <h3 data-i18n="mapSizeTitle">District Size and Borders</h3>
-            <p data-i18n="mapSizeSubtitle">2,315 km², about 22% of Siem Reap Province across 12 communes and 155 villages.</p>
-          </div>
+          <div class="official-map-layout">
+            <figure class="official-map-figure">
+              <button
+                type="button"
+                class="official-map-trigger"
+                id="officialMapZoomBtn"
+                data-i18n-aria="officialMapZoomAria"
+                aria-label="Zoom official Chi Kraeng District administrative boundary map"
+              >
+                <img
+                  src="https://commons.wikimedia.org/wiki/Special:FilePath/1704_Chi_Kraeng_District.svg"
+                  alt="Official NCDD administrative boundary map of Chi Kraeng District (Code 1704) in Siem Reap Province"
+                  width="800"
+                  height="756"
+                  loading="lazy"
+                />
+                <span class="photo-zoom-pill" data-i18n="photoZoomLabel">Zoom</span>
+              </button>
+              <figcaption class="official-map-caption" data-i18n="officialMapCaption">
+                Official NCDD administrative boundary map of Chi Kraeng District (Code 1704) in Siem Reap Province (Wikimedia Commons, CC BY-SA 4.0). Click map to zoom.
+              </figcaption>
+            </figure>
 
-          <div class="borders-grid" id="districtBordersGrid"></div>
+            <div class="official-map-details">
+              <div class="scale-head">
+                <h3 data-i18n="mapSizeTitle">District Size and Borders</h3>
+                <p data-i18n="mapSizeSubtitle">2,315 km², about 22% of Siem Reap Province across 12 communes and 155 villages.</p>
+              </div>
+
+              <div class="borders-grid" id="districtBordersGrid"></div>
+            </div>
+          </div>
 
           <div class="zones-block">
             <h4 data-i18n="mapZoneHeading">North to South Village Landscape</h4>
@@ -710,6 +736,6 @@
     </div>
   </div>
 
-  <script type="module" src="src/js/main.js?v=26"></script>
+  <script type="module" src="src/js/main.js?v=27"></script>
 </body>
 </html>

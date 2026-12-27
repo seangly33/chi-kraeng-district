@@ -4,8 +4,8 @@
  * 3-column directory with Prev/Next commune switching and a verified Google Map jump.
  */
 
-import { UI_TEXT, DISTRICT_COMMUNES } from "../data/content.js?v=26";
-import { COMMUNE_VILLAGES } from "../data/villages.js?v=26";
+import { UI_TEXT, DISTRICT_COMMUNES } from "../data/content.js?v=27";
+import { COMMUNE_VILLAGES } from "../data/villages.js?v=27";
 
 const KHMER_DIGITS = ["០", "១", "២", "៣", "៤", "៥", "៦", "៧", "៨", "៩"];
 
