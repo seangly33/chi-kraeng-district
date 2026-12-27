@@ -6,8 +6,8 @@
  *   South/SE: Chi Kraeng (SW), Anlong Samnar (Far SW, Tonle Sap), Spean Tnaot (SSE), Lveaeng Ruessei (SE)
  */
 
-import { UI_TEXT, DISTRICT_COMMUNES } from "../data/content.js?v=24";
-import { COMMUNE_VILLAGES } from "../data/villages.js?v=24";
+import { UI_TEXT, DISTRICT_COMMUNES } from "../data/content.js?v=25";
+import { COMMUNE_VILLAGES } from "../data/villages.js?v=25";
 
 const SVG_NS = "http://www.w3.org/2000/svg";
 const KHMER_DIGITS = ["០", "១", "២", "៣", "៤", "៥", "៦", "៧", "៨", "៩"];
@@ -195,7 +195,7 @@ function svgEl(tag, attrs = {}, text = "") {
   return node;
 }
 
-export function createDistrict2DMap({ getLang, onOpenPhotos, onLocateOnGoogleMap, onOpenInAtlas }) {
+export function createDistrict2DMap({ getLang, onOpenPhotos, onSelectVillage, onLocateOnGoogleMap, onOpenInAtlas }) {
   let activeId = "kampong-kdei";
   let showLandmarks = true;
 
@@ -253,7 +253,17 @@ export function createDistrict2DMap({ getLang, onOpenPhotos, onLocateOnGoogleMap
       cardVillagesList.replaceChildren();
       villages.forEach((v, idx) => {
         const li = document.createElement("li");
-        li.className = "village-pill-row";
+        li.className = "village-pill-item";
+
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "village-pill-row village-map-chip";
+        btn.setAttribute(
+          "aria-label",
+          lang === "km"
+            ? `មើលផែនទី ភូមិ${v.km}`
+            : `Show ${v.en} village on Google Map`
+        );
 
         const num = document.createElement("span");
         num.className = "village-num";
@@ -263,7 +273,12 @@ export function createDistrict2DMap({ getLang, onOpenPhotos, onLocateOnGoogleMap
         name.className = "village-name";
         name.textContent = lang === "km" ? `ភូមិ${v.km}` : v.en;
 
-        li.append(num, name);
+        btn.append(num, name);
+        btn.addEventListener("click", () => {
+          if (onSelectVillage) onSelectVillage(commune.id, idx);
+        });
+
+        li.appendChild(btn);
         cardVillagesList.appendChild(li);
       });
     }

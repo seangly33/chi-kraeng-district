@@ -54,6 +54,7 @@ export const UI_TEXT = {
     searchCountOne: "1 match found",
     searchCountMany: "{n} matches found",
     searchJump: "Jump to section",
+    searchMapBtn: "View map",
 
     storyTitle: "A living piece of Angkorian history",
     storyP1:
@@ -89,6 +90,10 @@ export const UI_TEXT = {
     communeModalPrev: "Previous",
     communeModalNext: "Next",
     villagesListHeading: "All {n} villages in {commune}",
+    villageMapHint: "Tap any village below to open its live map.",
+    villageMapBtn: "Map",
+    villageDirectionsBtn: "Directions",
+    villageMapClose: "Hide map",
     seasonsHeading: "When to visit Chi Kraeng",
 
     placesTitle: "Eight Places Across Town and Villages",
@@ -249,6 +254,7 @@ export const UI_TEXT = {
     searchCountOne: "រកឃើញ ១ លទ្ធផល",
     searchCountMany: "រកឃើញ {n} លទ្ធផល",
     searchJump: "ទៅកាន់ទីតាំង",
+    searchMapBtn: "មើលផែនទី",
 
     storyTitle: "មរតកសម័យអង្គរដែលនៅរស់រវើក",
     storyP1:
@@ -284,6 +290,10 @@ export const UI_TEXT = {
     communeModalPrev: "ឃុំមុន",
     communeModalNext: "ឃុំបន្ទាប់",
     villagesListHeading: "ភូមិទាំង {n} ក្នុងឃុំ{commune}",
+    villageMapHint: "ចុចលើឈ្មោះភូមិណាមួយខាងក្រោម ដើម្បីមើលផែនទីភូមិនោះផ្ទាល់។",
+    villageMapBtn: "ផែនទី",
+    villageDirectionsBtn: "ផ្លូវទៅ",
+    villageMapClose: "បិទផែនទី",
     seasonsHeading: "រដូវកាលល្អសម្រាប់ការមកលេងស្រុកជីក្រែង",
 
     placesTitle: "ទីកន្លែងសំខាន់ទាំង ៨ ក្នុងទីរួមស្រុក និងតាមភូមិ",

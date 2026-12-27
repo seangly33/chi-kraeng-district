@@ -5,9 +5,10 @@
  * district 2D & Google maps, guestbook, mobile drawer & lightbox.
  */
 
-import { GALLERY_ITEMS, PLACES, DISTRICT_COMMUNES } from "../data/content.js?v=24";
-import { getInitialLang, applyLanguage } from "./i18n.js?v=24";
-import { getInitialTheme, applyTheme } from "./theme.js?v=24";
+import { GALLERY_ITEMS, PLACES, DISTRICT_COMMUNES } from "../data/content.js?v=25";
+import { COMMUNE_VILLAGES, buildVillageMapUrls } from "../data/villages.js?v=25";
+import { getInitialLang, applyLanguage } from "./i18n.js?v=25";
+import { getInitialTheme, applyTheme } from "./theme.js?v=25";
 import {
   renderDistrictOverview,
   renderPlaces,
@@ -19,13 +20,13 @@ import {
   renderDistrictMapScale,
   renderMapTabs,
   updateMapIframe
-} from "./renderers.js?v=24";
-import { createLightbox } from "./lightbox.js?v=24";
-import { createWeatherWidget } from "./weather.js?v=24";
-import { createExplorerSearch } from "./search.js?v=24";
-import { createGuestbook } from "./guestbook.js?v=24";
-import { createDistrict2DMap } from "./map2d.js?v=24";
-import { createCommuneModal } from "./communeModal.js?v=24";
+} from "./renderers.js?v=25";
+import { createLightbox } from "./lightbox.js?v=25";
+import { createWeatherWidget } from "./weather.js?v=25";
+import { createExplorerSearch } from "./search.js?v=25";
+import { createGuestbook } from "./guestbook.js?v=25";
+import { createDistrict2DMap } from "./map2d.js?v=25";
+import { createCommuneModal } from "./communeModal.js?v=25";
 
 const initialParams = new URLSearchParams(window.location.search);
 
@@ -51,10 +52,44 @@ const communeModal = createCommuneModal({
     jumpToMap(pinKey);
   }
 });
+function focusVillageOnGoogleMap(communeId, villageIdx) {
+  const commune = DISTRICT_COMMUNES.find((c) => c.id === communeId);
+  const village = COMMUNE_VILLAGES[communeId]?.villages?.[villageIdx];
+  if (!commune || !village) return;
+
+  const urls = buildVillageMapUrls(village, commune);
+  const isKm = state.lang === "km";
+  const label = isKm
+    ? `ភូមិ${village.km} (ឃុំ${commune.km.name})`
+    : `${village.en} Village (${commune.en.name} Commune)`;
+  const coords = isKm
+    ? `ឃុំ${commune.km.name} ស្រុកជីក្រែង ខេត្តសៀមរាប`
+    : `${commune.en.name} Commune, Chi Kraeng District, Siem Reap`;
+
+  const frame = document.getElementById("googleMapFrame");
+  const labelEl = document.getElementById("activePinLabel");
+  const coordsEl = document.getElementById("activePinCoords");
+  const linkEl = document.getElementById("openGoogleMapsLink");
+
+  if (frame) {
+    frame.src = urls.embed;
+    frame.title = `Google Map: ${label}`;
+  }
+  if (labelEl) labelEl.textContent = label;
+  if (coordsEl) coordsEl.textContent = coords;
+  if (linkEl) linkEl.href = urls.external;
+
+  const gmap = document.getElementById("googleMapCard");
+  if (gmap) gmap.scrollIntoView({ behavior: "smooth", block: "center" });
+}
+
 const map2d = createDistrict2DMap({
   getLang: () => state.lang,
   onOpenPhotos: (communeId) => {
     communeModal.open(communeId);
+  },
+  onSelectVillage: (communeId, villageIdx) => {
+    focusVillageOnGoogleMap(communeId, villageIdx);
   },
   onLocateOnGoogleMap: (pinKey) => {
     state.activeMapPin = pinKey;
@@ -103,12 +138,16 @@ const search = createExplorerSearch({
     state.activePlaceId = placeId;
     renderPlaces(state);
   },
-  onSelectCommune: (communeId) => {
+  onSelectCommune: (communeId, villageIdx = -1) => {
     state.communeFilter = "all";
     syncFilterButtons();
     renderDistrictOverview(state);
     map2d.selectCommune(communeId);
-    communeModal.open(communeId);
+    communeModal.open(communeId, villageIdx);
+  },
+  onSelectVillageMap: (communeId, villageIdx) => {
+    map2d.selectCommune(communeId);
+    focusVillageOnGoogleMap(communeId, villageIdx);
   },
   onSelectSchool: (schoolId) => {
     state.schoolFilter = "all";

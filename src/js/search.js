@@ -12,8 +12,8 @@ import {
   ACTIVITIES,
   DINING_SPOTS,
   MUST_TRY_FOODS
-} from "../data/content.js?v=24";
-import { COMMUNE_VILLAGES } from "../data/villages.js?v=24";
+} from "../data/content.js?v=25";
+import { COMMUNE_VILLAGES } from "../data/villages.js?v=25";
 
 function buildSearchIndex() {
   const entries = [];
@@ -50,11 +50,12 @@ function buildSearchIndex() {
       haystack: `${c.en.name} ${c.en.khmer} ${c.en.role} ${c.en.desc} ${c.km.name} ${c.km.role} ${c.km.desc}`.toLowerCase()
     });
 
-    villages.forEach((v) => {
+    villages.forEach((v, vIdx) => {
       entries.push({
         tripKey: null,
         section: `#commune-${c.id}`,
         communeId: c.id,
+        villageIdx: vIdx,
         enCat: "Village",
         kmCat: "ភូមិ",
         enTitle: `${v.en} (${v.km})`,
@@ -126,7 +127,7 @@ function buildSearchIndex() {
   return entries;
 }
 
-export function createExplorerSearch({ getLang, onSelectPlace, onSelectCommune, onSelectSchool }) {
+export function createExplorerSearch({ getLang, onSelectPlace, onSelectCommune, onSelectVillageMap, onSelectSchool }) {
   const index = buildSearchIndex();
   const input = document.getElementById("districtSearchInput");
   const clearBtn = document.getElementById("districtSearchClear");
@@ -192,6 +193,17 @@ export function createExplorerSearch({ getLang, onSelectPlace, onSelectCommune, 
       const actions = document.createElement("div");
       actions.className = "search-result-actions";
 
+      if (typeof item.villageIdx === "number" && item.communeId && onSelectVillageMap) {
+        const mapBtn = document.createElement("button");
+        mapBtn.type = "button";
+        mapBtn.className = "btn btn-primary btn-sm";
+        mapBtn.textContent = dict.searchMapBtn;
+        mapBtn.addEventListener("click", () => {
+          onSelectVillageMap(item.communeId, item.villageIdx);
+        });
+        actions.appendChild(mapBtn);
+      }
+
       const jumpBtn = document.createElement("a");
       jumpBtn.className = "btn btn-outline btn-sm";
       jumpBtn.href = item.section;
@@ -200,7 +212,7 @@ export function createExplorerSearch({ getLang, onSelectPlace, onSelectCommune, 
         if (item.placeId && onSelectPlace) onSelectPlace(item.placeId);
         if (item.communeId && onSelectCommune) {
           e.preventDefault();
-          onSelectCommune(item.communeId);
+          onSelectCommune(item.communeId, typeof item.villageIdx === "number" ? item.villageIdx : -1);
         }
         if (item.schoolId && onSelectSchool) {
           e.preventDefault();

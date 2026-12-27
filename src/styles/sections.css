@@ -673,10 +673,78 @@
 }
 
 .commune-modal-desc {
-  margin: 0 0 var(--space-6);
+  margin: 0 0 var(--space-2);
   max-width: 72ch;
   font-size: var(--text-small);
   color: var(--color-ink-secondary);
+}
+
+.commune-modal-hint {
+  margin: 0 0 var(--space-5);
+  font-size: var(--text-meta);
+  font-weight: 600;
+  color: var(--color-primary);
+}
+
+.village-map-panel {
+  margin-bottom: var(--space-6);
+  padding-bottom: var(--space-6);
+  border-bottom: 1px solid var(--color-hairline);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.village-map-panel[hidden] {
+  display: none;
+}
+
+.village-map-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.village-map-titles {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.village-map-titles strong {
+  font-family: var(--font-display);
+  font-size: var(--text-lead);
+  color: var(--color-ink);
+}
+
+.village-map-titles span {
+  font-size: var(--text-meta);
+  color: var(--color-ink-muted);
+}
+
+.village-map-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.village-map-frame-wrap {
+  position: relative;
+  height: 300px;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--color-hairline);
+  background: var(--color-surface-sage);
+}
+
+.village-map-frame-wrap iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
 }
 
 .village-photo-grid {
@@ -685,17 +753,35 @@
   padding: 0;
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: var(--space-3) var(--space-8);
+  gap: var(--space-2) var(--space-6);
 }
 
-.village-dir-card {
-  display: grid;
-  grid-template-columns: 32px minmax(0, 1fr);
-  align-items: baseline;
-  gap: var(--space-2);
-  padding: var(--space-3) 0;
-  border-bottom: 1px solid var(--color-hairline);
+.village-dir-item {
   min-width: 0;
+  border-bottom: 1px solid var(--color-hairline);
+}
+
+.village-dir-btn {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 30px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-2);
+  border: 0;
+  border-radius: var(--radius-xs);
+  background: transparent;
+  color: var(--color-ink);
+  text-align: left;
+  transition: background-color 0.16s ease, color 0.16s ease;
+}
+
+.village-dir-btn:hover {
+  background: var(--color-surface-tint);
+}
+
+.village-dir-btn.is-active {
+  background: var(--color-primary-soft);
 }
 
 .village-dir-names {
@@ -703,6 +789,13 @@
   flex-direction: column;
   gap: var(--space-1);
   min-width: 0;
+}
+
+.village-map-tag {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  white-space: nowrap;
 }
 
 .photo-zoom-pill {
@@ -744,14 +837,35 @@
   color: var(--color-primary);
 }
 
+.village-pill-item {
+  border-bottom: 1px solid var(--color-hairline);
+}
+
 .village-pill-row {
   display: grid;
   grid-template-columns: 26px minmax(0, 1fr);
   align-items: baseline;
   gap: var(--space-1);
   padding: var(--space-1) 0;
-  border-bottom: 1px solid var(--color-hairline);
   font-size: var(--text-meta);
+}
+
+.village-map-chip {
+  width: 100%;
+  border: 0;
+  border-radius: var(--radius-xs);
+  background: transparent;
+  padding: var(--space-1) var(--space-1);
+  text-align: left;
+  transition: background-color 0.16s ease, color 0.16s ease;
+}
+
+.village-map-chip:hover {
+  background: var(--color-primary-soft);
+}
+
+.village-map-chip:hover .village-name {
+  color: var(--color-primary);
 }
 
 .village-num {

@@ -9,10 +9,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Battambang:wght@400;700&family=Inter:wght@400;500;600;700&family=Lora:wght@500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="src/styles/tokens.css?v=24" />
-  <link rel="stylesheet" href="src/styles/base.css?v=24" />
-  <link rel="stylesheet" href="src/styles/header.css?v=24" />
-  <link rel="stylesheet" href="src/styles/sections.css?v=24" />
+  <link rel="stylesheet" href="src/styles/tokens.css?v=25" />
+  <link rel="stylesheet" href="src/styles/base.css?v=25" />
+  <link rel="stylesheet" href="src/styles/header.css?v=25" />
+  <link rel="stylesheet" href="src/styles/sections.css?v=25" />
 </head>
 <body>
   <a class="skip-link" href="#main-content" data-i18n="skipLink">Skip to main content</a>
@@ -707,6 +707,32 @@
       </div>
       <div class="commune-modal-body" id="communeModalBody">
         <p class="commune-modal-desc" id="communeModalDesc"></p>
+        <p class="commune-modal-hint" id="communeModalHint" data-i18n="villageMapHint">Tap any village below to open its live map.</p>
+
+        <div class="village-map-panel" id="communeModalMapBox" hidden>
+          <div class="village-map-head">
+            <div class="village-map-titles">
+              <strong id="communeModalMapTitle"></strong>
+              <span id="communeModalMapSub"></span>
+            </div>
+            <div class="village-map-actions">
+              <a class="btn btn-primary btn-sm" id="communeModalMapExternal" href="#" target="_blank" rel="noopener noreferrer" data-i18n="openGoogleMaps">Open Google Maps</a>
+              <a class="btn btn-outline btn-sm" id="communeModalMapDir" href="#" target="_blank" rel="noopener noreferrer" data-i18n="villageDirectionsBtn">Directions</a>
+              <button type="button" class="btn btn-outline btn-sm" id="communeModalMapClose" data-i18n="villageMapClose">Hide map</button>
+            </div>
+          </div>
+          <div class="village-map-frame-wrap">
+            <iframe
+              id="communeModalMapFrame"
+              title="Village Google Map"
+              src="about:blank"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+
         <ol class="village-photo-grid" id="communeModalGrid"></ol>
       </div>
     </div>
@@ -754,6 +780,6 @@
     </div>
   </div>
 
-  <script type="module" src="src/js/main.js?v=24"></script>
+  <script type="module" src="src/js/main.js?v=25"></script>
 </body>
 </html>

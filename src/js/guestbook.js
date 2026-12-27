@@ -4,7 +4,7 @@
  * Renders all text strictly via textContent (zero innerHTML).
  */
 
-import { UI_TEXT, PLACES, SEED_GUESTBOOK } from "../data/content.js?v=24";
+import { UI_TEXT, PLACES, SEED_GUESTBOOK } from "../data/content.js?v=25";
 
 const STORAGE_KEY = "chi_kraeng_guestbook_v1";
 const MAX_MSG_LEN = 280;
