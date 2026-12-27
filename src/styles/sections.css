@@ -1,8 +1,8 @@
 /* ==========================================================================
    Page Sections: Editorial Magazine Architecture for Chi Kraeng District
    Full-Bleed Hero + Live Weather, Search Bar, Story, 12-Commune Photo Atlas,
-   Bento Places, Photo-Led Activities & Ruled Ledger, Cafes & Market Shops,
-   Photo Gallery, Must-Try Foods, Ruled Trip Planner, Map, Guestbook & Footer
+   Bento Places, Public Schools, Photo-Led Activities & Ruled Ledger,
+   Cafes & Market Shops, Photo Gallery, Must-Try Foods, District Maps & Footer
    ========================================================================== */
 
 /* 1. FULL-BLEED ARCHITECTURAL HERO (Original Spean Praptos Design Preserved in Light & Dark Modes) */
@@ -14,6 +14,10 @@
   background: var(--color-hero-bg);
   color: var(--color-hero-ink);
   overflow: clip;
+}
+
+.hero :focus-visible {
+  outline-color: var(--color-hero-accent);
 }
 
 .hero-bg {
@@ -28,6 +32,13 @@
   object-position: center 42%;
   transform: scale(1.03);
   animation: heroDrift 22s ease-in-out infinite alternate;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-bg img {
+    animation: none;
+    transform: none;
+  }
 }
 
 @keyframes heroDrift {
@@ -69,6 +80,7 @@
   font-size: var(--text-h1);
   font-weight: 600;
   color: var(--color-hero-ink);
+  text-shadow: var(--shadow-hero-text);
 }
 
 .hero-subtitle {
@@ -97,10 +109,12 @@
   min-height: 44px;
   font-size: var(--text-small);
   font-weight: 600;
+  line-height: 1.5;
   color: var(--color-hero-ink);
   border-bottom: 1.5px solid var(--color-hero-border);
   padding-bottom: var(--space-1);
-  transition: border-color 0.16s ease, color 0.16s ease;
+  cursor: pointer;
+  transition: transform var(--dur-fast) var(--ease-out);
 }
 
 .hero-text-action:hover {
@@ -108,10 +122,14 @@
   border-bottom-color: var(--color-hero-accent);
 }
 
+.hero-text-action:active {
+  transform: translateY(1px);
+}
+
 .hero-stats {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--space-8);
+  gap: var(--space-6) var(--space-10);
   padding-top: var(--space-5);
   border-top: 1px solid var(--color-hero-border);
 }
@@ -169,9 +187,9 @@
 
 .search-clear-btn {
   position: absolute;
-  right: var(--space-2);
-  min-width: 40px;
-  min-height: 40px;
+  right: var(--space-1);
+  min-width: 44px;
+  min-height: 44px;
   border: 0;
   border-radius: var(--radius-xs);
   background: transparent;
@@ -179,11 +197,16 @@
   font-size: 1.35rem;
   display: grid;
   place-items: center;
+  transition: transform var(--dur-fast) var(--ease-out);
 }
 
 .search-clear-btn:hover {
   background: var(--color-surface-tint);
   color: var(--color-ink);
+}
+
+.search-clear-btn:active {
+  transform: scale(0.95);
 }
 
 .search-clear-btn[hidden] {
@@ -227,6 +250,11 @@
   background: var(--color-surface);
   color: var(--color-ink);
   border: 1px solid var(--color-hairline);
+  box-shadow: var(--shadow-xs);
+}
+
+.search-result-card:hover {
+  border-color: var(--color-border-strong);
 }
 
 .search-result-body {
@@ -247,19 +275,25 @@
   font-family: var(--font-sans);
   font-size: var(--text-small);
   font-weight: 700;
+  line-height: 1.55;
   color: var(--color-ink);
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
+  overflow-wrap: break-word;
+}
+
+html[lang="km"] .search-result-title {
+  line-height: 1.72;
 }
 
 .search-result-sub {
   margin: 0;
   font-size: var(--text-meta);
+  line-height: 1.55;
   color: var(--color-ink-secondary);
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
+  overflow-wrap: break-word;
+}
+
+html[lang="km"] .search-result-sub {
+  line-height: 1.72;
 }
 
 .search-result-actions {
@@ -309,6 +343,8 @@
   border-radius: var(--radius-md);
   overflow: hidden;
   aspect-ratio: 16 / 11;
+  box-shadow: var(--shadow-md);
+  background: var(--color-surface-clay);
 }
 
 .collage-primary img,
@@ -328,6 +364,8 @@
   border-radius: var(--radius-sm);
   overflow: hidden;
   border: 4px solid var(--color-bg);
+  box-shadow: var(--shadow-md);
+  background: var(--color-surface-clay);
 }
 
 .collage-badge {
@@ -337,6 +375,7 @@
   background: var(--color-surface);
   color: var(--color-ink);
   border: 1px solid var(--color-hairline);
+  box-shadow: var(--shadow-sm);
   padding: var(--space-3) var(--space-4);
   border-radius: var(--radius-sm);
   display: flex;
@@ -358,22 +397,30 @@
 .story-text p {
   margin: 0 0 var(--space-5);
   color: var(--color-ink-secondary);
-  max-width: 60ch;
+  max-width: 62ch;
 }
 
 .inline-link {
   display: inline-flex;
   align-items: center;
+  min-height: 44px;
   margin-top: var(--space-2);
   font-weight: 700;
   font-size: var(--text-small);
   color: var(--color-primary);
   border-bottom: 2px solid var(--color-primary);
   padding-bottom: var(--space-1);
+  cursor: pointer;
+  transition: transform var(--dur-fast) var(--ease-out);
 }
 
 .inline-link:hover {
   color: var(--color-primary-hover);
+  border-bottom-color: var(--color-primary-hover);
+}
+
+.inline-link:active {
+  transform: translateY(1px);
 }
 
 /* Ruled 3-Chapter Story Timeline (No Card Boxes) */
@@ -396,6 +443,7 @@
   font-size: var(--text-meta);
   font-weight: 700;
   color: var(--color-accent-dark);
+  font-variant-numeric: tabular-nums;
 }
 
 .chapter-col h3 {
@@ -435,6 +483,10 @@
   color: var(--color-primary);
   line-height: 1.25;
   font-variant-numeric: tabular-nums;
+}
+
+html[lang="km"] .fact-value {
+  line-height: 1.55;
 }
 
 .fact-label {
@@ -477,6 +529,8 @@
   aspect-ratio: 16 / 10;
   border-radius: var(--radius-sm);
   overflow: hidden;
+  border: 1px solid var(--color-hairline);
+  box-shadow: var(--shadow-xs);
   background: var(--color-surface-clay);
   color: var(--color-ink);
 }
@@ -484,14 +538,17 @@
 .commune-media-btn {
   display: block;
   width: 100%;
-  border: 0;
   padding: 0;
   cursor: pointer;
-  transition: box-shadow 0.16s ease, opacity 0.16s ease;
+  transition: transform var(--dur-fast) var(--ease-out);
 }
 
 .commune-media-btn:hover {
-  box-shadow: 0 0 0 2px var(--color-primary);
+  border-color: var(--color-primary);
+}
+
+.commune-media-btn:active {
+  transform: scale(0.985);
 }
 
 .commune-media img {
@@ -530,10 +587,10 @@
   color: inherit;
   text-align: left;
   cursor: pointer;
-  transition: color 0.16s ease;
 }
 
-.commune-title-btn:hover {
+.commune-title-btn:hover,
+.commune-item:hover .commune-title-btn {
   color: var(--color-primary);
   text-decoration: underline;
   text-underline-offset: 4px;
@@ -543,6 +600,7 @@
   font-family: var(--font-khmer);
   font-size: var(--text-small);
   font-weight: 600;
+  line-height: 1.65;
   color: var(--color-primary);
 }
 
@@ -567,15 +625,24 @@
 }
 
 .commune-villages-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   border: 1px solid var(--color-border-strong);
-  border-radius: var(--radius-xs);
+  border-radius: var(--radius-sm);
   background: transparent;
   padding: var(--space-2) var(--space-3);
-  min-height: 40px;
+  min-height: 44px;
   font-size: var(--text-meta);
   font-weight: 700;
+  line-height: 1.45;
   color: var(--color-ink);
-  transition: border-color 0.16s ease, color 0.16s ease, background-color 0.16s ease;
+  cursor: pointer;
+  transition: transform var(--dur-fast) var(--ease-out);
+}
+
+html[lang="km"] .commune-villages-toggle {
+  line-height: 1.6;
 }
 
 .commune-villages-toggle:hover,
@@ -585,18 +652,36 @@
   background: var(--color-primary-soft);
 }
 
+.commune-villages-toggle:active {
+  transform: translateY(1px) scale(0.985);
+}
+
 .commune-map-link {
+  display: inline-flex;
+  align-items: center;
   border: 0;
   background: transparent;
   padding: var(--space-2) 0;
-  min-height: 40px;
+  min-height: 44px;
   font-size: var(--text-meta);
   font-weight: 700;
+  line-height: 1.45;
   color: var(--color-primary);
+  cursor: pointer;
+  transition: transform var(--dur-fast) var(--ease-out);
+}
+
+html[lang="km"] .commune-map-link {
+  line-height: 1.6;
 }
 
 .commune-map-link:hover {
   text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.commune-map-link:active {
+  transform: translateY(1px);
 }
 
 /* Commune Villages Photo Modal (Opens Only When Clicking Any Commune) */
@@ -657,6 +742,7 @@
   font-size: var(--text-meta);
   font-weight: 700;
   color: var(--color-primary);
+  font-variant-numeric: tabular-nums;
 }
 
 .commune-modal-controls {
@@ -674,7 +760,7 @@
 
 .commune-modal-desc {
   margin: 0 0 var(--space-6);
-  max-width: 72ch;
+  max-width: 68ch;
   font-size: var(--text-small);
   color: var(--color-ink-secondary);
 }
@@ -707,17 +793,18 @@
 
 .photo-zoom-pill {
   position: absolute;
-  top: var(--space-2);
-  right: var(--space-2);
+  top: var(--space-3);
+  right: var(--space-3);
   padding: var(--space-1) var(--space-2);
   border-radius: var(--radius-xs);
   background: var(--color-hero-panel);
   color: var(--color-hero-ink);
   font-size: 0.75rem;
   font-weight: 700;
+  line-height: 1.45;
   opacity: 0;
   pointer-events: none;
-  transition: opacity 0.16s ease;
+  transition: opacity var(--dur-fast) var(--ease-out);
 }
 
 .gallery-item:hover .photo-zoom-pill,
@@ -733,14 +820,20 @@
   font-family: var(--font-display);
   font-size: var(--text-lead);
   font-weight: 600;
+  line-height: 1.45;
   color: var(--color-ink);
   min-width: 0;
+}
+
+html[lang="km"] .village-photo-name {
+  line-height: 1.65;
 }
 
 .village-photo-khmer {
   font-family: var(--font-khmer);
   font-size: var(--text-meta);
   font-weight: 600;
+  line-height: 1.65;
   color: var(--color-primary);
 }
 
@@ -749,12 +842,6 @@
   font-weight: 700;
   color: var(--color-accent-dark);
   font-variant-numeric: tabular-nums;
-}
-
-.village-name {
-  font-weight: 600;
-  color: var(--color-ink);
-  min-width: 0;
 }
 
 /* Ruled Seasonal Guide (No Box Clutter) */
@@ -786,6 +873,7 @@
   font-size: var(--text-meta);
   font-weight: 700;
   color: var(--color-accent-dark);
+  font-variant-numeric: tabular-nums;
 }
 
 .season-col h4 {
@@ -818,7 +906,12 @@
   align-items: flex-end;
   background: var(--color-hero-bg);
   color: var(--color-hero-ink);
-  scroll-margin-top: 88px;
+  box-shadow: var(--shadow-md);
+  scroll-margin-top: 92px;
+}
+
+.bento-featured :focus-visible {
+  outline-color: var(--color-hero-accent);
 }
 
 .bento-featured img {
@@ -866,6 +959,7 @@
   font-family: var(--font-khmer);
   font-size: var(--text-small);
   font-weight: 600;
+  line-height: 1.65;
   color: var(--color-hero-ink-muted);
 }
 
@@ -919,7 +1013,7 @@
 
 .bento-tile {
   position: relative;
-  border: 0;
+  border: 1px solid var(--color-hairline);
   padding: 0;
   border-radius: var(--radius-md);
   overflow: hidden;
@@ -928,11 +1022,16 @@
   background: var(--color-hero-bg);
   color: var(--color-hero-ink);
   opacity: 0.88;
-  transition: opacity 0.18s ease, box-shadow 0.18s ease;
+  cursor: pointer;
+  transition: opacity var(--dur-base) var(--ease-out), transform var(--dur-fast) var(--ease-out);
 }
 
 .bento-tile:hover {
   opacity: 1;
+}
+
+.bento-tile:active {
+  transform: scale(0.985);
 }
 
 .bento-tile.is-active {
@@ -1045,6 +1144,7 @@
   font-family: var(--font-khmer);
   font-size: var(--text-small);
   font-weight: 600;
+  line-height: 1.65;
   color: var(--color-primary);
 }
 
@@ -1088,6 +1188,8 @@
   border-radius: var(--radius-md);
   overflow: hidden;
   aspect-ratio: 16 / 11;
+  border: 1px solid var(--color-hairline);
+  box-shadow: var(--shadow-sm);
   background: var(--color-surface-clay);
   color: var(--color-ink);
 }
@@ -1142,6 +1244,8 @@
   border-radius: var(--radius-sm);
   overflow: hidden;
   aspect-ratio: 4 / 3;
+  border: 1px solid var(--color-hairline);
+  box-shadow: var(--shadow-xs);
   background: var(--color-surface-clay);
 }
 
@@ -1202,8 +1306,9 @@
 .activity-ledger-thumb {
   width: 148px;
   aspect-ratio: 16 / 10;
-  border-radius: var(--radius-xs);
+  border-radius: var(--radius-sm);
   overflow: hidden;
+  border: 1px solid var(--color-hairline);
   background: var(--color-surface-clay);
 }
 
@@ -1247,8 +1352,13 @@
   background: var(--color-surface);
   color: var(--color-ink);
   border: 1px solid var(--color-hairline);
+  box-shadow: var(--shadow-sm);
   display: flex;
   flex-direction: column;
+}
+
+.dining-card.is-featured {
+  border-top: 2px solid var(--color-primary);
 }
 
 .dining-card[hidden] {
@@ -1319,6 +1429,7 @@
   font-weight: 700;
   color: var(--color-accent-dark);
   white-space: nowrap;
+  font-variant-numeric: tabular-nums;
 }
 
 .dining-body p {
@@ -1338,14 +1449,25 @@
   color: var(--color-ink-secondary);
 }
 
+.dining-location {
+  color: var(--color-ink-secondary);
+}
+
 .dining-phones {
   font-weight: 700;
   color: var(--color-primary);
   font-variant-numeric: tabular-nums;
 }
 
+.dining-phones a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+}
+
 .dining-phones a:hover {
   text-decoration: underline;
+  text-underline-offset: 4px;
 }
 
 .dining-meta {
@@ -1371,16 +1493,31 @@
 }
 
 .dining-map-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
   border: 0;
   background: transparent;
   padding: var(--space-2) 0;
   font-size: var(--text-meta);
   font-weight: 700;
+  line-height: 1.45;
   color: var(--color-primary);
+  cursor: pointer;
+  transition: transform var(--dur-fast) var(--ease-out);
+}
+
+html[lang="km"] .dining-map-link {
+  line-height: 1.6;
 }
 
 .dining-map-link:hover {
   text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.dining-map-link:active {
+  transform: translateY(1px);
 }
 
 /* 5. PHOTO GALLERY & CLICK-TO-ZOOM LIGHTBOX */
@@ -1392,20 +1529,25 @@
 
 .gallery-item {
   position: relative;
-  border: 0;
+  border: 1px solid var(--color-hairline);
   padding: 0;
   border-radius: var(--radius-md);
   overflow: hidden;
   background: var(--color-hero-bg);
   color: var(--color-hero-ink);
+  box-shadow: var(--shadow-xs);
   aspect-ratio: 16 / 10;
   text-align: left;
   cursor: zoom-in;
-  transition: box-shadow 0.16s ease;
+  transition: transform var(--dur-fast) var(--ease-out);
 }
 
 .gallery-item:hover {
-  box-shadow: 0 0 0 2px var(--color-primary);
+  border-color: var(--color-primary);
+}
+
+.gallery-item:active {
+  transform: scale(0.985);
 }
 
 .gallery-item img {
@@ -1446,6 +1588,10 @@
   justify-content: center;
   padding: var(--space-5);
   overscroll-behavior: contain;
+}
+
+.lightbox :focus-visible {
+  outline-color: var(--color-hero-accent);
 }
 
 .lightbox[hidden] {
@@ -1491,7 +1637,7 @@
   height: auto;
   object-fit: contain;
   transform-origin: center center;
-  transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+  transition: transform 200ms var(--ease-out);
 }
 
 .lightbox-viewport.is-dragging img {
@@ -1567,9 +1713,9 @@
 }
 
 .lightbox-zoom-group .lb-btn {
-  min-width: 36px;
-  height: 36px;
-  padding: 0 var(--space-2);
+  min-width: 40px;
+  min-height: 40px;
+  padding: var(--space-1) var(--space-2);
   border: 0;
 }
 
@@ -1580,24 +1726,34 @@
 
 .lb-btn {
   min-width: 44px;
-  height: 44px;
-  padding: 0 var(--space-4);
+  min-height: 44px;
+  padding: var(--space-2) var(--space-4);
   border: 1px solid var(--color-hero-border);
   border-radius: var(--radius-pill);
   background: transparent;
   color: var(--color-hero-ink);
   font-size: var(--text-small);
   font-weight: 600;
+  line-height: 1.45;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: var(--space-2);
-  transition: background-color 0.16s ease, border-color 0.16s ease;
+  cursor: pointer;
+  transition: transform var(--dur-fast) var(--ease-out), opacity var(--dur-fast) var(--ease-out);
+}
+
+html[lang="km"] .lb-btn {
+  line-height: 1.6;
 }
 
 .lb-btn:hover:not(:disabled) {
   background: var(--color-lightbox-btn-hover);
   border-color: var(--color-hero-ink);
+}
+
+.lb-btn:active:not(:disabled) {
+  transform: scale(0.97);
 }
 
 .lb-btn--close {
@@ -1628,6 +1784,8 @@
   aspect-ratio: 16 / 10;
   border-radius: var(--radius-sm);
   overflow: hidden;
+  border: 1px solid var(--color-hairline);
+  box-shadow: var(--shadow-xs);
   background: var(--color-surface-clay);
   color: var(--color-ink);
 }
@@ -1670,6 +1828,7 @@
   font-family: var(--font-khmer);
   font-size: var(--text-small);
   font-weight: 600;
+  line-height: 1.65;
   color: var(--color-primary);
 }
 
@@ -1736,12 +1895,18 @@
   border: 1px solid var(--color-hairline);
   border-radius: var(--radius-md);
   background: var(--color-map-paper);
+  box-shadow: var(--shadow-sm);
   cursor: zoom-in;
-  transition: border-color 0.16s ease;
+  overflow: hidden;
+  transition: transform var(--dur-fast) var(--ease-out);
 }
 
 .official-map-trigger:hover {
   border-color: var(--color-primary);
+}
+
+.official-map-trigger:active {
+  transform: scale(0.99);
 }
 
 .official-map-trigger:hover .photo-zoom-pill,
@@ -1759,6 +1924,10 @@
   font-size: var(--text-meta);
   color: var(--color-ink-muted);
   line-height: 1.6;
+}
+
+html[lang="km"] .official-map-caption {
+  line-height: 1.8;
 }
 
 .official-map-details {
@@ -1871,6 +2040,7 @@
 .zone-fill--2 {
   width: 35%;
   background: var(--color-accent);
+  color: var(--color-accent-ink);
 }
 
 .zone-fill--3 {
@@ -1890,6 +2060,7 @@
   color: var(--color-ink);
   border: 1px solid var(--color-hairline);
   border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
   overflow: hidden;
   display: flex;
   flex-direction: column;
@@ -1904,6 +2075,10 @@
   gap: var(--space-4);
 }
 
+.map-toolbar .filter-bar {
+  gap: var(--space-1) var(--space-4);
+}
+
 .map-tab-group {
   display: flex;
   flex-direction: column;
@@ -1911,7 +2086,7 @@
 }
 
 .map-group-label {
-  font-size: 0.75rem;
+  font-size: 0.78rem;
   font-weight: 700;
   color: var(--color-accent-dark);
 }
@@ -1967,6 +2142,7 @@
   color: var(--color-ink);
   border: 1px solid var(--color-hairline);
   border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
   padding: var(--space-6);
 }
 
@@ -2003,169 +2179,6 @@
   margin: 0;
   font-size: var(--text-small);
   color: var(--color-ink-secondary);
-}
-
-/* 7B. VISITOR GUESTBOOK (Flat Split Layout — Zero Nested Cards) */
-.guestbook-layout {
-  display: grid;
-  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
-  gap: var(--space-8);
-  align-items: start;
-}
-
-.guestbook-form-card {
-  background: var(--color-surface);
-  color: var(--color-ink);
-  border: 1px solid var(--color-hairline);
-  border-radius: var(--radius-md);
-  padding: var(--space-6);
-}
-
-.guestbook-form {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-4);
-}
-
-.form-row-2 {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: var(--space-3);
-}
-
-.field-group {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-2);
-}
-
-.field-label-row {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: var(--space-2);
-}
-
-.field-label {
-  font-size: var(--text-small);
-  font-weight: 600;
-  color: var(--color-ink);
-}
-
-.field-counter {
-  font-size: var(--text-meta);
-  color: var(--color-ink-muted);
-  font-variant-numeric: tabular-nums;
-}
-
-.field-error {
-  margin: 0;
-  font-size: var(--text-meta);
-  font-weight: 600;
-  color: var(--color-danger);
-}
-
-.field-error[hidden] {
-  display: none;
-}
-
-.guestbook-status {
-  margin: 0;
-  font-size: var(--text-small);
-  font-weight: 600;
-  color: var(--color-primary);
-  min-height: 24px;
-}
-
-.guestbook-notice {
-  margin: 0;
-  font-size: var(--text-meta);
-  color: var(--color-ink-muted);
-}
-
-.guestbook-notes-head {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding-bottom: var(--space-4);
-  border-bottom: 1px solid var(--color-hairline);
-}
-
-.guestbook-count {
-  font-size: var(--text-small);
-  font-weight: 700;
-  color: var(--color-primary);
-  font-variant-numeric: tabular-nums;
-}
-
-.guestbook-list {
-  display: flex;
-  flex-direction: column;
-}
-
-.postcard-note {
-  padding: var(--space-5) 0;
-  border-bottom: 1px solid var(--color-hairline);
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-2);
-}
-
-.postcard-head {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: var(--space-3);
-  flex-wrap: wrap;
-}
-
-.postcard-author {
-  display: flex;
-  align-items: baseline;
-  gap: var(--space-3);
-  flex-wrap: wrap;
-}
-
-.postcard-author strong {
-  font-size: var(--text-body);
-  color: var(--color-ink);
-}
-
-.postcard-meta {
-  font-size: var(--text-meta);
-  color: var(--color-ink-muted);
-}
-
-.postcard-spot {
-  font-size: var(--text-meta);
-  font-weight: 600;
-  color: var(--color-accent-dark);
-}
-
-.postcard-msg {
-  margin: 0;
-  font-size: var(--text-small);
-  color: var(--color-ink-secondary);
-  overflow-wrap: anywhere;
-}
-
-.postcard-foot {
-  display: flex;
-  justify-content: flex-end;
-}
-
-.postcard-del-btn {
-  border: 0;
-  background: transparent;
-  padding: var(--space-1) var(--space-2);
-  border-radius: var(--radius-xs);
-  color: var(--color-danger);
-  font-size: var(--text-meta);
-  font-weight: 600;
-}
-
-.postcard-del-btn:hover {
-  background: var(--color-danger-soft);
 }
 
 /* 8. PANORAMIC CLOSING QUOTE & FOOTER */
@@ -2214,7 +2227,12 @@
   font-size: clamp(1.5rem, 3vw, 2.2rem);
   font-weight: 500;
   line-height: 1.5;
+  text-wrap: balance;
   color: var(--color-hero-ink);
+}
+
+html[lang="km"] .closing-quote p {
+  line-height: 1.8;
 }
 
 .site-footer {
@@ -2262,8 +2280,7 @@
   .bento-showcase,
   .activities-editorial,
   .official-map-layout,
-  .map-layout,
-  .guestbook-layout {
+  .map-layout {
     grid-template-columns: minmax(0, 1fr);
     gap: var(--space-8);
   }
@@ -2346,7 +2363,6 @@
   .seasons-grid,
   .dining-grid,
   .food-grid,
-  .form-row-2,
   .activity-side-story {
     grid-template-columns: minmax(0, 1fr);
   }
@@ -2397,8 +2413,12 @@
   }
 
   .bento-tile {
-    min-height: 60px;
+    min-height: 68px;
     border-radius: var(--radius-sm);
+  }
+
+  html[lang="km"] .bento-tile {
+    min-height: 76px;
   }
 
   .tile-kicker {
@@ -2408,6 +2428,19 @@
   .tile-text {
     padding: var(--space-2) var(--space-3);
     justify-content: center;
+  }
+
+  .tile-text h4 {
+    font-size: 0.95rem;
+    line-height: 1.38;
+  }
+
+  html[lang="km"] .tile-text h4 {
+    line-height: 1.55;
+  }
+
+  .dining-phones a {
+    min-height: 44px;
   }
 
   .bento-featured {
@@ -2467,5 +2500,35 @@
   .lightbox-bar {
     flex-direction: column;
     align-items: flex-start;
+  }
+
+  .lightbox-zoom-group {
+    margin-right: 0;
+  }
+
+  .lightbox-zoom-group .lb-btn {
+    min-width: 44px;
+    min-height: 44px;
+  }
+}
+
+@media (max-width: 420px) {
+  .collage-secondary {
+    width: 96px;
+    height: 96px;
+  }
+
+  .collage-badge {
+    position: static;
+    margin-top: var(--space-3);
+    max-width: 100%;
+  }
+
+  .bento-stack {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .lb-btn {
+    padding: var(--space-2) var(--space-3);
   }
 }

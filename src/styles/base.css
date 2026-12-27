@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Base Reset, Accessibility, Browser Surfaces & Reusable Primitives
+   Base Reset, Accessibility, Typography & Reusable Primitives
    ========================================================================== */
 
 *,
@@ -44,7 +44,6 @@ body {
   caret-color: var(--color-primary);
   -webkit-font-smoothing: antialiased;
   -webkit-tap-highlight-color: var(--color-tap-highlight);
-  transition: background-color 0.24s ease, color 0.24s ease;
 }
 
 @media (min-width: 1024px) {
@@ -82,6 +81,13 @@ button {
   touch-action: manipulation;
 }
 
+/* Native select dark-mode contrast safety */
+select,
+select option {
+  background-color: var(--color-surface);
+  color: var(--color-ink);
+}
+
 img {
   display: block;
   max-width: 100%;
@@ -99,9 +105,19 @@ h4 {
   min-width: 0;
 }
 
+p {
+  text-wrap: pretty;
+  overflow-wrap: break-word;
+}
+
+:not(html)[lang="km"] {
+  font-family: var(--font-khmer);
+  line-height: 1.65;
+}
+
 section[id],
 h2[id] {
-  scroll-margin-top: 88px;
+  scroll-margin-top: 92px;
 }
 
 :focus-visible {
@@ -154,7 +170,7 @@ h2[id] {
 
 .section-lead {
   margin: 0;
-  max-width: 58ch;
+  max-width: 60ch;
   font-size: var(--text-lead);
   color: var(--color-ink-secondary);
 }
@@ -168,7 +184,7 @@ h2[id] {
 }
 
 .section-header-stack {
-  max-width: 72ch;
+  max-width: 68ch;
   margin-bottom: var(--space-10);
 }
 
@@ -176,7 +192,7 @@ h2[id] {
   margin-bottom: var(--space-6);
 }
 
-/* Buttons (One Primary Filled Style + Quiet Outline / Text Variants) */
+/* Buttons (One Unified Family: Primary Filled + Quiet Outline) */
 .btn {
   display: inline-flex;
   align-items: center;
@@ -187,10 +203,16 @@ h2[id] {
   border-radius: var(--radius-sm);
   font-size: var(--text-small);
   font-weight: 600;
+  line-height: 1.45;
   white-space: nowrap;
   border: 1px solid transparent;
-  transition: transform 0.16s ease, background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+  cursor: pointer;
   touch-action: manipulation;
+  transition: transform var(--dur-fast) var(--ease-out), opacity var(--dur-fast) var(--ease-out);
+}
+
+html[lang="km"] .btn {
+  line-height: 1.6;
 }
 
 .btn:hover {
@@ -198,7 +220,7 @@ h2[id] {
 }
 
 .btn:active {
-  transform: translateY(0);
+  transform: translateY(1px) scale(0.985);
 }
 
 button:disabled,
@@ -217,6 +239,7 @@ button:disabled,
 .btn-primary {
   background: var(--color-primary);
   color: var(--color-on-primary);
+  box-shadow: var(--shadow-xs);
 }
 
 .btn-primary:hover {
@@ -246,24 +269,16 @@ button:disabled,
   border-color: var(--color-hero-ink);
 }
 
-.btn-text-link {
-  background: transparent;
-  color: var(--color-primary);
-  border-color: transparent;
-  padding-inline: var(--space-2);
+.btn-hero-outline:focus-visible {
+  outline-color: var(--color-hero-accent);
 }
 
-.btn-text-link:hover {
-  text-decoration: underline;
-  transform: none;
-}
-
-/* Clean Editorial Underline Filter Tabs (Zero Extra Filled Button Boxes) */
+/* Clean Editorial Underline Filter Tabs */
 .filter-bar {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: var(--space-4);
+  gap: var(--space-1) var(--space-5);
   border-bottom: 1px solid var(--color-hairline);
   max-width: 100%;
 }
@@ -279,8 +294,15 @@ button:disabled,
   color: var(--color-ink-secondary);
   font-size: var(--text-small);
   font-weight: 600;
+  line-height: 1.5;
   white-space: nowrap;
-  transition: color 0.16s ease, border-color 0.16s ease;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: transform var(--dur-fast) var(--ease-out);
+}
+
+html[lang="km"] .filter-btn {
+  line-height: 1.65;
 }
 
 .filter-btn:hover {
@@ -288,15 +310,17 @@ button:disabled,
   border-bottom-color: var(--color-border-strong);
 }
 
+.filter-btn:active {
+  transform: translateY(1px);
+}
+
 .filter-btn.is-active {
   color: var(--color-primary);
   border-bottom-color: var(--color-primary);
 }
 
-/* Form Inputs (Mobile >= 16px, Outline Focus Only, Dark-Mode Safe <select>) */
-.field-input,
-.field-select,
-.field-textarea {
+/* Search & Form Input (Mobile >= 16px, High-Contrast Dark Mode) */
+.field-input {
   width: 100%;
   min-height: 48px;
   padding: var(--space-3) var(--space-4);
@@ -304,24 +328,26 @@ button:disabled,
   border: 1px solid var(--color-border-strong);
   background-color: var(--color-surface);
   color: var(--color-ink);
-  font-size: var(--text-body);
+  font-size: max(1rem, var(--text-body));
   line-height: 1.55;
-  transition: background-color 0.16s ease;
+  box-shadow: var(--shadow-xs);
 }
 
-.field-input::placeholder,
-.field-textarea::placeholder {
+html[lang="km"] .field-input {
+  line-height: 1.7;
+}
+
+.field-input:hover {
+  border-color: var(--color-primary);
+}
+
+.field-input::placeholder {
   color: var(--color-ink-muted);
 }
 
-.field-select option {
-  background-color: var(--color-surface);
-  color: var(--color-ink);
-}
-
-.field-textarea {
-  min-height: 112px;
-  resize: vertical;
+input[type="search"]::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+  appearance: none;
 }
 
 @media (max-width: 900px) {
@@ -336,6 +362,10 @@ button:disabled,
   .container {
     padding: 0 var(--space-4);
   }
+
+  .btn-sm {
+    min-height: 44px;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -348,5 +378,6 @@ button:disabled,
   *::after {
     transition-duration: 0.01ms !important;
     animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
   }
 }

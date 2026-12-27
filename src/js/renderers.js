@@ -18,8 +18,8 @@ import {
   GALLERY_ITEMS,
   MUST_TRY_FOODS,
   MAP_PINS
-} from "../data/content.js?v=27";
-import { COMMUNE_VILLAGES } from "../data/villages.js?v=27";
+} from "../data/content.js?v=28";
+import { COMMUNE_VILLAGES } from "../data/villages.js?v=28";
 
 const KHMER_DIGITS = ["០", "១", "២", "៣", "៤", "៥", "៦", "៧", "៨", "៩"];
 
@@ -55,7 +55,7 @@ export function renderDistrictOverview(state) {
       const villages = COMMUNE_VILLAGES[c.id]?.villages || [];
       const countStr = formatNum(villages.length, lang);
       const openLabel = dict.communeVillagesBtn.replace("{n}", countStr);
-      const subNameHtml = lang === "km" ? "" : `<span class="commune-khmer">${copy.khmer}</span>`;
+      const subNameHtml = lang === "km" ? "" : `<span class="commune-khmer" lang="km">${copy.khmer}</span>`;
 
       return `
         <article class="commune-item" id="commune-${c.id}" data-commune-card="${c.id}" data-commune-group="${c.group}" ${hidden ? "hidden" : ""}>
@@ -329,7 +329,7 @@ export function renderGallery(state) {
       return `
         <button type="button" class="gallery-item" data-gallery-idx="${idx}" aria-label="${copy.title}">
           <img src="${item.thumb}" alt="${copy.title}" width="720" height="480" loading="lazy" />
-          <span class="photo-zoom-pill">${dict.photoZoomLabel}</span>
+          <span class="photo-zoom-pill" aria-hidden="true">${dict.photoZoomLabel}</span>
           <div class="gallery-caption">
             <strong>${copy.title}</strong>
             <span>${copy.loc}</span>

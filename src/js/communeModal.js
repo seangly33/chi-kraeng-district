@@ -4,8 +4,8 @@
  * 3-column directory with Prev/Next commune switching and a verified Google Map jump.
  */
 
-import { UI_TEXT, DISTRICT_COMMUNES } from "../data/content.js?v=27";
-import { COMMUNE_VILLAGES } from "../data/villages.js?v=27";
+import { UI_TEXT, DISTRICT_COMMUNES } from "../data/content.js?v=28";
+import { COMMUNE_VILLAGES } from "../data/villages.js?v=28";
 
 const KHMER_DIGITS = ["០", "១", "២", "៣", "៤", "៥", "៦", "៧", "៨", "៩"];
 
@@ -83,6 +83,7 @@ export function createCommuneModal({ getLang, onLocateOnMap }) {
         if (lang !== "km") {
           const kh = document.createElement("span");
           kh.className = "village-photo-khmer";
+          kh.lang = "km";
           kh.textContent = `ភូមិ${v.km}`;
           names.appendChild(kh);
         }

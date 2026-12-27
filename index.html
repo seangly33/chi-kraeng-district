@@ -9,10 +9,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Battambang:wght@400;700&family=Inter:wght@400;500;600;700&family=Lora:wght@500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="src/styles/tokens.css?v=27" />
-  <link rel="stylesheet" href="src/styles/base.css?v=27" />
-  <link rel="stylesheet" href="src/styles/header.css?v=27" />
-  <link rel="stylesheet" href="src/styles/sections.css?v=27" />
+  <link rel="stylesheet" href="src/styles/tokens.css?v=28" />
+  <link rel="stylesheet" href="src/styles/base.css?v=28" />
+  <link rel="stylesheet" href="src/styles/header.css?v=28" />
+  <link rel="stylesheet" href="src/styles/sections.css?v=28" />
 </head>
 <body>
   <a class="skip-link" href="#main-content" data-i18n="skipLink">Skip to main content</a>
@@ -85,12 +85,12 @@
 
   <!-- Mobile Slide-Over Drawer -->
   <div class="drawer-backdrop" id="drawerBackdrop" aria-hidden="true"></div>
-  <aside class="mobile-drawer" id="mobileDrawer" aria-label="Mobile Navigation">
+  <aside class="mobile-drawer" id="mobileDrawer" aria-label="Mobile Navigation" aria-hidden="true">
     <div class="drawer-head">
       <span class="brand-name" data-i18n="brandName">Chi Kraeng District</span>
       <button type="button" class="drawer-close" id="drawerCloseBtn" aria-label="Close menu">&times;</button>
     </div>
-    <nav class="drawer-links">
+    <nav class="drawer-links" aria-label="Mobile Navigation Links">
       <a href="#home" data-i18n="navHome">Home</a>
       <a href="#district" data-i18n="navDistrict">12 Communes</a>
       <a href="#places" data-i18n="navPlaces">Places</a>
@@ -98,7 +98,6 @@
       <a href="#activities" data-i18n="navActivities">What to Do</a>
       <a href="#dining" data-i18n="navDining">Cafes &amp; Shops</a>
       <a href="#must-try" data-i18n="navFood">What to Taste</a>
-      <a href="#guestbook" data-i18n="navGuestbook">Guestbook</a>
       <a href="#visit-map" data-i18n="navMap">District Map</a>
     </nav>
     <div class="drawer-footer">
@@ -486,8 +485,8 @@
             </div>
           </div>
 
-          <aside class="visitor-card" aria-label="Practical Visitor Notes">
-            <h3 data-i18n="guideTitle">Practical Visitor Notes</h3>
+          <aside class="visitor-card" aria-labelledby="visitor-notes-heading">
+            <h3 id="visitor-notes-heading" data-i18n="guideTitle">Practical Visitor Notes</h3>
 
             <ul class="guide-list">
               <li>
@@ -528,7 +527,7 @@
                   height="756"
                   loading="lazy"
                 />
-                <span class="photo-zoom-pill" data-i18n="photoZoomLabel">Zoom</span>
+                <span class="photo-zoom-pill" aria-hidden="true" data-i18n="photoZoomLabel">Zoom</span>
               </button>
               <figcaption class="official-map-caption" data-i18n="officialMapCaption">
                 Official NCDD administrative boundary map of Chi Kraeng District (Code 1704) in Siem Reap Province (Wikimedia Commons, CC BY-SA 4.0). Click map to zoom.
@@ -548,89 +547,6 @@
           <div class="zones-block">
             <h4 data-i18n="mapZoneHeading">North to South Village Landscape</h4>
             <div class="zones-list" id="districtZonesWrap"></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 7B. VISITOR GUESTBOOK -->
-    <section class="section-pad section-tint" id="guestbook" aria-labelledby="guestbook-heading">
-      <div class="container">
-        <div class="section-header-split">
-          <h2 id="guestbook-heading" class="section-title" data-i18n="guestbookTitle">
-            Visitor Guestbook
-          </h2>
-          <p class="section-lead" data-i18n="guestbookLead">
-            Visited Kampong Kdei or planning a stop along Highway 6? Leave a short memory, travel tip, or greeting.
-          </p>
-        </div>
-
-        <div class="guestbook-layout">
-          <div class="guestbook-form-card">
-            <form class="guestbook-form" id="guestbookForm" novalidate>
-              <div class="form-row-2">
-                <div class="field-group">
-                  <label class="field-label" for="gbName" data-i18n="gbNameLabel">Your name</label>
-                  <input
-                    type="text"
-                    id="gbName"
-                    name="visitorName"
-                    class="field-input"
-                    autocomplete="name"
-                    maxlength="60"
-                    data-i18n-placeholder="gbNamePlaceholder"
-                    placeholder="For example, Sokha or Alex…"
-                  />
-                  <p class="field-error" id="gbNameError" role="alert" hidden></p>
-                </div>
-
-                <div class="field-group">
-                  <label class="field-label" for="gbFrom" data-i18n="gbFromLabel">From (optional)</label>
-                  <input
-                    type="text"
-                    id="gbFrom"
-                    name="visitorFrom"
-                    class="field-input"
-                    autocomplete="address-level2"
-                    maxlength="60"
-                    data-i18n-placeholder="gbFromPlaceholder"
-                    placeholder="For example, Siem Reap, Phnom Penh…"
-                  />
-                </div>
-              </div>
-
-              <div class="field-group">
-                <label class="field-label" for="gbSpot" data-i18n="gbSpotLabel">Favorite Chi Kraeng spot</label>
-                <select id="gbSpot" name="favoriteSpot" class="field-select"></select>
-              </div>
-
-              <div class="field-group">
-                <div class="field-label-row">
-                  <label class="field-label" for="gbMessage" data-i18n="gbMessageLabel">Your note or tip</label>
-                  <span class="field-counter" id="gbCharCounter">0/280</span>
-                </div>
-                <textarea
-                  id="gbMessage"
-                  name="visitorMessage"
-                  class="field-textarea"
-                  maxlength="280"
-                  data-i18n-placeholder="gbMessagePlaceholder"
-                  placeholder="Share a memory, food recommendation, or greeting…"
-                ></textarea>
-                <p class="field-error" id="gbMessageError" role="alert" hidden></p>
-              </div>
-
-              <button type="submit" class="btn btn-primary" data-i18n="gbSubmitBtn">Post note</button>
-              <p class="guestbook-status" id="gbStatus" aria-live="polite"></p>
-              <p class="guestbook-notice" data-i18n="gbLocalNotice">Notes are stored locally in this browser.</p>
-            </form>
-          </div>
-
-          <div>
-            <div class="guestbook-notes-head">
-              <span class="guestbook-count" id="gbCount">3 visitor notes</span>
-            </div>
-            <div class="guestbook-list" id="guestbookList" aria-live="polite"></div>
           </div>
         </div>
       </div>
@@ -736,6 +652,6 @@
     </div>
   </div>
 
-  <script type="module" src="src/js/main.js?v=27"></script>
+  <script type="module" src="src/js/main.js?v=28"></script>
 </body>
 </html>

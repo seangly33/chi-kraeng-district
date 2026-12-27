@@ -5,7 +5,7 @@
  * keyboard navigation (Escape, ArrowLeft, ArrowRight), and modal-stack preservation.
  */
 
-import { GALLERY_ITEMS, UI_TEXT } from "../data/content.js?v=27";
+import { GALLERY_ITEMS, UI_TEXT } from "../data/content.js?v=28";
 
 const ZOOM_STEPS = [1, 1.75, 2.5];
 const KHMER_DIGITS = ["០", "១", "២", "៣", "៤", "៥", "៦", "៧", "៨", "៩"];

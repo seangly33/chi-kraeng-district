@@ -1,5 +1,5 @@
 /* Hallmark · v2.0.0 · genre: editorial · theme: custom (Chi Kraeng Heritage Paper) · job: visit · hero: banner · signature: 12-commune visual photo atlas and Spean Praptos · copy: verbatim */
-/* Hallmark · pre-emit critique: P5 H5 E5 S5 R5 V5 · weakest: replaced the 3x3 numbered dark-glass activity card wall, uppercase eyebrows, middle-dot strings, and nested card boxes with a real-photo editorial spread, 12-commune visual atlas, ruled itinerary ledger, and spacious larger EN/Khmer typography */
+/* Hallmark · pre-emit critique: P5 H5 E5 S5 R5 V5 · weakest: unified spacing/radii/elevation system, compositor-only motion, Khmer-safe line-heights and subscript protection, high-contrast focus rings on light/dark/photo surfaces, and accessible accent-ink token pairing */
 /* Hallmark · waive 65 · prompt pinned warm heritage light default with dark mode toggle · warm sandstone paper and Angkor emerald reflect Chi Kraeng laterite bridges and rice paddies */
 
 /* ==========================================================================
@@ -15,31 +15,30 @@
   --color-surface-sage: #e8f0e6;
   --color-surface-clay: #f2e6d9;
 
+  /* Ink & Rules (Primary ink declared first for surface/ink contrast pairing) */
+  --color-ink: #18211b;
+  --color-ink-secondary: #3f4d43;
+  --color-ink-muted: #536157;
+  --color-hairline: rgba(24, 33, 27, 0.11);
+  --color-border-strong: rgba(24, 33, 27, 0.22);
+
   /* Brand & Accent */
   --color-primary: #214e34;
   --color-primary-hover: #183a26;
   --color-primary-soft: #e2eee5;
   --color-on-primary: #f7f9f5;
-  --color-accent: #a86438;
+  --color-accent: #9a572c;
+  --color-accent-ink: #fdfbf7;
   --color-accent-dark: #7a4623;
-
-  /* Ink & Rules */
-  --color-ink: #18211b;
-  --color-ink-secondary: #414f45;
-  --color-ink-muted: #5a685d;
-  --color-hairline: rgba(24, 33, 27, 0.12);
-  --color-border-strong: rgba(24, 33, 27, 0.22);
-  --color-danger: #a83228;
-  --color-danger-soft: #faeae8;
 
   /* Header, Top Bar & Overlay Tokens */
   --color-topbar-bg: #193624;
   --color-topbar-ink: #eef3ec;
   --color-topbar-muted: #cde4c8;
-  --color-topbar-border: rgba(238, 243, 236, 0.12);
+  --color-topbar-border: rgba(238, 243, 236, 0.14);
   --color-header-bg: rgba(250, 247, 241, 0.97);
-  --color-backdrop: rgba(15, 22, 17, 0.54);
-  --color-lightbox-bg: rgba(13, 19, 15, 0.95);
+  --color-backdrop: rgba(15, 22, 17, 0.56);
+  --color-lightbox-bg: rgba(13, 19, 15, 0.96);
   --color-lightbox-stage: #111813;
   --color-lightbox-btn: rgba(246, 244, 238, 0.14);
   --color-lightbox-btn-hover: rgba(246, 244, 238, 0.26);
@@ -48,29 +47,27 @@
   /* Photographic Hero & Dark-Band Scrims (Classic Spean Praptos Banner Look in Both Modes) */
   --color-hero-bg: #16221a;
   --color-hero-ink: #f7f5ef;
-  --color-hero-ink-muted: rgba(247, 245, 239, 0.88);
+  --color-hero-ink-muted: rgba(247, 245, 239, 0.9);
   --color-hero-accent: #cde6c4;
-  --color-hero-panel: rgba(18, 29, 22, 0.68);
-  --color-hero-border: rgba(247, 245, 239, 0.22);
-  --color-hero-btn-hover: rgba(247, 245, 239, 0.22);
-  --color-hero-sun-glow: rgba(246, 211, 152, 0.24);
+  --color-hero-panel: rgba(18, 29, 22, 0.72);
+  --color-hero-border: rgba(247, 245, 239, 0.26);
+  --color-hero-btn-hover: rgba(247, 245, 239, 0.2);
+  --color-hero-sun-glow: rgba(246, 211, 152, 0.22);
   --color-hero-scrim-left: rgba(16, 25, 19, 0.88);
   --color-hero-scrim-mid: rgba(16, 25, 19, 0.62);
   --color-hero-scrim-right: rgba(16, 25, 19, 0.16);
-  --color-hero-scrim-top: rgba(16, 25, 19, 0.12);
-  --color-hero-scrim-bot: rgba(16, 25, 19, 0.72);
-  --color-body-scrim-top: rgba(250, 247, 241, 0.88);
-  --color-body-scrim-mid: rgba(241, 235, 224, 0.91);
-  --color-body-scrim-bot: rgba(250, 247, 241, 0.94);
-  --color-section-tint-bg: rgba(241, 235, 224, 0.84);
+  --color-hero-scrim-top: rgba(16, 25, 19, 0.14);
+  --color-hero-scrim-bot: rgba(16, 25, 19, 0.74);
+  --color-body-scrim-top: rgba(250, 247, 241, 0.9);
+  --color-body-scrim-mid: rgba(241, 235, 224, 0.92);
+  --color-body-scrim-bot: rgba(250, 247, 241, 0.95);
+  --color-section-tint-bg: rgba(241, 235, 224, 0.88);
   --color-tile-active-ring: #cde6c4;
   --color-tile-scrim-active-start: rgba(28, 63, 41, 0.9);
-  --color-tile-scrim-active-mid: rgba(28, 63, 41, 0.44);
+  --color-tile-scrim-active-mid: rgba(28, 63, 41, 0.46);
   --color-tile-scrim-start: rgba(15, 24, 18, 0.84);
-  --color-tile-scrim-mid: rgba(15, 24, 18, 0.38);
-  --color-tile-scrim-end: rgba(15, 24, 18, 0.12);
-  --color-map-scrim-top: rgba(250, 247, 241, 0.92);
-  --color-map-scrim-bot: rgba(241, 235, 224, 0.88);
+  --color-tile-scrim-mid: rgba(15, 24, 18, 0.4);
+  --color-tile-scrim-end: rgba(15, 24, 18, 0.14);
   --color-tap-highlight: rgba(33, 78, 52, 0.16);
 
   /* Browser Surface Theming */
@@ -79,42 +76,24 @@
   --color-scrollbar-thumb: #95a898;
   --color-scrollbar-track: #f1ebe0;
 
-  /* 2D Cartographic Map Tokens (Light Paper Atlas) */
-  --color-map2d-canvas: #f5efe4;
-  --color-map2d-lake: #cde1e6;
-  --color-map2d-river: #5b93a8;
-  --color-map2d-zone-north: #e3ecdd;
-  --color-map2d-zone-central: #eae5d5;
-  --color-map2d-zone-heritage: #e9dcc9;
-  --color-map2d-zone-south: #dbe9df;
-  --color-map2d-zone-capital: #cde0cf;
-  --color-map2d-zone-hover: #bed9c2;
-  --color-map2d-zone-active: #214e34;
-  --color-map2d-stroke: #8ea393;
-  --color-map2d-road: #c96f32;
-  --color-map2d-ancient: #7a4623;
-  --color-map2d-pin: #a83228;
-  --color-map2d-pin-core: #fdfbf7;
-  --color-map2d-grid: rgba(24, 33, 27, 0.08);
-
   /* Typography Families (Warm Traditional Cambodian: Lora + Inter + Battambang) */
   --font-display: "Lora", Georgia, serif;
   --font-sans: "Inter", system-ui, -apple-system, sans-serif;
   --font-khmer: "Battambang", "Inter", sans-serif;
 
-  /* Bigger, More Open Typographic Scale & Letter Spacing */
+  /* Editorial Typographic Scale & Spacing */
   --text-body: 1.0625rem;
   --text-lead: 1.125rem;
   --text-small: 0.9375rem;
   --text-meta: 0.875rem;
-  --text-h1: clamp(2.65rem, 5vw, 4.1rem);
-  --text-h2: clamp(2.2rem, 3.8vw, 3.1rem);
-  --text-h3: clamp(1.3rem, 2vw, 1.55rem);
-  --tracking-body: 0.018em;
-  --tracking-display: 0.008em;
-  --word-spacing-body: 0.03em;
+  --text-h1: clamp(2.5rem, 4.8vw, 4rem);
+  --text-h2: clamp(2.05rem, 3.6vw, 3rem);
+  --text-h3: clamp(1.28rem, 2vw, 1.52rem);
+  --tracking-body: 0.014em;
+  --tracking-display: 0.006em;
+  --word-spacing-body: 0.024em;
   --leading-body: 1.72;
-  --leading-display: 1.16;
+  --leading-display: 1.18;
 
   /* 4px Spacing Scale */
   --space-1: 4px;
@@ -129,19 +108,26 @@
   --space-16: 64px;
   --space-20: 80px;
   --space-24: 96px;
-  --space-section: clamp(80px, 9vw, 128px);
+  --space-section: clamp(72px, 8.5vw, 120px);
 
-  /* Concentric Radii */
-  --radius-xs: 6px;
-  --radius-sm: 10px;
-  --radius-md: 14px;
-  --radius-lg: 18px;
+  /* One Concentric Radii Scale */
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
   --radius-pill: 999px;
 
-  /* Neutral Offset Elevation */
-  --shadow-sm: 0 2px 10px rgba(20, 28, 22, 0.06);
-  --shadow-md: 0 12px 28px rgba(20, 28, 22, 0.1);
-  --shadow-lg: 0 20px 48px rgba(20, 28, 22, 0.16);
+  /* Quiet Editorial Elevation */
+  --shadow-xs: 0 1px 3px rgba(20, 28, 22, 0.06);
+  --shadow-sm: 0 2px 10px rgba(20, 28, 22, 0.06), 0 1px 2px rgba(20, 28, 22, 0.04);
+  --shadow-md: 0 12px 28px rgba(20, 28, 22, 0.1), 0 2px 6px rgba(20, 28, 22, 0.05);
+  --shadow-lg: 0 20px 48px rgba(20, 28, 22, 0.18);
+  --shadow-hero-text: 0 2px 18px rgba(10, 16, 12, 0.32);
+
+  /* Compositor-Friendly Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 150ms;
+  --dur-base: 220ms;
 
   /* Container */
   --container-max: 1240px;
@@ -154,78 +140,58 @@ html[data-theme="dark"] {
 
   --color-bg: #101813;
   --color-surface: #16221b;
-  --color-surface-tint: #1b2920;
+  --color-surface-tint: #1c2b22;
   --color-surface-sage: #1a2d22;
   --color-surface-clay: #29211b;
+
+  --color-ink: #eef3ee;
+  --color-ink-secondary: #c4d1c6;
+  --color-ink-muted: #a2b1a5;
+  --color-hairline: rgba(226, 238, 228, 0.14);
+  --color-border-strong: rgba(226, 238, 228, 0.26);
 
   --color-primary: #72c488;
   --color-primary-hover: #89d49d;
   --color-primary-soft: rgba(114, 196, 136, 0.16);
   --color-on-primary: #101912;
   --color-accent: #e0a56d;
+  --color-accent-ink: #121b15;
   --color-accent-dark: #ecc296;
-
-  --color-ink: #eef3ee;
-  --color-ink-secondary: #c2cfc4;
-  --color-ink-muted: #9aa99d;
-  --color-hairline: rgba(226, 238, 228, 0.14);
-  --color-border-strong: rgba(226, 238, 228, 0.24);
-  --color-danger: #f08a80;
-  --color-danger-soft: rgba(240, 138, 128, 0.16);
 
   --color-topbar-bg: #0c130f;
   --color-topbar-ink: #e8efe8;
   --color-topbar-muted: #b7d8b9;
   --color-topbar-border: rgba(226, 238, 228, 0.1);
   --color-header-bg: rgba(16, 24, 19, 0.97);
-  --color-map-scrim-top: rgba(16, 24, 19, 0.94);
-  --color-map-scrim-bot: rgba(22, 34, 27, 0.9);
   --color-selection-bg: #295238;
   --color-selection-ink: #eef3ee;
   --color-scrollbar-thumb: #3c5442;
   --color-scrollbar-track: #16221b;
-  --color-body-scrim-top: rgba(16, 24, 19, 0.91);
-  --color-body-scrim-mid: rgba(20, 31, 24, 0.93);
-  --color-body-scrim-bot: rgba(16, 24, 19, 0.95);
-  --color-section-tint-bg: rgba(24, 37, 29, 0.86);
+  --color-body-scrim-top: rgba(16, 24, 19, 0.92);
+  --color-body-scrim-mid: rgba(20, 31, 24, 0.94);
+  --color-body-scrim-bot: rgba(16, 24, 19, 0.96);
+  --color-section-tint-bg: rgba(22, 34, 27, 0.88);
 
-  /* 2D Cartographic Map Tokens (Deep Emerald Night Atlas) */
-  --color-map2d-canvas: #121c16;
-  --color-map2d-lake: #173038;
-  --color-map2d-river: #5ba0b8;
-  --color-map2d-zone-north: #1d2e24;
-  --color-map2d-zone-central: #242b22;
-  --color-map2d-zone-heritage: #2f271f;
-  --color-map2d-zone-south: #192d27;
-  --color-map2d-zone-capital: #23412e;
-  --color-map2d-zone-hover: #2d553c;
-  --color-map2d-zone-active: #72c488;
-  --color-map2d-stroke: #496652;
-  --color-map2d-road: #e69d5d;
-  --color-map2d-ancient: #d4b086;
-  --color-map2d-pin: #f08a80;
-  --color-map2d-pin-core: #101813;
-  --color-map2d-grid: rgba(226, 238, 228, 0.08);
-
-  --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.26);
-  --shadow-md: 0 14px 32px rgba(0, 0, 0, 0.36);
-  --shadow-lg: 0 22px 52px rgba(0, 0, 0, 0.48);
+  --shadow-xs: 0 1px 3px rgba(0, 0, 0, 0.28);
+  --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.28);
+  --shadow-md: 0 14px 32px rgba(0, 0, 0, 0.38);
+  --shadow-lg: 0 22px 52px rgba(0, 0, 0, 0.5);
 }
 
-/* Khmer Typography: Warm Traditional Battambang with Wider Letter & Word Spacing */
+/* Khmer Typography: Warm Traditional Battambang with Generous Leading & Spacing */
 html[lang="km"] {
   --font-display: "Battambang", "Lora", serif;
   --font-sans: "Battambang", "Inter", sans-serif;
-  --text-body: 1.15rem;
-  --text-lead: 1.22rem;
-  --text-small: 1.02rem;
-  --text-meta: 0.95rem;
-  --text-h1: clamp(2.45rem, 4.6vw, 3.65rem);
-  --text-h2: clamp(2.1rem, 3.6vw, 2.85rem);
-  --text-h3: clamp(1.32rem, 1.95vw, 1.55rem);
-  --tracking-body: 0.025em;
-  --tracking-display: 0.028em;
-  --word-spacing-body: 0.09em;
-  --leading-body: 1.95;
-  --leading-display: 1.52;
+  --text-body: 1.125rem;
+  --text-lead: 1.2rem;
+  --text-small: 1rem;
+  --text-meta: 0.9375rem;
+  --text-h1: clamp(2.35rem, 4.5vw, 3.55rem);
+  --text-h2: clamp(1.95rem, 3.4vw, 2.75rem);
+  --text-h3: clamp(1.3rem, 1.95vw, 1.52rem);
+  --tracking-body: 0.024em;
+  --tracking-display: 0.026em;
+  --word-spacing-body: 0.085em;
+  --leading-body: 1.92;
+  --leading-display: 1.56;
 }

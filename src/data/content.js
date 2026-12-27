@@ -18,7 +18,6 @@ export const UI_TEXT = {
     navActivities: "What to Do",
     navDining: "Cafes & Shops",
     navFood: "What to Taste",
-    navGuestbook: "Guestbook",
     navMap: "District Map",
     ctaVisit: "District Map",
     themeToDark: "Switch to dark mode",
@@ -165,24 +164,6 @@ export const UI_TEXT = {
     guide4Body:
       "Entry to Spean Praptos is free. Dress respectfully inside pagodas and schools, and carry small Riel notes for village stalls.",
 
-    guestbookTitle: "Visitor Guestbook",
-    guestbookLead:
-      "Visited Kampong Kdei or planning a stop along Highway 6? Leave a short memory, travel tip, or greeting.",
-    gbNameLabel: "Your name",
-    gbNamePlaceholder: "For example, Sokha or Alex…",
-    gbFromLabel: "From (optional)",
-    gbFromPlaceholder: "For example, Siem Reap, Phnom Penh…",
-    gbSpotLabel: "Favorite Chi Kraeng spot",
-    gbMessageLabel: "Your note or tip",
-    gbMessagePlaceholder: "Share a memory, food recommendation, or greeting…",
-    gbSubmitBtn: "Post note",
-    gbSuccess: "Thank you. Your note is saved to this browser’s guestbook.",
-    gbErrName: "Please enter your name (at least 2 characters).",
-    gbErrMessage: "Please write a short note (at least 6 characters).",
-    gbNoteCount: "{n} visitor notes",
-    gbDeleteOwn: "Remove",
-    gbLocalNotice: "Notes are stored locally in this browser.",
-
     closingQuote:
       "Every stone arch holds eleven centuries of memory, and every smile in Chi Kraeng District welcomes you home.",
     footerLocation: "Kampong Kdei, Siem Reap Province, Cambodia",
@@ -207,7 +188,6 @@ export const UI_TEXT = {
     navActivities: "អ្វីដែលគួរធ្វើ",
     navDining: "ហាង និងកាហ្វេ",
     navFood: "ម្ហូបគួរភ្លក្ស",
-    navGuestbook: "សៀវភៅភ្ញៀវ",
     navMap: "ផែនទីស្រុក",
     ctaVisit: "ផែនទីស្រុក",
     themeToDark: "ប្ដូរទៅផ្ទៃងងឹត",
@@ -353,24 +333,6 @@ export const UI_TEXT = {
     guide4Title: "សុជីវធម៌ក្នុងភូមិ",
     guide4Body:
       "ចូលទស្សនាស្ពានប្រាប់ទិសដោយឥតគិតថ្លៃ។ សូមស្លៀកពាក់សមរម្យពេលចូលវត្ត ឬសាលារៀន និងដាក់ប្រាក់រៀលរាយសម្រាប់ទិញនំផ្សារ។",
-
-    guestbookTitle: "សៀវភៅកំណត់ត្រាភ្ញៀវ",
-    guestbookLead:
-      "ធ្លាប់មកលេងកំពង់ក្ដី ឬគ្រោងឈប់តាមផ្លូវជាតិលេខ៦មែនទេ? សរសេរអនុស្សាវរីយ៍ ឬពាក្យសួស្ដីទុកនៅទីនេះ។",
-    gbNameLabel: "ឈ្មោះរបស់អ្នក",
-    gbNamePlaceholder: "ឧទាហរណ៍ សុខា ឬ ដារ៉ា…",
-    gbFromLabel: "មកពីខេត្ត/ក្រុង (មិនបាច់ក៏បាន)",
-    gbFromPlaceholder: "ឧទាហរណ៍ សៀមរាប ភ្នំពេញ កំពង់ក្ដី…",
-    gbSpotLabel: "ទីកន្លែងដែលអ្នកចូលចិត្ត",
-    gbMessageLabel: "សារ ឬអនុស្សាវរីយ៍របស់អ្នក",
-    gbMessagePlaceholder: "ចែករំលែកអនុស្សាវរីយ៍ មតិណែនាំ ឬពាក្យស្វាគមន៍…",
-    gbSubmitBtn: "ផ្ញើកំណត់ត្រា",
-    gbSuccess: "សូមអរគុណ។ កំណត់ត្រារបស់អ្នកត្រូវបានរក្សាទុកក្នុងសៀវភៅភ្ញៀវលើកម្មវិធីនេះហើយ។",
-    gbErrName: "សូមបញ្ចូលឈ្មោះរបស់អ្នក (យ៉ាងតិច ២ តួអក្សរ)។",
-    gbErrMessage: "សូមសរសេរសារខ្លីមួយ (យ៉ាងតិច ៦ តួអក្សរ)។",
-    gbNoteCount: "កំណត់ត្រាភ្ញៀវ {n}",
-    gbDeleteOwn: "លុប",
-    gbLocalNotice: "កំណត់ត្រាត្រូវបានរក្សាទុកក្នុងកម្មវិធីរុករកនេះ។",
 
     closingQuote:
       "រាល់ប្រឡោះស្ពានថ្មផ្ទុកនូវការចងចាំ១១សតវត្ស ហើយស្នាមញញឹមអ្នកស្រុកជីក្រែងតែងស្វាគមន៍អ្នកជានិច្ច។",
@@ -1892,36 +1854,3 @@ export const MAP_PINS = {
     external: "https://www.google.com/maps/search/?api=1&query=13.0743,104.3672"
   }
 };
-
-export const SEED_GUESTBOOK = [
-  {
-    id: "seed-1",
-    name: "Seangly",
-    from: "Kampong Kdei",
-    spotId: "bridge",
-    message:
-      "Welcome to my hometown. Visit Spean Praptos at sunrise and stop by Gallery Coffee & Bakery for an iced latte.",
-    date: "2026-12-01",
-    seeded: true
-  },
-  {
-    id: "seed-2",
-    name: "Sovann",
-    from: "Phnom Penh",
-    spotId: "river",
-    message:
-      "We stopped along Highway 6 on our way to Siem Reap. Walking under the 21 ancient arches and relaxing at Tom Nob Mkak made our trip unforgettable.",
-    date: "2026-12-10",
-    seeded: true
-  },
-  {
-    id: "seed-3",
-    name: "Malis",
-    from: "Siem Reap",
-    spotId: "market",
-    message:
-      "សួស្ដីស្រុកជីក្រែង! នំបញ្ចុក និងបាញ់ឆែវនៅផ្សារកំពង់ក្ដីពិតជាឆ្ងាញ់ខ្លាំង ហើយអ្នកស្រុករាក់ទាក់ណាស់។",
-    date: "2026-12-18",
-    seeded: true
-  }
-];

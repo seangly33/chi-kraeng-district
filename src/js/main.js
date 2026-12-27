@@ -2,12 +2,12 @@
  * Application Entry Point: Chi Kraeng District & Kampong Kdei
  * Orchestrates state, theme, i18n, live weather, bilingual search,
  * 12-commune visual atlas & 155-village directory, 8 places, 10 public schools,
- * district 2D & Google maps, guestbook, mobile drawer & lightbox.
+ * district 2D & Google maps, mobile drawer & lightbox.
  */
 
-import { GALLERY_ITEMS, PLACES } from "../data/content.js?v=27";
-import { getInitialLang, applyLanguage } from "./i18n.js?v=27";
-import { getInitialTheme, applyTheme } from "./theme.js?v=27";
+import { GALLERY_ITEMS, PLACES } from "../data/content.js?v=28";
+import { getInitialLang, applyLanguage } from "./i18n.js?v=28";
+import { getInitialTheme, applyTheme } from "./theme.js?v=28";
 import {
   renderDistrictOverview,
   renderPlaces,
@@ -19,12 +19,11 @@ import {
   renderDistrictMapScale,
   renderMapTabs,
   updateMapIframe
-} from "./renderers.js?v=27";
-import { createLightbox } from "./lightbox.js?v=27";
-import { createWeatherWidget } from "./weather.js?v=27";
-import { createExplorerSearch } from "./search.js?v=27";
-import { createGuestbook } from "./guestbook.js?v=27";
-import { createCommuneModal } from "./communeModal.js?v=27";
+} from "./renderers.js?v=28";
+import { createLightbox } from "./lightbox.js?v=28";
+import { createWeatherWidget } from "./weather.js?v=28";
+import { createExplorerSearch } from "./search.js?v=28";
+import { createCommuneModal } from "./communeModal.js?v=28";
 
 const initialParams = new URLSearchParams(window.location.search);
 
@@ -42,7 +41,6 @@ const state = {
 
 const lightbox = createLightbox(() => state.lang);
 const weather = createWeatherWidget(() => state.lang);
-const guestbook = createGuestbook(() => state.lang);
 const communeModal = createCommuneModal({
   getLang: () => state.lang,
   onLocateOnMap: (pinKey) => {
@@ -142,7 +140,6 @@ function renderAll(reloadMap = false) {
   syncFilterButtons();
   weather.render();
   search.render();
-  guestbook.render();
   communeModal.refresh();
   lightbox.refresh();
   syncUrlState();
@@ -167,11 +164,18 @@ function initHeaderAndDrawer() {
   const setDrawer = (open) => {
     if (!drawer || !backdrop || !openBtn) return;
     drawer.classList.toggle("is-open", open);
+    drawer.setAttribute("aria-hidden", String(!open));
+    drawer.inert = !open;
     backdrop.classList.toggle("is-open", open);
     openBtn.setAttribute("aria-expanded", String(open));
     document.body.classList.toggle("no-scroll", open);
     if (open && closeBtn) closeBtn.focus();
   };
+
+  if (drawer) {
+    drawer.setAttribute("aria-hidden", "true");
+    drawer.inert = true;
+  }
 
   if (openBtn) openBtn.addEventListener("click", () => setDrawer(true));
   if (closeBtn) closeBtn.addEventListener("click", () => setDrawer(false));
@@ -211,7 +215,10 @@ function initHeaderAndDrawer() {
           if (!entry.isIntersecting) return;
           const id = `#${entry.target.id}`;
           navLinks.forEach((link) => {
-            link.classList.toggle("is-active", link.getAttribute("href") === id);
+            const active = link.getAttribute("href") === id;
+            link.classList.toggle("is-active", active);
+            if (active) link.setAttribute("aria-current", "location");
+            else link.removeAttribute("aria-current");
           });
         });
       },
@@ -341,10 +348,22 @@ function initInteractions() {
   }
 
   // Click-to-zoom on Featured Place Photo & Story Collage Photos
+  const bindKeyboardClick = (el, handler) => {
+    el.tabIndex = 0;
+    el.setAttribute("role", "button");
+    el.addEventListener("click", handler);
+    el.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        handler();
+      }
+    });
+  };
+
   const featuredPhoto = document.getElementById("featuredPhoto");
   if (featuredPhoto) {
     featuredPhoto.classList.add("is-zoomable-photo");
-    featuredPhoto.addEventListener("click", () => {
+    bindKeyboardClick(featuredPhoto, () => {
       const idx = Math.max(0, PLACES.findIndex((p) => p.id === state.activePlaceId));
       const items = PLACES.map((p) => ({
         src: p.photo,
@@ -364,7 +383,7 @@ function initInteractions() {
     }));
     storyPhotos.forEach((img, idx) => {
       img.classList.add("is-zoomable-photo");
-      img.addEventListener("click", () => lightbox.open(idx, storyItems));
+      bindKeyboardClick(img, () => lightbox.open(idx, storyItems));
     });
   }
 
@@ -385,7 +404,7 @@ function initInteractions() {
         src: "https://commons.wikimedia.org/wiki/Special:FilePath/1704_Chi_Kraeng_District.svg",
         en: {
           title: "Official Chi Kraeng District Boundary Map (Code 1704)",
-          loc: "2,315 km², 12 Communes & 155 Villages — NCDD / Wikimedia Commons"
+          loc: "2,315 km², 12 Communes & 155 Villages (NCDD / Wikimedia Commons)"
         },
         km: {
           title: "ផែនទីព្រំប្រទល់រដ្ឋបាលផ្លូវការនៃស្រុកជីក្រែង (កូដ ១៧០៤)",
@@ -413,6 +432,5 @@ function initInteractions() {
 initHeaderAndDrawer();
 initInteractions();
 search.init();
-guestbook.init();
 renderAll(true);
 weather.init();
