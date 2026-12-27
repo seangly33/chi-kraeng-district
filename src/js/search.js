@@ -12,8 +12,8 @@ import {
   ACTIVITIES,
   DINING_SPOTS,
   MUST_TRY_FOODS
-} from "../data/content.js?v=25";
-import { COMMUNE_VILLAGES } from "../data/villages.js?v=25";
+} from "../data/content.js?v=26";
+import { COMMUNE_VILLAGES } from "../data/villages.js?v=26";
 
 function buildSearchIndex() {
   const entries = [];
@@ -127,7 +127,7 @@ function buildSearchIndex() {
   return entries;
 }
 
-export function createExplorerSearch({ getLang, onSelectPlace, onSelectCommune, onSelectVillageMap, onSelectSchool }) {
+export function createExplorerSearch({ getLang, onSelectPlace, onSelectCommune, onSelectSchool }) {
   const index = buildSearchIndex();
   const input = document.getElementById("districtSearchInput");
   const clearBtn = document.getElementById("districtSearchClear");
@@ -193,17 +193,6 @@ export function createExplorerSearch({ getLang, onSelectPlace, onSelectCommune, 
       const actions = document.createElement("div");
       actions.className = "search-result-actions";
 
-      if (typeof item.villageIdx === "number" && item.communeId && onSelectVillageMap) {
-        const mapBtn = document.createElement("button");
-        mapBtn.type = "button";
-        mapBtn.className = "btn btn-primary btn-sm";
-        mapBtn.textContent = dict.searchMapBtn;
-        mapBtn.addEventListener("click", () => {
-          onSelectVillageMap(item.communeId, item.villageIdx);
-        });
-        actions.appendChild(mapBtn);
-      }
-
       const jumpBtn = document.createElement("a");
       jumpBtn.className = "btn btn-outline btn-sm";
       jumpBtn.href = item.section;
@@ -212,7 +201,7 @@ export function createExplorerSearch({ getLang, onSelectPlace, onSelectCommune, 
         if (item.placeId && onSelectPlace) onSelectPlace(item.placeId);
         if (item.communeId && onSelectCommune) {
           e.preventDefault();
-          onSelectCommune(item.communeId, typeof item.villageIdx === "number" ? item.villageIdx : -1);
+          onSelectCommune(item.communeId);
         }
         if (item.schoolId && onSelectSchool) {
           e.preventDefault();

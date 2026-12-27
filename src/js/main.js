@@ -5,10 +5,9 @@
  * district 2D & Google maps, guestbook, mobile drawer & lightbox.
  */
 
-import { GALLERY_ITEMS, PLACES, DISTRICT_COMMUNES } from "../data/content.js?v=25";
-import { COMMUNE_VILLAGES, buildVillageMapUrls } from "../data/villages.js?v=25";
-import { getInitialLang, applyLanguage } from "./i18n.js?v=25";
-import { getInitialTheme, applyTheme } from "./theme.js?v=25";
+import { GALLERY_ITEMS, PLACES } from "../data/content.js?v=26";
+import { getInitialLang, applyLanguage } from "./i18n.js?v=26";
+import { getInitialTheme, applyTheme } from "./theme.js?v=26";
 import {
   renderDistrictOverview,
   renderPlaces,
@@ -20,13 +19,12 @@ import {
   renderDistrictMapScale,
   renderMapTabs,
   updateMapIframe
-} from "./renderers.js?v=25";
-import { createLightbox } from "./lightbox.js?v=25";
-import { createWeatherWidget } from "./weather.js?v=25";
-import { createExplorerSearch } from "./search.js?v=25";
-import { createGuestbook } from "./guestbook.js?v=25";
-import { createDistrict2DMap } from "./map2d.js?v=25";
-import { createCommuneModal } from "./communeModal.js?v=25";
+} from "./renderers.js?v=26";
+import { createLightbox } from "./lightbox.js?v=26";
+import { createWeatherWidget } from "./weather.js?v=26";
+import { createExplorerSearch } from "./search.js?v=26";
+import { createGuestbook } from "./guestbook.js?v=26";
+import { createCommuneModal } from "./communeModal.js?v=26";
 
 const initialParams = new URLSearchParams(window.location.search);
 
@@ -47,65 +45,8 @@ const weather = createWeatherWidget(() => state.lang);
 const guestbook = createGuestbook(() => state.lang);
 const communeModal = createCommuneModal({
   getLang: () => state.lang,
-  onLocateOnMap: (communeId, pinKey) => {
-    map2d.selectCommune(communeId);
+  onLocateOnMap: (pinKey) => {
     jumpToMap(pinKey);
-  }
-});
-function focusVillageOnGoogleMap(communeId, villageIdx) {
-  const commune = DISTRICT_COMMUNES.find((c) => c.id === communeId);
-  const village = COMMUNE_VILLAGES[communeId]?.villages?.[villageIdx];
-  if (!commune || !village) return;
-
-  const urls = buildVillageMapUrls(village, commune);
-  const isKm = state.lang === "km";
-  const label = isKm
-    ? `ភូមិ${village.km} (ឃុំ${commune.km.name})`
-    : `${village.en} Village (${commune.en.name} Commune)`;
-  const coords = isKm
-    ? `ឃុំ${commune.km.name} ស្រុកជីក្រែង ខេត្តសៀមរាប`
-    : `${commune.en.name} Commune, Chi Kraeng District, Siem Reap`;
-
-  const frame = document.getElementById("googleMapFrame");
-  const labelEl = document.getElementById("activePinLabel");
-  const coordsEl = document.getElementById("activePinCoords");
-  const linkEl = document.getElementById("openGoogleMapsLink");
-
-  if (frame) {
-    frame.src = urls.embed;
-    frame.title = `Google Map: ${label}`;
-  }
-  if (labelEl) labelEl.textContent = label;
-  if (coordsEl) coordsEl.textContent = coords;
-  if (linkEl) linkEl.href = urls.external;
-
-  const gmap = document.getElementById("googleMapCard");
-  if (gmap) gmap.scrollIntoView({ behavior: "smooth", block: "center" });
-}
-
-const map2d = createDistrict2DMap({
-  getLang: () => state.lang,
-  onOpenPhotos: (communeId) => {
-    communeModal.open(communeId);
-  },
-  onSelectVillage: (communeId, villageIdx) => {
-    focusVillageOnGoogleMap(communeId, villageIdx);
-  },
-  onLocateOnGoogleMap: (pinKey) => {
-    state.activeMapPin = pinKey;
-    renderMapTabs(state);
-    updateMapIframe(state, true);
-    syncUrlState();
-    const gmap = document.getElementById("googleMapCard");
-    if (gmap) gmap.scrollIntoView({ behavior: "smooth", block: "center" });
-  },
-  onOpenInAtlas: (communeId) => {
-    state.communeFilter = "all";
-    syncFilterButtons();
-    renderDistrictOverview(state);
-    syncUrlState();
-    const card = document.getElementById(`commune-${communeId}`);
-    if (card) card.scrollIntoView({ behavior: "smooth", block: "center" });
   }
 });
 
@@ -138,16 +79,11 @@ const search = createExplorerSearch({
     state.activePlaceId = placeId;
     renderPlaces(state);
   },
-  onSelectCommune: (communeId, villageIdx = -1) => {
+  onSelectCommune: (communeId) => {
     state.communeFilter = "all";
     syncFilterButtons();
     renderDistrictOverview(state);
-    map2d.selectCommune(communeId);
-    communeModal.open(communeId, villageIdx);
-  },
-  onSelectVillageMap: (communeId, villageIdx) => {
-    map2d.selectCommune(communeId);
-    focusVillageOnGoogleMap(communeId, villageIdx);
+    communeModal.open(communeId);
   },
   onSelectSchool: (schoolId) => {
     state.schoolFilter = "all";
@@ -201,7 +137,6 @@ function renderAll(reloadMap = false) {
   renderGallery(state);
   renderFoods(state);
   renderDistrictMapScale(state);
-  map2d.render();
   renderMapTabs(state);
   updateMapIframe(state, reloadMap);
   syncFilterButtons();
@@ -324,7 +259,6 @@ function initInteractions() {
       const card = e.target.closest("[data-commune-card]");
       const cid = toggleBtn?.dataset.communeVillages || card?.dataset.communeCard;
       if (!cid) return;
-      map2d.selectCommune(cid);
       communeModal.open(cid);
     });
   }
@@ -371,9 +305,6 @@ function initInteractions() {
   document.addEventListener("click", (e) => {
     const btn = e.target.closest("[data-jump-pin]");
     if (!btn) return;
-    if (btn.dataset.communeFocus) {
-      map2d.selectCommune(btn.dataset.communeFocus);
-    }
     jumpToMap(btn.dataset.jumpPin);
   });
 
@@ -409,7 +340,7 @@ function initInteractions() {
     });
   }
 
-  // Click-to-zoom on Featured Place Photo, 2D Map Commune Photo & Story Collage Photos
+  // Click-to-zoom on Featured Place Photo & Story Collage Photos
   const featuredPhoto = document.getElementById("featuredPhoto");
   if (featuredPhoto) {
     featuredPhoto.classList.add("is-zoomable-photo");
@@ -419,26 +350,6 @@ function initInteractions() {
         src: p.photo,
         en: { title: p.en.title, loc: p.en.tag },
         km: { title: p.km.title, loc: p.km.tag }
-      }));
-      lightbox.open(idx, items);
-    });
-  }
-
-  const map2dImg = document.getElementById("map2dCardImg");
-  if (map2dImg) {
-    map2dImg.classList.add("is-zoomable-photo");
-    map2dImg.addEventListener("click", () => {
-      const activeName = document.getElementById("map2dCardName")?.textContent || "";
-      const idx = Math.max(
-        0,
-        DISTRICT_COMMUNES.findIndex(
-          (c) => c.en.name === activeName || c.km.name === activeName
-        )
-      );
-      const items = DISTRICT_COMMUNES.map((c) => ({
-        src: c.photo,
-        en: { title: `${c.en.name} Commune`, loc: c.en.role },
-        km: { title: `ឃុំ${c.km.name}`, loc: c.km.role }
       }));
       lightbox.open(idx, items);
     });
@@ -467,10 +378,10 @@ function initInteractions() {
     });
   });
 
-  // Live Google Map pin tabs
-  const mapTabs = document.getElementById("mapPinTabs");
-  if (mapTabs) {
-    mapTabs.addEventListener("click", (e) => {
+  // Live Google Map pin tabs (Landmarks + All 12 Communes)
+  const mapCard = document.getElementById("googleMapCard");
+  if (mapCard) {
+    mapCard.addEventListener("click", (e) => {
       const btn = e.target.closest("[data-map-pin]");
       if (!btn) return;
       state.activeMapPin = btn.dataset.mapPin;
@@ -485,6 +396,5 @@ initHeaderAndDrawer();
 initInteractions();
 search.init();
 guestbook.init();
-map2d.init();
 renderAll(true);
 weather.init();

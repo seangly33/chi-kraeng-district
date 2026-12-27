@@ -220,13 +220,3 @@ export const COMMUNE_VILLAGES = {
     ]
   }
 };
-
-export function buildVillageMapUrls(village, commune) {
-  const query = `ភូមិ${village.km}, ឃុំ${commune.km.name}, ស្រុកជីក្រែង, ខេត្តសៀមរាប`;
-  const encoded = encodeURIComponent(query);
-  return {
-    embed: `https://maps.google.com/maps?q=${encoded}&t=&z=14&ie=UTF8&iwloc=&output=embed`,
-    external: `https://www.google.com/maps/search/?api=1&query=${encoded}`,
-    directions: `https://www.google.com/maps/dir/?api=1&destination=${encoded}`
-  };
-}

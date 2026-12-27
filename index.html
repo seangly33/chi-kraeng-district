@@ -9,10 +9,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Battambang:wght@400;700&family=Inter:wght@400;500;600;700&family=Lora:wght@500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="src/styles/tokens.css?v=25" />
-  <link rel="stylesheet" href="src/styles/base.css?v=25" />
-  <link rel="stylesheet" href="src/styles/header.css?v=25" />
-  <link rel="stylesheet" href="src/styles/sections.css?v=25" />
+  <link rel="stylesheet" href="src/styles/tokens.css?v=26" />
+  <link rel="stylesheet" href="src/styles/base.css?v=26" />
+  <link rel="stylesheet" href="src/styles/header.css?v=26" />
+  <link rel="stylesheet" href="src/styles/sections.css?v=26" />
 </head>
 <body>
   <a class="skip-link" href="#main-content" data-i18n="skipLink">Skip to main content</a>
@@ -434,88 +434,29 @@
       </div>
     </section>
 
-    <!-- 7. CHI KRAENG 2D TOURIST MAP, DISTRICT SIZE & LIVE GOOGLE MAP -->
+    <!-- 7. REAL LIVE GOOGLE MAP OF CHI KRAENG DISTRICT & ALL 12 COMMUNES -->
     <section class="section-pad" id="visit-map" aria-labelledby="map-heading">
       <div class="container">
         <div class="section-header-split">
           <h2 id="map-heading" class="section-title" data-i18n="mapTitle">
-            Chi Kraeng District 2D Tourist Map and Live Google Map
+            Live Google Map of Chi Kraeng District and All 12 Communes
           </h2>
           <p class="section-lead" data-i18n="mapLead">
-            Tap any of the 12 communes on the 2D tourist map to preview its photo, distance from Kampong Kdei, and jump straight to Google Maps.
+            Explore Chi Kraeng District on real Google Maps with verified GPS locations for key landmarks and every one of the 12 communes.
           </p>
-        </div>
-
-        <!-- Interactive 2D Tourist Map of Chi Kraeng & All 12 Communes -->
-        <div class="map2d-shell">
-          <div class="map2d-toolbar">
-            <h3 class="map2d-heading" data-i18n="map2dHeading">Interactive 2D Map of Chi Kraeng’s 12 Communes</h3>
-            <div class="map2d-controls">
-              <div class="map2d-legend" aria-hidden="true">
-                <span class="map2d-legend-item"><span class="map2d-swatch map2d-swatch--road"></span><span data-i18n="map2dLegendRoad">National Highway 6</span></span>
-                <span class="map2d-legend-item"><span class="map2d-swatch map2d-swatch--ancient"></span><span data-i18n="map2dLegendAncient">Ancient Route 66</span></span>
-                <span class="map2d-legend-item"><span class="map2d-swatch map2d-swatch--river"></span><span data-i18n="map2dLegendRiver">Chi Kraeng River &amp; Tom Nob Mkak</span></span>
-                <span class="map2d-legend-item"><span class="map2d-swatch map2d-swatch--capital"></span><span data-i18n="map2dLegendCapital">Kampong Kdei Hub</span></span>
-              </div>
-              <button type="button" class="btn btn-outline btn-sm is-active" id="map2dTogglePins" aria-pressed="true" data-i18n="map2dTogglePins">Show landmark pins</button>
-            </div>
-          </div>
-
-          <div class="map2d-layout">
-            <div class="map2d-stage" id="district2dStage"></div>
-
-            <aside class="map2d-inspector" aria-live="polite">
-              <figure class="map2d-card-photo">
-                <img
-                  id="map2dCardImg"
-                  src="https://commons.wikimedia.org/wiki/Special:FilePath/Kampong_Kdei_morning_-_panoramio.jpg?width=900"
-                  alt="Kampong Kdei, Chi Kraeng District"
-                  width="900"
-                  height="562"
-                  loading="lazy"
-                />
-              </figure>
-              <div class="map2d-card-body">
-                <span class="map2d-card-role" id="map2dCardRole">District Capital, 16 Villages</span>
-                <div class="map2d-card-title-row">
-                  <h4 id="map2dCardName">Kampong Kdei</h4>
-                  <span class="map2d-card-sub" id="map2dCardSub">កំពង់ក្ដី</span>
-                </div>
-                <span class="map2d-card-dist" id="map2dCardDist">District Capital on Highway 6</span>
-                <p id="map2dCardDesc"></p>
-                <div class="map2d-villages-box">
-                  <strong class="map2d-villages-heading" id="map2dCardVillagesHeading">All 16 villages in Kampong Kdei</strong>
-                  <ol class="map2d-villages-list" id="map2dCardVillages"></ol>
-                </div>
-                <div class="map2d-card-actions">
-                  <button type="button" class="btn btn-primary btn-sm" id="map2dCardPhotosBtn">View all 16 village photos</button>
-                  <button type="button" class="btn btn-outline btn-sm" id="map2dCardGoogleBtn" data-pin="market" data-i18n="map2dOpenGoogle">Focus on Google Map below</button>
-                  <a class="btn btn-outline btn-sm" id="map2dCardAtlasLink" href="#commune-kampong-kdei" data-i18n="map2dSeeAtlas">View in 12 Communes list</a>
-                </div>
-              </div>
-            </aside>
-          </div>
-        </div>
-
-        <!-- District Size, 4-Direction Borders & Landscape Scale -->
-        <div class="district-scale-band">
-          <div class="scale-head">
-            <h3 data-i18n="mapSizeTitle">District Size and Borders</h3>
-            <p data-i18n="mapSizeSubtitle">2,315 km², about 22% of Siem Reap Province across 12 communes and 155 villages.</p>
-          </div>
-
-          <div class="borders-grid" id="districtBordersGrid"></div>
-
-          <div class="zones-block">
-            <h4 data-i18n="mapZoneHeading">North to South Village Landscape</h4>
-            <div class="zones-list" id="districtZonesWrap"></div>
-          </div>
         </div>
 
         <div class="map-layout">
           <div class="map-card" id="googleMapCard">
             <div class="map-toolbar">
-              <div class="filter-bar" id="mapPinTabs" role="tablist" aria-label="Google Map locations"></div>
+              <div class="map-tab-group">
+                <span class="map-group-label" data-i18n="mapGroupLandmarks">District &amp; Landmarks</span>
+                <div class="filter-bar" id="mapPinTabs" role="tablist" aria-label="Google Map landmarks"></div>
+              </div>
+              <div class="map-tab-group">
+                <span class="map-group-label" data-i18n="mapGroupCommunes">All 12 Communes (Verified GPS)</span>
+                <div class="filter-bar" id="mapCommuneTabs" role="tablist" aria-label="Google Map 12 communes"></div>
+              </div>
             </div>
 
             <div class="map-frame-wrap">
@@ -532,7 +473,7 @@
             <div class="map-footer">
               <div class="map-coords">
                 <strong id="activePinLabel">Chi Kraeng District Footprint (12 Communes, 155 Villages)</strong>
-                <span id="activePinCoords">2,315 km², 13.1277° N, 104.3426° E, Siem Reap Province</span>
+                <span id="activePinCoords">2,315 km², 13.1297° N, 104.3392° E, Siem Reap Province</span>
               </div>
               <div class="map-links">
                 <a id="openGoogleMapsLink" class="btn btn-primary btn-sm" href="https://www.google.com/maps/search/?api=1&query=Chi+Kraeng+District+Siem+Reap+Cambodia" target="_blank" rel="noopener noreferrer" data-i18n="openGoogleMaps">
@@ -567,6 +508,21 @@
               </li>
             </ul>
           </aside>
+        </div>
+
+        <!-- District Size, 4-Direction Borders & Landscape Scale -->
+        <div class="district-scale-band">
+          <div class="scale-head">
+            <h3 data-i18n="mapSizeTitle">District Size and Borders</h3>
+            <p data-i18n="mapSizeSubtitle">2,315 km², about 22% of Siem Reap Province across 12 communes and 155 villages.</p>
+          </div>
+
+          <div class="borders-grid" id="districtBordersGrid"></div>
+
+          <div class="zones-block">
+            <h4 data-i18n="mapZoneHeading">North to South Village Landscape</h4>
+            <div class="zones-list" id="districtZonesWrap"></div>
+          </div>
         </div>
       </div>
     </section>
@@ -707,32 +663,6 @@
       </div>
       <div class="commune-modal-body" id="communeModalBody">
         <p class="commune-modal-desc" id="communeModalDesc"></p>
-        <p class="commune-modal-hint" id="communeModalHint" data-i18n="villageMapHint">Tap any village below to open its live map.</p>
-
-        <div class="village-map-panel" id="communeModalMapBox" hidden>
-          <div class="village-map-head">
-            <div class="village-map-titles">
-              <strong id="communeModalMapTitle"></strong>
-              <span id="communeModalMapSub"></span>
-            </div>
-            <div class="village-map-actions">
-              <a class="btn btn-primary btn-sm" id="communeModalMapExternal" href="#" target="_blank" rel="noopener noreferrer" data-i18n="openGoogleMaps">Open Google Maps</a>
-              <a class="btn btn-outline btn-sm" id="communeModalMapDir" href="#" target="_blank" rel="noopener noreferrer" data-i18n="villageDirectionsBtn">Directions</a>
-              <button type="button" class="btn btn-outline btn-sm" id="communeModalMapClose" data-i18n="villageMapClose">Hide map</button>
-            </div>
-          </div>
-          <div class="village-map-frame-wrap">
-            <iframe
-              id="communeModalMapFrame"
-              title="Village Google Map"
-              src="about:blank"
-              loading="lazy"
-              referrerpolicy="no-referrer-when-downgrade"
-              allowfullscreen
-            ></iframe>
-          </div>
-        </div>
-
         <ol class="village-photo-grid" id="communeModalGrid"></ol>
       </div>
     </div>
@@ -780,6 +710,6 @@
     </div>
   </div>
 
-  <script type="module" src="src/js/main.js?v=25"></script>
+  <script type="module" src="src/js/main.js?v=26"></script>
 </body>
 </html>

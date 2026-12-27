@@ -18,8 +18,8 @@ import {
   GALLERY_ITEMS,
   MUST_TRY_FOODS,
   MAP_PINS
-} from "../data/content.js?v=25";
-import { COMMUNE_VILLAGES } from "../data/villages.js?v=25";
+} from "../data/content.js?v=26";
+import { COMMUNE_VILLAGES } from "../data/villages.js?v=26";
 
 const KHMER_DIGITS = ["០", "១", "២", "៣", "៤", "៥", "៦", "៧", "៨", "៩"];
 
@@ -414,20 +414,25 @@ export function renderDistrictMapScale(state) {
 
 export function renderMapTabs(state) {
   const { lang, activeMapPin } = state;
-  const tabsEl = document.getElementById("mapPinTabs");
-  if (!tabsEl) return;
+  const landmarkTabs = document.getElementById("mapPinTabs");
+  const communeTabs = document.getElementById("mapCommuneTabs");
 
-  tabsEl.innerHTML = Object.entries(MAP_PINS)
-    .map(([key, pin]) => {
-      const label = lang === "km" ? pin.tabKm : pin.tabEn;
-      const active = key === activeMapPin;
-      return `
-        <button type="button" class="filter-btn ${active ? "is-active" : ""}" data-map-pin="${key}" role="tab" aria-selected="${active}">
-          ${label}
-        </button>
-      `;
-    })
-    .join("");
+  const renderGroup = (groupName) =>
+    Object.entries(MAP_PINS)
+      .filter(([, pin]) => pin.group === groupName)
+      .map(([key, pin]) => {
+        const label = lang === "km" ? pin.tabKm : pin.tabEn;
+        const active = key === activeMapPin;
+        return `
+          <button type="button" class="filter-btn ${active ? "is-active" : ""}" data-map-pin="${key}" role="tab" aria-selected="${active}">
+            ${label}
+          </button>
+        `;
+      })
+      .join("");
+
+  if (landmarkTabs) landmarkTabs.innerHTML = renderGroup("landmarks");
+  if (communeTabs) communeTabs.innerHTML = renderGroup("communes");
 }
 
 export function updateMapIframe(state, reloadIframe = true) {

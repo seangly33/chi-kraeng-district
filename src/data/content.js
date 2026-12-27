@@ -54,7 +54,6 @@ export const UI_TEXT = {
     searchCountOne: "1 match found",
     searchCountMany: "{n} matches found",
     searchJump: "Jump to section",
-    searchMapBtn: "View map",
 
     storyTitle: "A living piece of Angkorian history",
     storyP1:
@@ -84,16 +83,11 @@ export const UI_TEXT = {
     communesFilterHeritage: "Heritage & Town",
     communesFilterWater: "Rivers & Lakes",
     communesFilterRural: "Farms & Crafts",
-    communeMapBtn: "Locate on map",
+    communeMapBtn: "View on Google Map",
     communeVillagesBtn: "View {n} villages",
-    communePhotosBtn: "Open all {n} villages",
     communeModalPrev: "Previous",
     communeModalNext: "Next",
     villagesListHeading: "All {n} villages in {commune}",
-    villageMapHint: "Tap any village below to open its live map.",
-    villageMapBtn: "Map",
-    villageDirectionsBtn: "Directions",
-    villageMapClose: "Hide map",
     seasonsHeading: "When to visit Chi Kraeng",
 
     placesTitle: "Eight Places Across Town and Villages",
@@ -144,18 +138,11 @@ export const UI_TEXT = {
     foodFilterBowls: "Morning Bowls",
     foodFilterRiver: "River & Grill",
 
-    mapTitle: "Chi Kraeng District 2D Tourist Map and Live Google Map",
+    mapTitle: "Live Google Map of Chi Kraeng District and All 12 Communes",
     mapLead:
-      "Tap any of the 12 communes on the 2D tourist map to view all of its villages, preview its photo, and jump straight to Google Maps.",
-    map2dHeading: "Interactive 2D Map of Chi Kraeng’s 12 Communes",
-    map2dAria: "Interactive 2D Tourist Map of Chi Kraeng District and its 12 Communes",
-    map2dTogglePins: "Show landmark pins",
-    map2dLegendRoad: "National Highway 6",
-    map2dLegendAncient: "Ancient Route 66",
-    map2dLegendRiver: "Chi Kraeng River & Tom Nob Mkak",
-    map2dLegendCapital: "Chi Kraeng Town Center",
-    map2dOpenGoogle: "Focus on Google Map below",
-    map2dSeeAtlas: "View in 12 Communes list",
+      "Explore Chi Kraeng District on real Google Maps with verified GPS locations for key landmarks and every one of the 12 communes.",
+    mapGroupLandmarks: "District & Landmarks",
+    mapGroupCommunes: "All 12 Communes (Verified GPS)",
     mapSizeTitle: "District Size and Borders",
     mapSizeSubtitle: "2,315 km², about 22% of Siem Reap Province across 12 communes and 155 villages.",
     mapZoneHeading: "North to South Village Landscape",
@@ -254,7 +241,6 @@ export const UI_TEXT = {
     searchCountOne: "រកឃើញ ១ លទ្ធផល",
     searchCountMany: "រកឃើញ {n} លទ្ធផល",
     searchJump: "ទៅកាន់ទីតាំង",
-    searchMapBtn: "មើលផែនទី",
 
     storyTitle: "មរតកសម័យអង្គរដែលនៅរស់រវើក",
     storyP1:
@@ -284,16 +270,11 @@ export const UI_TEXT = {
     communesFilterHeritage: "ប្រវត្តិសាស្ត្រ និងទីរួមស្រុក",
     communesFilterWater: "ស្ទឹង និងទន្លេសាប",
     communesFilterRural: "វាលស្រែ និងសិប្បកម្ម",
-    communeMapBtn: "មើលលើផែនទី",
+    communeMapBtn: "មើលលើផែនទី Google",
     communeVillagesBtn: "មើលភូមិទាំង {n}",
-    communePhotosBtn: "បើកមើលភូមិទាំង {n}",
     communeModalPrev: "ឃុំមុន",
     communeModalNext: "ឃុំបន្ទាប់",
     villagesListHeading: "ភូមិទាំង {n} ក្នុងឃុំ{commune}",
-    villageMapHint: "ចុចលើឈ្មោះភូមិណាមួយខាងក្រោម ដើម្បីមើលផែនទីភូមិនោះផ្ទាល់។",
-    villageMapBtn: "ផែនទី",
-    villageDirectionsBtn: "ផ្លូវទៅ",
-    villageMapClose: "បិទផែនទី",
     seasonsHeading: "រដូវកាលល្អសម្រាប់ការមកលេងស្រុកជីក្រែង",
 
     placesTitle: "ទីកន្លែងសំខាន់ទាំង ៨ ក្នុងទីរួមស្រុក និងតាមភូមិ",
@@ -344,18 +325,11 @@ export const UI_TEXT = {
     foodFilterBowls: "អាហារពេលព្រឹក",
     foodFilterRiver: "ត្រីស្ទឹង និងអាំង",
 
-    mapTitle: "ផែនទី 2D ទេសចរណ៍ស្រុកជីក្រែង និងផែនទី Google",
+    mapTitle: "ផែនទី Google ពិតប្រាកដនៃស្រុកជីក្រែង និងឃុំទាំង ១២",
     mapLead:
-      "ចុចលើឃុំណាមួយក្នុងឃុំទាំង ១២ លើផែនទី 2D ដើម្បីមើលឈ្មោះភូមិទាំងអស់ រូបភាព ចម្ងាយពីកំពង់ក្ដី និងបង្ហាញលើផែនទី Google ខាងក្រោម។",
-    map2dHeading: "ផែនទី 2D ឃុំទាំង ១២ នៃស្រុកជីក្រែង",
-    map2dAria: "ផែនទី 2D ទេសចរណ៍ស្រុកជីក្រែង និងឃុំទាំង ១២",
-    map2dTogglePins: "បង្ហាញទីតាំងសំខាន់ៗ",
-    map2dLegendRoad: "ផ្លូវជាតិលេខ៦",
-    map2dLegendAncient: "ផ្លូវបុរាណសម័យអង្គរ",
-    map2dLegendRiver: "ស្ទឹងជីក្រែង និងទំនប់ម្កាក់",
-    map2dLegendCapital: "ទីរួមស្រុកជីក្រែង",
-    map2dOpenGoogle: "មើលលើផែនទី Google ខាងក្រោម",
-    map2dSeeAtlas: "មើលក្នុងបញ្ជីឃុំទាំង ១២",
+      "ទស្សនាផែនទី Google ពិតប្រាកដនៃស្រុកជីក្រែង ដោយមានកូអរដោនេ GPS ត្រឹមត្រូវសម្រាប់ទីតាំងសំខាន់ៗ និងឃុំទាំង ១២។",
+    mapGroupLandmarks: "ស្រុក និងទីតាំងសំខាន់ៗ",
+    mapGroupCommunes: "ឃុំទាំង ១២ (GPS ពិតប្រាកដ)",
     mapSizeTitle: "ទំហំផ្ទៃដី និងព្រំប្រទល់ស្រុក",
     mapSizeSubtitle: "ផ្ទៃដីសរុប ២,៣១៥ គ.ម² ប្រហែល ២២% នៃខេត្តសៀមរាប មាន ១២ ឃុំ និង ១៥៥ ភូមិ។",
     mapZoneHeading: "ភូមិសាស្ត្រភូមិពីជើងទៅត្បូង",
@@ -523,7 +497,7 @@ export const DISTRICT_COMMUNES = [
   {
     id: "kampong-kdei",
     group: "heritage",
-    mapPin: "bridge",
+    mapPin: "commune-kampong-kdei",
     photo: "https://commons.wikimedia.org/wiki/Special:FilePath/Kampong_Kdei_morning_-_panoramio.jpg?width=900",
     en: {
       name: "Kampong Kdei",
@@ -541,7 +515,7 @@ export const DISTRICT_COMMUNES = [
   {
     id: "kouk-thlok-kraom",
     group: "rural",
-    mapPin: "district",
+    mapPin: "commune-kouk-thlok-kraom",
     photo: "https://commons.wikimedia.org/wiki/Special:FilePath/Chi_Kraeng_District_1.jpg?width=900",
     en: {
       name: "Kouk Thlok Kraom",
@@ -559,7 +533,7 @@ export const DISTRICT_COMMUNES = [
   {
     id: "chi-kraeng",
     group: "water",
-    mapPin: "chiKraengCommune",
+    mapPin: "commune-chi-kraeng",
     photo: "https://commons.wikimedia.org/wiki/Special:FilePath/Chi_Kraeng,_Cambodia_-_panoramio.jpg?width=900",
     en: {
       name: "Chi Kraeng",
@@ -577,7 +551,7 @@ export const DISTRICT_COMMUNES = [
   {
     id: "anlong-samnar",
     group: "water",
-    mapPin: "anlongSamnar",
+    mapPin: "commune-anlong-samnar",
     photo: "https://commons.wikimedia.org/wiki/Special:FilePath/Houses_on_the_water_in_Kampong_Phlouk.jpg?width=900",
     en: {
       name: "Anlong Samnar",
@@ -595,7 +569,7 @@ export const DISTRICT_COMMUNES = [
   {
     id: "khvav",
     group: "heritage",
-    mapPin: "khvav",
+    mapPin: "commune-khvav",
     photo: "https://commons.wikimedia.org/wiki/Special:FilePath/2014-Cambodge_Spean_preah_Toe%C3%BBs_(12).jpg?width=900",
     en: {
       name: "Khvav",
@@ -613,7 +587,7 @@ export const DISTRICT_COMMUNES = [
   {
     id: "kouk-thlok-leu",
     group: "water",
-    mapPin: "tomNobMkak",
+    mapPin: "commune-kouk-thlok-leu",
     photo: "https://commons.wikimedia.org/wiki/Special:FilePath/West_Baray_Reservoir.jpg?width=900",
     en: {
       name: "Kouk Thlok Leu",
@@ -631,7 +605,7 @@ export const DISTRICT_COMMUNES = [
   {
     id: "lveaeng-ruessei",
     group: "rural",
-    mapPin: "district",
+    mapPin: "commune-lveaeng-ruessei",
     photo: "https://commons.wikimedia.org/wiki/Special:FilePath/Cambodia-Palm_sugar-02-2007-gje.jpg?width=900",
     en: {
       name: "Lveaeng Ruessei",
@@ -649,7 +623,7 @@ export const DISTRICT_COMMUNES = [
   {
     id: "pongro-kraom",
     group: "rural",
-    mapPin: "pongroLeu",
+    mapPin: "commune-pongro-kraom",
     photo: "https://commons.wikimedia.org/wiki/Special:FilePath/Cambodia_Rice_Fields_(9728057191).jpg?width=900",
     en: {
       name: "Pongro Kraom",
@@ -667,7 +641,7 @@ export const DISTRICT_COMMUNES = [
   {
     id: "pongro-leu",
     group: "rural",
-    mapPin: "pongroLeu",
+    mapPin: "commune-pongro-leu",
     photo: "https://commons.wikimedia.org/wiki/Special:FilePath/House_1_-_panoramio.jpg?width=900",
     en: {
       name: "Pongro Leu",
@@ -685,7 +659,7 @@ export const DISTRICT_COMMUNES = [
   {
     id: "ruessei-lok",
     group: "rural",
-    mapPin: "district",
+    mapPin: "commune-ruessei-lok",
     photo: "https://commons.wikimedia.org/wiki/Special:FilePath/House_2_-_panoramio.jpg?width=900",
     en: {
       name: "Ruessei Lok",
@@ -703,7 +677,7 @@ export const DISTRICT_COMMUNES = [
   {
     id: "sangvaeuy",
     group: "rural",
-    mapPin: "district",
+    mapPin: "commune-sangvaeuy",
     photo: "https://commons.wikimedia.org/wiki/Special:FilePath/Chi_Kraeng_District_2.jpg?width=900",
     en: {
       name: "Sangvaeuy",
@@ -721,7 +695,7 @@ export const DISTRICT_COMMUNES = [
   {
     id: "spean-tnaot",
     group: "rural",
-    mapPin: "district",
+    mapPin: "commune-spean-tnaot",
     photo: "https://commons.wikimedia.org/wiki/Special:FilePath/Cambodia_Rice_Fields_(9731295674).jpg?width=900",
     en: {
       name: "Spean Tnaot",
@@ -899,7 +873,7 @@ export const PLACES = [
     durationMin: 60,
     photo: "https://commons.wikimedia.org/wiki/Special:FilePath/Chi_Kraeng,_Cambodia_-_panoramio.jpg?width=1200",
     thumb: "https://commons.wikimedia.org/wiki/Special:FilePath/Chi_Kraeng,_Cambodia_-_panoramio.jpg?width=640",
-    mapPin: "chiKraengCommune",
+    mapPin: "commune-chi-kraeng",
     en: {
       kicker: "Village Lanes",
       tileTitle: "Chi Kraeng Stilt Villages",
@@ -927,7 +901,7 @@ export const PLACES = [
     durationMin: 40,
     photo: "https://commons.wikimedia.org/wiki/Special:FilePath/02-Wat_Damnak_(NgnL)-06585.jpg?width=1200",
     thumb: "https://commons.wikimedia.org/wiki/Special:FilePath/02-Wat_Damnak_(NgnL)-06585.jpg?width=640",
-    mapPin: "chiKraengCommune",
+    mapPin: "commune-chi-kraeng",
     en: {
       kicker: "Village Monasteries",
       tileTitle: "Wat Chi Kraeng & Wat Kandal",
@@ -955,7 +929,7 @@ export const PLACES = [
     durationMin: 70,
     photo: "https://commons.wikimedia.org/wiki/Special:FilePath/Spean_Praptos,_2018_(03).jpg?width=1200",
     thumb: "https://commons.wikimedia.org/wiki/Special:FilePath/Spean_Praptos,_2018_(03).jpg?width=640",
-    mapPin: "khvav",
+    mapPin: "commune-khvav",
     en: {
       kicker: "Khvav Heritage",
       tileTitle: "Spean Ta Ong & Preah Theat",
@@ -983,7 +957,7 @@ export const PLACES = [
     durationMin: 75,
     photo: "https://commons.wikimedia.org/wiki/Special:FilePath/Houses_on_the_water_in_Kampong_Phlouk.jpg?width=1200",
     thumb: "https://commons.wikimedia.org/wiki/Special:FilePath/Houses_on_the_water_in_Kampong_Phlouk.jpg?width=640",
-    mapPin: "anlongSamnar",
+    mapPin: "commune-anlong-samnar",
     en: {
       kicker: "Southern Wetlands",
       tileTitle: "Anlong Samnar & Tonle Sap",
@@ -1030,7 +1004,7 @@ export const SCHOOLS = [
   {
     id: "pongro-leu-hs",
     level: "high",
-    mapPin: "pongroLeu",
+    mapPin: "commune-pongro-leu",
     en: {
       name: "Hun Sen Pongro Leu High School",
       khmer: "វិទ្យាល័យ ហ៊ុន សែន ពង្រលើ",
@@ -1068,7 +1042,7 @@ export const SCHOOLS = [
   {
     id: "preah-theat-hs",
     level: "high",
-    mapPin: "khvav",
+    mapPin: "commune-khvav",
     en: {
       name: "Preah Theat High School",
       khmer: "វិទ្យាល័យព្រះធាតុ",
@@ -1087,7 +1061,7 @@ export const SCHOOLS = [
   {
     id: "spean-tnaot-ss",
     level: "secondary",
-    mapPin: "district",
+    mapPin: "commune-spean-tnaot",
     en: {
       name: "Spean Tnaot Secondary & Primary School",
       khmer: "អនុវិទ្យាល័យ និងសាលាបឋមសិក្សា ស្ពានត្នោត",
@@ -1106,7 +1080,7 @@ export const SCHOOLS = [
   {
     id: "po-ring-ss",
     level: "secondary",
-    mapPin: "khvav",
+    mapPin: "commune-khvav",
     en: {
       name: "Po Ring Lower Secondary School",
       khmer: "អនុវិទ្យាល័យពោធិ៍រីង",
@@ -1125,7 +1099,7 @@ export const SCHOOLS = [
   {
     id: "wat-chi-kraeng-ps",
     level: "primary",
-    mapPin: "chiKraengCommune",
+    mapPin: "commune-chi-kraeng",
     en: {
       name: "Wat Chi Kraeng Primary School",
       khmer: "សាលាបឋមសិក្សាវត្តជីក្រែង",
@@ -1144,7 +1118,7 @@ export const SCHOOLS = [
   {
     id: "chamroeun-rath-ps",
     level: "primary",
-    mapPin: "district",
+    mapPin: "commune-ruessei-lok",
     en: {
       name: "Chamroeun Rath Primary School",
       khmer: "សាលាបឋមសិក្សាចំរើនរដ្ឋ",
@@ -1163,7 +1137,7 @@ export const SCHOOLS = [
   {
     id: "kaev-pech-ps",
     level: "primary",
-    mapPin: "khvav",
+    mapPin: "commune-khvav",
     en: {
       name: "Kaev Pech Primary School",
       khmer: "សាលាបឋមសិក្សា កែវពេជ្រ",
@@ -1182,7 +1156,7 @@ export const SCHOOLS = [
   {
     id: "chong-spean-ps",
     level: "primary",
-    mapPin: "khvav",
+    mapPin: "commune-khvav",
     en: {
       name: "Chong Spean Primary School",
       khmer: "សាលាបឋមសិក្សាភូមិចុងស្ពាន",
@@ -1720,25 +1694,39 @@ export const MUST_TRY_FOODS = [
 ];
 
 export const MAP_PINS = {
+  // Real District & Verified Landmarks
   district: {
+    group: "landmarks",
     tabEn: "Full District (2,315 km²)",
     tabKm: "ស្រុកជីក្រែងទាំងមូល (២,៣១៥ គ.ម²)",
     labelEn: "Chi Kraeng District Footprint (12 Communes, 155 Villages)",
     labelKm: "ផ្ទៃដីស្រុកជីក្រែងទាំងមូល (១២ ឃុំ ១៥៥ ភូមិ)",
-    coords: "2,315 km², 13.1277° N, 104.3426° E, Siem Reap Province",
+    coords: "2,315 km², 13.1297° N, 104.3392° E, Siem Reap Province",
     embed: "https://maps.google.com/maps?q=Chi+Kraeng+District,+Siem+Reap,+Cambodia&t=&z=11&ie=UTF8&iwloc=&output=embed",
     external: "https://www.google.com/maps/search/?api=1&query=Chi+Kraeng+District+Siem+Reap+Cambodia"
   },
   bridge: {
+    group: "landmarks",
     tabEn: "Spean Praptos",
     tabKm: "ស្ពានប្រាប់ទិស",
     labelEn: "Spean Praptos Ancient Bridge (Rumloung Village, Kampong Kdei)",
     labelKm: "ស្ពានប្រាប់ទិស (ភូមិរំលោង ឃុំកំពង់ក្ដី)",
     coords: "13.12667° N, 104.33889° E, Kampong Kdei Commune",
-    embed: "https://maps.google.com/maps?q=13.12667,104.33889+(Spean+Praptos+Kampong+Kdei+Bridge)&t=&z=16&ie=UTF8&iwloc=&output=embed",
+    embed: "https://maps.google.com/maps?q=13.12667,104.33889&t=&z=16&ie=UTF8&iwloc=&output=embed",
     external: "https://www.google.com/maps/search/?api=1&query=13.12667,104.33889"
   },
+  market: {
+    group: "landmarks",
+    tabEn: "Phsar Kampong Kdei",
+    tabKm: "ផ្សារកំពង់ក្ដី",
+    labelEn: "Phsar Kampong Kdei & Cheang Voeun Leang Sy Gold",
+    labelKm: "ផ្សារកំពង់ក្ដី និងហាងមាស ជាងវឿន លាងស៊ី",
+    coords: "13.1275° N, 104.3435° E, Tel 092 4444 93 / 068 25 25 36",
+    embed: "https://maps.google.com/maps?q=Kampong+Kdei+Market,+Siem+Reap,+Cambodia&t=&z=16&ie=UTF8&iwloc=&output=embed",
+    external: "https://www.google.com/maps/search/?api=1&query=Kampong+Kdei+Market+Siem+Reap+Cambodia"
+  },
   schools: {
+    group: "landmarks",
     tabEn: "Kampong Kdei High School",
     tabKm: "វិទ្យាល័យកំពង់ក្ដី",
     labelEn: "Kampong Kdei High School (វិទ្យាល័យកំពង់ក្ដី)",
@@ -1748,6 +1736,7 @@ export const MAP_PINS = {
     external: "https://www.google.com/maps/search/?api=1&query=Kampong+Kdei+High+School+Siem+Reap+Cambodia"
   },
   galleryCoffee: {
+    group: "landmarks",
     tabEn: "Gallery Coffee & Bakery",
     tabKm: "ហ្គាឡឺរី កាហ្វេ",
     labelEn: "Gallery Coffee & Bakery (200 m west of Chi Kraeng Roundabout)",
@@ -1756,25 +1745,18 @@ export const MAP_PINS = {
     embed: "https://maps.google.com/maps?q=Gallery+Coffee+%26+Bakery+Kampong+Kdei+Chi+Kraeng+Siem+Reap+Cambodia&t=&z=16&ie=UTF8&iwloc=&output=embed",
     external: "https://www.google.com/maps/search/?api=1&query=Gallery+Coffee+%26+Bakery+Kampong+Kdei+Siem+Reap+Cambodia"
   },
-  market: {
-    tabEn: "Phsar Kampong Kdei",
-    tabKm: "ផ្សារកំពង់ក្ដី",
-    labelEn: "Phsar Kampong Kdei, Cheang Voeun Leang Sy Gold & Market",
-    labelKm: "ផ្សារកំពង់ក្ដី ជាងវឿន លាងស៊ី លក់មាស-ប្លាទីន",
-    coords: "13.12750° N, 104.34350° E, Tel 092 4444 93 / 068 25 25 36",
-    embed: "https://maps.google.com/maps?q=Kampong+Kdei+Market,+Siem+Reap,+Cambodia&t=&z=16&ie=UTF8&iwloc=&output=embed",
-    external: "https://www.google.com/maps/search/?api=1&query=Kampong+Kdei+Market+Siem+Reap+Cambodia"
-  },
   wat: {
+    group: "landmarks",
     tabEn: "Wat Kampong Kdei",
     tabKm: "វត្តកំពង់ក្ដី",
     labelEn: "Wat Kampong Kdei Pagoda",
-    labelKm: "វត្តកំពង់ក្ដី",
-    coords: "13.12920° N, 104.34180° E, Kampong Kdei",
+    labelKm: "វត្តកំពង់ក្ដី ឃុំកំពង់ក្ដី",
+    coords: "13.1292° N, 104.3418° E, Kampong Kdei Commune",
     embed: "https://maps.google.com/maps?q=Wat+Kampong+Kdei,+Siem+Reap,+Cambodia&t=&z=16&ie=UTF8&iwloc=&output=embed",
     external: "https://www.google.com/maps/search/?api=1&query=Wat+Kampong+Kdei+Siem+Reap+Cambodia"
   },
   tomNobMkak: {
+    group: "landmarks",
     tabEn: "Tom Nob Mkak",
     tabKm: "ទំនប់ម្កាក់",
     labelEn: "Tom Nob Mkak Reservoir, Kouk Thlok Leu Commune",
@@ -1783,41 +1765,127 @@ export const MAP_PINS = {
     embed: "https://maps.google.com/maps?q=Tom+Nob+Mkak+Chi+Kraeng+Siem+Reap+Cambodia&t=&z=14&ie=UTF8&iwloc=&output=embed",
     external: "https://www.google.com/maps/search/?api=1&query=Tom+Nob+Mkak+Chi+Kraeng+Siem+Reap+Cambodia"
   },
-  chiKraengCommune: {
-    tabEn: "Chi Kraeng Villages",
+
+  // All 12 Communes (Exact Verified GPS Coordinates from Wikidata / NCDD)
+  "commune-kampong-kdei": {
+    group: "communes",
+    tabEn: "Kampong Kdei",
+    tabKm: "ឃុំកំពង់ក្ដី",
+    labelEn: "Kampong Kdei Commune (Code 170403, 16 Villages)",
+    labelKm: "ឃុំកំពង់ក្ដី (កូដ ១៧០៤០៣, ១៦ ភូមិ)",
+    coords: "13.1208° N, 104.3493° E, Chi Kraeng District",
+    embed: "https://maps.google.com/maps?q=13.1208,104.3493&t=&z=13&ie=UTF8&iwloc=&output=embed",
+    external: "https://www.google.com/maps/search/?api=1&query=13.1208,104.3493"
+  },
+  "commune-kouk-thlok-kraom": {
+    group: "communes",
+    tabEn: "Kouk Thlok Kraom",
+    tabKm: "ឃុំគោកធ្លកក្រោម",
+    labelEn: "Kouk Thlok Kraom Commune (Code 170405, 18 Villages)",
+    labelKm: "ឃុំគោកធ្លកក្រោម (កូដ ១៧០៤០៥, ១៨ ភូមិ)",
+    coords: "13.1442° N, 104.2879° E, Chi Kraeng District",
+    embed: "https://maps.google.com/maps?q=13.1442,104.2879&t=&z=13&ie=UTF8&iwloc=&output=embed",
+    external: "https://www.google.com/maps/search/?api=1&query=13.1442,104.2879"
+  },
+  "commune-kouk-thlok-leu": {
+    group: "communes",
+    tabEn: "Kouk Thlok Leu",
+    tabKm: "ឃុំគោកធ្លកលើ",
+    labelEn: "Kouk Thlok Leu Commune (Code 170406, 13 Villages)",
+    labelKm: "ឃុំគោកធ្លកលើ (កូដ ១៧០៤០៦, ១៣ ភូមិ)",
+    coords: "13.2077° N, 104.3438° E, Chi Kraeng District",
+    embed: "https://maps.google.com/maps?q=13.2077,104.3438&t=&z=13&ie=UTF8&iwloc=&output=embed",
+    external: "https://www.google.com/maps/search/?api=1&query=13.2077,104.3438"
+  },
+  "commune-chi-kraeng": {
+    group: "communes",
+    tabEn: "Chi Kraeng",
     tabKm: "ឃុំជីក្រែង",
-    labelEn: "Chi Kraeng Commune, Wat Chi Kraeng & Stilt Villages",
-    labelKm: "ឃុំជីក្រែង វត្តជីក្រែង និងភូមិផ្ទះឈើ",
-    coords: "Chi Kraeng Riverbanks, Pring & Beng Villages",
-    embed: "https://maps.google.com/maps?q=Chi+Kraeng+Commune,+Siem+Reap,+Cambodia&t=&z=13&ie=UTF8&iwloc=&output=embed",
-    external: "https://www.google.com/maps/search/?api=1&query=Chi+Kraeng+Commune+Siem+Reap+Cambodia"
+    labelEn: "Chi Kraeng Commune (Code 170402, 14 Villages)",
+    labelKm: "ឃុំជីក្រែង (កូដ ១៧០៤០២, ១៤ ភូមិ)",
+    coords: "13.0874° N, 104.2642° E, Chi Kraeng District",
+    embed: "https://maps.google.com/maps?q=13.0874,104.2642&t=&z=13&ie=UTF8&iwloc=&output=embed",
+    external: "https://www.google.com/maps/search/?api=1&query=13.0874,104.2642"
   },
-  khvav: {
-    tabEn: "Khvav & Spean Ta Ong",
-    tabKm: "ឃុំខ្វាវ និងស្ពានតាអុង",
-    labelEn: "Khvav Commune, Spean Ta Ong & Preah Theat Khvav",
-    labelKm: "ឃុំខ្វាវ ស្ពានតាអុង និងព្រះធាតុខ្វាវ",
-    coords: "Northeastern Chi Kraeng, Chong Spean & Chrey Villages",
-    embed: "https://maps.google.com/maps?q=Khvav,+Chi+Kraeng,+Siem+Reap,+Cambodia&t=&z=13&ie=UTF8&iwloc=&output=embed",
-    external: "https://www.google.com/maps/search/?api=1&query=Khvav+Chi+Kraeng+Siem+Reap+Cambodia"
-  },
-  anlongSamnar: {
+  "commune-anlong-samnar": {
+    group: "communes",
     tabEn: "Anlong Samnar",
     tabKm: "ឃុំអន្លង់សំណរ",
-    labelEn: "Anlong Samnar Commune & Tonle Sap Floodplains",
-    labelKm: "ឃុំអន្លង់សំណរ និងវាលទំនាបទន្លេសាប",
-    coords: "Southern Chi Kraeng, Tonle Sap Basin",
-    embed: "https://maps.google.com/maps?q=Anlong+Samnar,+Chi+Kraeng,+Siem+Reap,+Cambodia&t=&z=13&ie=UTF8&iwloc=&output=embed",
-    external: "https://www.google.com/maps/search/?api=1&query=Anlong+Samnar+Chi+Kraeng+Siem+Reap+Cambodia"
+    labelEn: "Anlong Samnar Commune (Code 170401, 16 Villages)",
+    labelKm: "ឃុំអន្លង់សំណរ (កូដ ១៧០៤០១, ១៦ ភូមិ)",
+    coords: "12.9586° N, 104.2223° E, Tonle Sap Basin",
+    embed: "https://maps.google.com/maps?q=12.9586,104.2223&t=&z=13&ie=UTF8&iwloc=&output=embed",
+    external: "https://www.google.com/maps/search/?api=1&query=12.9586,104.2223"
   },
-  pongroLeu: {
+  "commune-khvav": {
+    group: "communes",
+    tabEn: "Khvav",
+    tabKm: "ឃុំខ្វាវ",
+    labelEn: "Khvav Commune (Code 170404, 10 Villages)",
+    labelKm: "ឃុំខ្វាវ (កូដ ១៧០៤០៤, ១០ ភូមិ)",
+    coords: "13.4290° N, 104.5054° E, Northeastern Chi Kraeng",
+    embed: "https://maps.google.com/maps?q=13.4290,104.5054&t=&z=13&ie=UTF8&iwloc=&output=embed",
+    external: "https://www.google.com/maps/search/?api=1&query=13.4290,104.5054"
+  },
+  "commune-lveaeng-ruessei": {
+    group: "communes",
+    tabEn: "Lveaeng Ruessei",
+    tabKm: "ឃុំល្វែងឫស្សី",
+    labelEn: "Lveaeng Ruessei Commune (Code 170407, 13 Villages)",
+    labelKm: "ឃុំល្វែងឫស្សី (កូដ ១៧០៤០៧, ១៣ ភូមិ)",
+    coords: "13.0646° N, 104.4317° E, Southeastern Chi Kraeng",
+    embed: "https://maps.google.com/maps?q=13.0646,104.4317&t=&z=13&ie=UTF8&iwloc=&output=embed",
+    external: "https://www.google.com/maps/search/?api=1&query=13.0646,104.4317"
+  },
+  "commune-pongro-kraom": {
+    group: "communes",
+    tabEn: "Pongro Kraom",
+    tabKm: "ឃុំពង្រក្រោម",
+    labelEn: "Pongro Kraom Commune (Code 170408, 13 Villages)",
+    labelKm: "ឃុំពង្រក្រោម (កូដ ១៧០៤០៨, ១៣ ភូមិ)",
+    coords: "13.1589° N, 104.4032° E, Chi Kraeng District",
+    embed: "https://maps.google.com/maps?q=13.1589,104.4032&t=&z=13&ie=UTF8&iwloc=&output=embed",
+    external: "https://www.google.com/maps/search/?api=1&query=13.1589,104.4032"
+  },
+  "commune-pongro-leu": {
+    group: "communes",
     tabEn: "Pongro Leu",
     tabKm: "ឃុំពង្រលើ",
-    labelEn: "Pongro Leu Commune & Hun Sen Pongro Leu High School",
-    labelKm: "ឃុំពង្រលើ និងវិទ្យាល័យ ហ៊ុន សែន ពង្រលើ",
-    coords: "Pongro Leu Commune, Chi Kraeng District",
-    embed: "https://maps.google.com/maps?q=Pongro+Leu,+Chi+Kraeng,+Siem+Reap,+Cambodia&t=&z=13&ie=UTF8&iwloc=&output=embed",
-    external: "https://www.google.com/maps/search/?api=1&query=Pongro+Leu+Chi+Kraeng+Siem+Reap+Cambodia"
+    labelEn: "Pongro Leu Commune (Code 170409, 10 Villages)",
+    labelKm: "ឃុំពង្រលើ (កូដ ១៧០៤០៩, ១០ ភូមិ)",
+    coords: "13.2866° N, 104.4111° E, Northern Chi Kraeng",
+    embed: "https://maps.google.com/maps?q=13.2866,104.4111&t=&z=13&ie=UTF8&iwloc=&output=embed",
+    external: "https://www.google.com/maps/search/?api=1&query=13.2866,104.4111"
+  },
+  "commune-ruessei-lok": {
+    group: "communes",
+    tabEn: "Ruessei Lok",
+    tabKm: "ឃុំឫស្សីលក",
+    labelEn: "Ruessei Lok Commune (Code 170410, 8 Villages)",
+    labelKm: "ឃុំឫស្សីលក (កូដ ១៧០៤១០, ៨ ភូមិ)",
+    coords: "13.2221° N, 104.2106° E, Northwestern Chi Kraeng",
+    embed: "https://maps.google.com/maps?q=13.2221,104.2106&t=&z=13&ie=UTF8&iwloc=&output=embed",
+    external: "https://www.google.com/maps/search/?api=1&query=13.2221,104.2106"
+  },
+  "commune-sangvaeuy": {
+    group: "communes",
+    tabEn: "Sangvaeuy",
+    tabKm: "ឃុំសង្វើយ",
+    labelEn: "Sangvaeuy Commune (Code 170411, 9 Villages)",
+    labelKm: "ឃុំសង្វើយ (កូដ ១៧០៤១១, ៩ ភូមិ)",
+    coords: "13.1830° N, 104.2429° E, Western Chi Kraeng",
+    embed: "https://maps.google.com/maps?q=13.1830,104.2429&t=&z=13&ie=UTF8&iwloc=&output=embed",
+    external: "https://www.google.com/maps/search/?api=1&query=13.1830,104.2429"
+  },
+  "commune-spean-tnaot": {
+    group: "communes",
+    tabEn: "Spean Tnaot",
+    tabKm: "ឃុំស្ពានត្នោត",
+    labelEn: "Spean Tnaot Commune (Code 170412, 15 Villages)",
+    labelKm: "ឃុំស្ពានត្នោត (កូដ ១៧០៤១២, ១៥ ភូមិ)",
+    coords: "13.0743° N, 104.3672° E, Southeastern Chi Kraeng",
+    embed: "https://maps.google.com/maps?q=13.0743,104.3672&t=&z=13&ie=UTF8&iwloc=&output=embed",
+    external: "https://www.google.com/maps/search/?api=1&query=13.0743,104.3672"
   }
 };
 

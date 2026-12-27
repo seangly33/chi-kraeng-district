@@ -1,12 +1,11 @@
 /**
- * Commune Villages Directory & Live Village Map Modal
+ * Commune Villages Directory Modal
  * Opens on click/tap of any commune to display every official village in a clean
- * 3-column directory. Tapping any village opens its live interactive Google Map
- * right inside the modal with direct Google Maps & Directions links.
+ * 3-column directory with Prev/Next commune switching and a verified Google Map jump.
  */
 
-import { UI_TEXT, DISTRICT_COMMUNES } from "../data/content.js?v=25";
-import { COMMUNE_VILLAGES, buildVillageMapUrls } from "../data/villages.js?v=25";
+import { UI_TEXT, DISTRICT_COMMUNES } from "../data/content.js?v=26";
+import { COMMUNE_VILLAGES } from "../data/villages.js?v=26";
 
 const KHMER_DIGITS = ["០", "១", "២", "៣", "៤", "៥", "៦", "៧", "៨", "៩"];
 
@@ -21,7 +20,6 @@ export function createCommuneModal({ getLang, onLocateOnMap }) {
   const titleEl = document.getElementById("communeModalTitle");
   const roleEl = document.getElementById("communeModalRole");
   const descEl = document.getElementById("communeModalDesc");
-  const hintEl = document.getElementById("communeModalHint");
   const countEl = document.getElementById("communeModalCount");
   const gridEl = document.getElementById("communeModalGrid");
   const bodyEl = document.getElementById("communeModalBody");
@@ -30,16 +28,7 @@ export function createCommuneModal({ getLang, onLocateOnMap }) {
   const mapBtn = document.getElementById("communeModalMapBtn");
   const closeBtn = document.getElementById("communeModalClose");
 
-  const mapBox = document.getElementById("communeModalMapBox");
-  const mapTitle = document.getElementById("communeModalMapTitle");
-  const mapSub = document.getElementById("communeModalMapSub");
-  const mapFrame = document.getElementById("communeModalMapFrame");
-  const mapExternal = document.getElementById("communeModalMapExternal");
-  const mapDir = document.getElementById("communeModalMapDir");
-  const mapCloseBtn = document.getElementById("communeModalMapClose");
-
   let activeCommuneId = null;
-  let activeVillageIndex = -1;
   let lastFocus = null;
 
   function getCommuneIndex(id) {
@@ -47,52 +36,7 @@ export function createCommuneModal({ getLang, onLocateOnMap }) {
     return idx >= 0 ? idx : 0;
   }
 
-  function renderVillageMap(commune, villages, reloadIframe = true) {
-    if (!mapBox) return;
-    if (activeVillageIndex < 0 || activeVillageIndex >= villages.length) {
-      mapBox.hidden = true;
-      return;
-    }
-
-    const lang = getLang();
-    const dict = UI_TEXT[lang];
-    const village = villages[activeVillageIndex];
-    const urls = buildVillageMapUrls(village, commune);
-
-    mapBox.hidden = false;
-    if (mapTitle) {
-      mapTitle.textContent =
-        lang === "km"
-          ? `ភូមិ${village.km}`
-          : `${village.en} Village (ភូមិ${village.km})`;
-    }
-    if (mapSub) {
-      mapSub.textContent =
-        lang === "km"
-          ? `ឃុំ${commune.km.name} ស្រុកជីក្រែង ខេត្តសៀមរាប`
-          : `${commune.en.name} Commune, Chi Kraeng District, Siem Reap`;
-    }
-    if (mapExternal) {
-      mapExternal.href = urls.external;
-      mapExternal.textContent = dict.openGoogleMaps;
-    }
-    if (mapDir) {
-      mapDir.href = urls.directions;
-      mapDir.textContent = dict.villageDirectionsBtn;
-    }
-    if (mapCloseBtn) {
-      mapCloseBtn.textContent = dict.villageMapClose;
-    }
-    if (mapFrame && reloadIframe) {
-      mapFrame.src = urls.embed;
-      mapFrame.title =
-        lang === "km"
-          ? `ផែនទី ភូមិ${village.km} ឃុំ${commune.km.name}`
-          : `Google Map of ${village.en} Village, ${commune.en.name} Commune`;
-    }
-  }
-
-  function render(reloadMap = false) {
+  function render() {
     if (!root || !activeCommuneId) return;
     const lang = getLang();
     const dict = UI_TEXT[lang];
@@ -112,32 +56,23 @@ export function createCommuneModal({ getLang, onLocateOnMap }) {
         .replace("{commune}", copy.name);
     }
     if (descEl) descEl.textContent = copy.desc;
-    if (hintEl) hintEl.textContent = dict.villageMapHint;
 
     if (prevBtn) prevBtn.textContent = dict.communeModalPrev;
     if (nextBtn) nextBtn.textContent = dict.communeModalNext;
     if (mapBtn) mapBtn.textContent = dict.communeMapBtn;
     if (closeBtn) closeBtn.textContent = dict.lightboxClose;
 
-    renderVillageMap(commune, villages, reloadMap);
-
     if (gridEl) {
       gridEl.replaceChildren();
       villages.forEach((v, vIdx) => {
-        const isActive = vIdx === activeVillageIndex;
         const li = document.createElement("li");
-        li.className = "village-dir-item";
-
-        const btn = document.createElement("button");
-        btn.type = "button";
-        btn.className = `village-dir-btn ${isActive ? "is-active" : ""}`;
-        btn.setAttribute("aria-pressed", String(isActive));
+        li.className = "village-dir-card";
 
         const num = document.createElement("span");
         num.className = "village-num";
         num.textContent = formatNum(String(vIdx + 1).padStart(2, "0"), lang);
 
-        const names = document.createElement("span");
+        const names = document.createElement("div");
         names.className = "village-dir-names";
 
         const primary = document.createElement("strong");
@@ -152,30 +87,19 @@ export function createCommuneModal({ getLang, onLocateOnMap }) {
           names.appendChild(kh);
         }
 
-        const badge = document.createElement("span");
-        badge.className = "village-map-tag";
-        badge.textContent = dict.villageMapBtn;
-
-        btn.append(num, names, badge);
-        btn.addEventListener("click", () => {
-          activeVillageIndex = vIdx;
-          render(true);
-          if (bodyEl) bodyEl.scrollTo({ top: 0, behavior: "smooth" });
-        });
-
-        li.appendChild(btn);
+        li.append(num, names);
         gridEl.appendChild(li);
       });
     }
+
+    if (bodyEl) bodyEl.scrollTop = 0;
   }
 
-  function open(communeId, villageIdx = -1) {
+  function open(communeId) {
     if (!root || !communeId) return;
     lastFocus = document.activeElement;
     activeCommuneId = communeId;
-    activeVillageIndex = villageIdx;
-    render(villageIdx >= 0);
-    if (bodyEl) bodyEl.scrollTop = 0;
+    render();
     root.hidden = false;
     document.body.classList.add("no-scroll");
     if (closeBtn) closeBtn.focus();
@@ -185,8 +109,6 @@ export function createCommuneModal({ getLang, onLocateOnMap }) {
     if (!root || root.hidden) return;
     root.hidden = true;
     activeCommuneId = null;
-    activeVillageIndex = -1;
-    if (mapBox) mapBox.hidden = true;
     document.body.classList.remove("no-scroll");
     if (lastFocus && typeof lastFocus.focus === "function") {
       lastFocus.focus();
@@ -199,14 +121,12 @@ export function createCommuneModal({ getLang, onLocateOnMap }) {
       (getCommuneIndex(activeCommuneId) + delta + DISTRICT_COMMUNES.length) %
       DISTRICT_COMMUNES.length;
     activeCommuneId = DISTRICT_COMMUNES[nextIdx].id;
-    activeVillageIndex = -1;
-    render(false);
-    if (bodyEl) bodyEl.scrollTop = 0;
+    render();
   }
 
   function refresh() {
     if (root && !root.hidden && activeCommuneId) {
-      render(false);
+      render();
     }
   }
 
@@ -214,21 +134,13 @@ export function createCommuneModal({ getLang, onLocateOnMap }) {
   if (prevBtn) prevBtn.addEventListener("click", () => step(-1));
   if (nextBtn) nextBtn.addEventListener("click", () => step(1));
 
-  if (mapCloseBtn) {
-    mapCloseBtn.addEventListener("click", () => {
-      activeVillageIndex = -1;
-      render(false);
-    });
-  }
-
   if (mapBtn) {
     mapBtn.addEventListener("click", () => {
       if (!activeCommuneId) return;
       const commune = DISTRICT_COMMUNES[getCommuneIndex(activeCommuneId)];
-      const cid = commune.id;
       const pin = commune.mapPin || "district";
       close();
-      if (onLocateOnMap) onLocateOnMap(cid, pin);
+      if (onLocateOnMap) onLocateOnMap(pin);
     });
   }
 
