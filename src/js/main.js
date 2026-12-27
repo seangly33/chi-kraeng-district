@@ -1,45 +1,184 @@
 /**
- * Application Entry Point — Kampong Kdei Village
- * Orchestrates state, i18n, event delegation, scroll header, mobile drawer & lightbox.
+ * Application Entry Point: Chi Kraeng District & Kampong Kdei
+ * Orchestrates state, theme, i18n, live weather, bilingual search,
+ * 12-commune visual atlas & 155-village directory, 8 places, 10 public schools,
+ * district 2D & Google maps, guestbook, mobile drawer & lightbox.
  */
 
-import { getInitialLang, applyLanguage } from "./i18n.js";
+import { GALLERY_ITEMS, PLACES, DISTRICT_COMMUNES } from "../data/content.js?v=24";
+import { getInitialLang, applyLanguage } from "./i18n.js?v=24";
+import { getInitialTheme, applyTheme } from "./theme.js?v=24";
 import {
+  renderDistrictOverview,
   renderPlaces,
+  renderSchools,
   renderActivities,
   renderDining,
   renderGallery,
   renderFoods,
+  renderDistrictMapScale,
   renderMapTabs,
   updateMapIframe
-} from "./renderers.js";
-import { createLightbox } from "./lightbox.js";
+} from "./renderers.js?v=24";
+import { createLightbox } from "./lightbox.js?v=24";
+import { createWeatherWidget } from "./weather.js?v=24";
+import { createExplorerSearch } from "./search.js?v=24";
+import { createGuestbook } from "./guestbook.js?v=24";
+import { createDistrict2DMap } from "./map2d.js?v=24";
+import { createCommuneModal } from "./communeModal.js?v=24";
+
+const initialParams = new URLSearchParams(window.location.search);
 
 const state = {
   lang: getInitialLang(),
-  activePlaceId: "bridge",
-  diningFilter: "all",
-  foodFilter: "all",
-  activeMapPin: "bridge"
+  theme: getInitialTheme(),
+  communeFilter: initialParams.get("communes") || "all",
+  schoolFilter: initialParams.get("schools") || "all",
+  activePlaceId: initialParams.get("place") || "bridge",
+  diningFilter: initialParams.get("dining") || "all",
+  galleryFilter: initialParams.get("gallery") || "all",
+  foodFilter: initialParams.get("food") || "all",
+  activeMapPin: initialParams.get("pin") || "district"
 };
 
 const lightbox = createLightbox(() => state.lang);
+const weather = createWeatherWidget(() => state.lang);
+const guestbook = createGuestbook(() => state.lang);
+const communeModal = createCommuneModal({
+  getLang: () => state.lang,
+  onLocateOnMap: (communeId, pinKey) => {
+    map2d.selectCommune(communeId);
+    jumpToMap(pinKey);
+  }
+});
+const map2d = createDistrict2DMap({
+  getLang: () => state.lang,
+  onOpenPhotos: (communeId) => {
+    communeModal.open(communeId);
+  },
+  onLocateOnGoogleMap: (pinKey) => {
+    state.activeMapPin = pinKey;
+    renderMapTabs(state);
+    updateMapIframe(state, true);
+    syncUrlState();
+    const gmap = document.getElementById("googleMapCard");
+    if (gmap) gmap.scrollIntoView({ behavior: "smooth", block: "center" });
+  },
+  onOpenInAtlas: (communeId) => {
+    state.communeFilter = "all";
+    syncFilterButtons();
+    renderDistrictOverview(state);
+    syncUrlState();
+    const card = document.getElementById(`commune-${communeId}`);
+    if (card) card.scrollIntoView({ behavior: "smooth", block: "center" });
+  }
+});
+
+function syncUrlState() {
+  try {
+    const params = new URLSearchParams(window.location.search);
+    params.set("lang", state.lang);
+    if (state.communeFilter !== "all") params.set("communes", state.communeFilter);
+    else params.delete("communes");
+    if (state.schoolFilter !== "all") params.set("schools", state.schoolFilter);
+    else params.delete("schools");
+    if (state.diningFilter !== "all") params.set("dining", state.diningFilter);
+    else params.delete("dining");
+    if (state.foodFilter !== "all") params.set("food", state.foodFilter);
+    else params.delete("food");
+    if (state.activeMapPin !== "district") params.set("pin", state.activeMapPin);
+    else params.delete("pin");
+
+    const qs = params.toString();
+    const nextUrl = `${window.location.pathname}${qs ? `?${qs}` : ""}${window.location.hash}`;
+    window.history.replaceState(null, "", nextUrl);
+  } catch {
+    // Ignore history API restrictions in file:// contexts
+  }
+}
+
+const search = createExplorerSearch({
+  getLang: () => state.lang,
+  onSelectPlace: (placeId) => {
+    state.activePlaceId = placeId;
+    renderPlaces(state);
+  },
+  onSelectCommune: (communeId) => {
+    state.communeFilter = "all";
+    syncFilterButtons();
+    renderDistrictOverview(state);
+    map2d.selectCommune(communeId);
+    communeModal.open(communeId);
+  },
+  onSelectSchool: (schoolId) => {
+    state.schoolFilter = "all";
+    syncFilterButtons();
+    renderSchools(state);
+    const row = document.getElementById(`school-${schoolId}`);
+    if (row) row.scrollIntoView({ behavior: "smooth", block: "center" });
+  }
+});
+
+function syncFilterButtons() {
+  document.querySelectorAll("[data-commune-filter]").forEach((btn) => {
+    const active = btn.dataset.communeFilter === state.communeFilter;
+    btn.classList.toggle("is-active", active);
+    btn.setAttribute("aria-selected", String(active));
+  });
+
+  document.querySelectorAll("[data-school-filter]").forEach((btn) => {
+    const active = btn.dataset.schoolFilter === state.schoolFilter;
+    btn.classList.toggle("is-active", active);
+    btn.setAttribute("aria-selected", String(active));
+  });
+
+  document.querySelectorAll("[data-dining-filter]").forEach((btn) => {
+    const active = btn.dataset.diningFilter === state.diningFilter;
+    btn.classList.toggle("is-active", active);
+    btn.setAttribute("aria-selected", String(active));
+  });
+
+  document.querySelectorAll("[data-gallery-filter]").forEach((btn) => {
+    const active = btn.dataset.galleryFilter === state.galleryFilter;
+    btn.classList.toggle("is-active", active);
+    btn.setAttribute("aria-selected", String(active));
+  });
+
+  document.querySelectorAll("[data-food-filter]").forEach((btn) => {
+    const active = btn.dataset.foodFilter === state.foodFilter;
+    btn.classList.toggle("is-active", active);
+    btn.setAttribute("aria-selected", String(active));
+  });
+}
 
 function renderAll(reloadMap = false) {
   applyLanguage(state.lang);
+  applyTheme(state.theme, state.lang);
+  renderDistrictOverview(state);
   renderPlaces(state);
+  renderSchools(state);
   renderActivities(state);
   renderDining(state);
   renderGallery(state);
   renderFoods(state);
+  renderDistrictMapScale(state);
+  map2d.render();
   renderMapTabs(state);
   updateMapIframe(state, reloadMap);
+  syncFilterButtons();
+  weather.render();
+  search.render();
+  guestbook.render();
+  communeModal.refresh();
+  lightbox.refresh();
+  syncUrlState();
 }
 
 function jumpToMap(pinKey) {
   state.activeMapPin = pinKey;
   renderMapTabs(state);
   updateMapIframe(state, true);
+  syncUrlState();
   const mapEl = document.getElementById("visit-map");
   if (mapEl) mapEl.scrollIntoView({ behavior: "smooth" });
 }
@@ -57,6 +196,7 @@ function initHeaderAndDrawer() {
     backdrop.classList.toggle("is-open", open);
     openBtn.setAttribute("aria-expanded", String(open));
     document.body.classList.toggle("no-scroll", open);
+    if (open && closeBtn) closeBtn.focus();
   };
 
   if (openBtn) openBtn.addEventListener("click", () => setDrawer(true));
@@ -72,6 +212,7 @@ function initHeaderAndDrawer() {
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape" && drawer?.classList.contains("is-open")) {
       setDrawer(false);
+      if (openBtn) openBtn.focus();
     }
   });
 
@@ -107,11 +248,55 @@ function initHeaderAndDrawer() {
 }
 
 function initInteractions() {
+  // Theme toggle (header + mobile drawer)
+  const toggleTheme = () => {
+    state.theme = state.theme === "dark" ? "light" : "dark";
+    applyTheme(state.theme, state.lang);
+  };
+
+  const desktopThemeBtn = document.getElementById("themeToggleBtn");
+  const mobileThemeBtn = document.getElementById("themeToggleMobileBtn");
+  if (desktopThemeBtn) desktopThemeBtn.addEventListener("click", toggleTheme);
+  if (mobileThemeBtn) mobileThemeBtn.addEventListener("click", toggleTheme);
+
   // Language switcher (header + mobile drawer)
   document.querySelectorAll("[data-lang-btn]").forEach((btn) => {
     btn.addEventListener("click", () => {
       state.lang = btn.dataset.langBtn;
       renderAll(false);
+    });
+  });
+
+  // 12 Communes atlas filter & expandable village lists
+  document.querySelectorAll("[data-commune-filter]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      state.communeFilter = btn.dataset.communeFilter;
+      syncFilterButtons();
+      renderDistrictOverview(state);
+      syncUrlState();
+    });
+  });
+
+  const communesAtlas = document.getElementById("communesAtlas");
+  if (communesAtlas) {
+    communesAtlas.addEventListener("click", (e) => {
+      if (e.target.closest("[data-jump-pin]")) return;
+      const toggleBtn = e.target.closest("[data-commune-villages]");
+      const card = e.target.closest("[data-commune-card]");
+      const cid = toggleBtn?.dataset.communeVillages || card?.dataset.communeCard;
+      if (!cid) return;
+      map2d.selectCommune(cid);
+      communeModal.open(cid);
+    });
+  }
+
+  // Schools level filter
+  document.querySelectorAll("[data-school-filter]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      state.schoolFilter = btn.dataset.schoolFilter;
+      syncFilterButtons();
+      renderSchools(state);
+      syncUrlState();
     });
   });
 
@@ -124,12 +309,11 @@ function initInteractions() {
       state.activePlaceId = tile.dataset.place;
       renderPlaces(state);
 
-      // On mobile/tablet, ensure the updated featured card is smoothly visible below the sticky header
-      if (window.innerWidth <= 1024) {
+      if (window.innerWidth <= 1080) {
         const featured = document.querySelector(".bento-featured");
         if (featured) {
           const rect = featured.getBoundingClientRect();
-          if (rect.top < 72 || rect.bottom > window.innerHeight) {
+          if (rect.top < 80 || rect.bottom > window.innerHeight) {
             featured.scrollIntoView({ behavior: "smooth", block: "nearest" });
           }
         }
@@ -144,35 +328,93 @@ function initInteractions() {
     });
   }
 
-  // Dining filters & "View on Map" buttons
+  // Global "[data-jump-pin]" delegation (Communes, Schools, Dining/Shops)
+  document.addEventListener("click", (e) => {
+    const btn = e.target.closest("[data-jump-pin]");
+    if (!btn) return;
+    if (btn.dataset.communeFocus) {
+      map2d.selectCommune(btn.dataset.communeFocus);
+    }
+    jumpToMap(btn.dataset.jumpPin);
+  });
+
+  // Dining filters
   document.querySelectorAll("[data-dining-filter]").forEach((btn) => {
     btn.addEventListener("click", () => {
       state.diningFilter = btn.dataset.diningFilter;
-      document.querySelectorAll("[data-dining-filter]").forEach((b) => {
-        const active = b === btn;
-        b.classList.toggle("is-active", active);
-        b.setAttribute("aria-selected", String(active));
-      });
+      syncFilterButtons();
       renderDining(state);
+      syncUrlState();
     });
   });
 
-  const diningGrid = document.getElementById("diningGrid");
-  if (diningGrid) {
-    diningGrid.addEventListener("click", (e) => {
-      const btn = e.target.closest("[data-jump-pin]");
-      if (!btn) return;
-      jumpToMap(btn.dataset.jumpPin);
+  // Photo Gallery filter & click-to-zoom lightbox trigger
+  document.querySelectorAll("[data-gallery-filter]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      state.galleryFilter = btn.dataset.galleryFilter;
+      syncFilterButtons();
+      renderGallery(state);
     });
-  }
+  });
 
-  // Photo Gallery lightbox trigger
   const galleryGrid = document.getElementById("galleryGrid");
   if (galleryGrid) {
     galleryGrid.addEventListener("click", (e) => {
       const item = e.target.closest("[data-gallery-idx]");
       if (!item) return;
-      lightbox.open(Number(item.dataset.galleryIdx));
+      const visibleItems =
+        state.galleryFilter === "all"
+          ? GALLERY_ITEMS
+          : GALLERY_ITEMS.filter((g) => g.category === state.galleryFilter);
+      lightbox.open(Number(item.dataset.galleryIdx), visibleItems);
+    });
+  }
+
+  // Click-to-zoom on Featured Place Photo, 2D Map Commune Photo & Story Collage Photos
+  const featuredPhoto = document.getElementById("featuredPhoto");
+  if (featuredPhoto) {
+    featuredPhoto.classList.add("is-zoomable-photo");
+    featuredPhoto.addEventListener("click", () => {
+      const idx = Math.max(0, PLACES.findIndex((p) => p.id === state.activePlaceId));
+      const items = PLACES.map((p) => ({
+        src: p.photo,
+        en: { title: p.en.title, loc: p.en.tag },
+        km: { title: p.km.title, loc: p.km.tag }
+      }));
+      lightbox.open(idx, items);
+    });
+  }
+
+  const map2dImg = document.getElementById("map2dCardImg");
+  if (map2dImg) {
+    map2dImg.classList.add("is-zoomable-photo");
+    map2dImg.addEventListener("click", () => {
+      const activeName = document.getElementById("map2dCardName")?.textContent || "";
+      const idx = Math.max(
+        0,
+        DISTRICT_COMMUNES.findIndex(
+          (c) => c.en.name === activeName || c.km.name === activeName
+        )
+      );
+      const items = DISTRICT_COMMUNES.map((c) => ({
+        src: c.photo,
+        en: { title: `${c.en.name} Commune`, loc: c.en.role },
+        km: { title: `ឃុំ${c.km.name}`, loc: c.km.role }
+      }));
+      lightbox.open(idx, items);
+    });
+  }
+
+  const storyPhotos = Array.from(document.querySelectorAll(".story-collage img"));
+  if (storyPhotos.length) {
+    const storyItems = storyPhotos.map((img) => ({
+      src: img.src,
+      en: { title: img.alt, loc: "Spean Praptos, Kampong Kdei" },
+      km: { title: "ស្ពានប្រាប់ទិស កំពង់ក្ដី", loc: "ស្រុកជីក្រែង ខេត្តសៀមរាប" }
+    }));
+    storyPhotos.forEach((img, idx) => {
+      img.classList.add("is-zoomable-photo");
+      img.addEventListener("click", () => lightbox.open(idx, storyItems));
     });
   }
 
@@ -180,12 +422,9 @@ function initInteractions() {
   document.querySelectorAll("[data-food-filter]").forEach((btn) => {
     btn.addEventListener("click", () => {
       state.foodFilter = btn.dataset.foodFilter;
-      document.querySelectorAll("[data-food-filter]").forEach((b) => {
-        const active = b === btn;
-        b.classList.toggle("is-active", active);
-        b.setAttribute("aria-selected", String(active));
-      });
+      syncFilterButtons();
       renderFoods(state);
+      syncUrlState();
     });
   });
 
@@ -198,10 +437,15 @@ function initInteractions() {
       state.activeMapPin = btn.dataset.mapPin;
       renderMapTabs(state);
       updateMapIframe(state, true);
+      syncUrlState();
     });
   }
 }
 
 initHeaderAndDrawer();
 initInteractions();
+search.init();
+guestbook.init();
+map2d.init();
 renderAll(true);
+weather.init();

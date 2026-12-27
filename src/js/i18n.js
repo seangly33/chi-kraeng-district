@@ -1,9 +1,9 @@
 /**
  * Lightweight i18n Engine (EN / KM)
- * Syncs <html lang>, localStorage, URL query (?lang=km), and [data-i18n] nodes.
+ * Syncs <html lang>, localStorage, URL query (?lang=km), [data-i18n], placeholders, and aria-labels.
  */
 
-import { UI_TEXT } from "../data/content.js";
+import { UI_TEXT } from "../data/content.js?v=24";
 
 const STORAGE_KEY = "kampong_kdei_lang";
 
@@ -45,6 +45,20 @@ export function applyLanguage(lang) {
     const key = el.dataset.i18nHtml;
     if (dict[key] !== undefined) {
       el.innerHTML = dict[key];
+    }
+  });
+
+  document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => {
+    const key = el.dataset.i18nPlaceholder;
+    if (dict[key] !== undefined) {
+      el.setAttribute("placeholder", dict[key]);
+    }
+  });
+
+  document.querySelectorAll("[data-i18n-aria]").forEach((el) => {
+    const key = el.dataset.i18nAria;
+    if (dict[key] !== undefined) {
+      el.setAttribute("aria-label", dict[key]);
     }
   });
 

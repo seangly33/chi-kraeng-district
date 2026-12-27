@@ -1,17 +1,119 @@
 /**
  * Modular DOM Renderers
- * Keeps dynamic bilingual sections cleanly synchronized with app state.
+ * Renders the 12-commune visual atlas, 8 places, 10 public schools, editorial activities,
+ * dining/shops, photo gallery, foods, district borders/scale & live multi-pin Google Map.
  */
 
 import {
   UI_TEXT,
+  DISTRICT_FACTS,
+  DISTRICT_BORDERS,
+  DISTRICT_ZONES,
+  DISTRICT_COMMUNES,
+  DISTRICT_SEASONS,
   PLACES,
+  SCHOOLS,
   ACTIVITIES,
   DINING_SPOTS,
   GALLERY_ITEMS,
   MUST_TRY_FOODS,
   MAP_PINS
-} from "../data/content.js";
+} from "../data/content.js?v=24";
+import { COMMUNE_VILLAGES } from "../data/villages.js?v=24";
+
+const KHMER_DIGITS = ["០", "១", "២", "៣", "៤", "៥", "៦", "៧", "៨", "៩"];
+
+function formatNum(value, lang) {
+  const str = String(value);
+  if (lang !== "km") return str;
+  return str.replace(/\d/g, (d) => KHMER_DIGITS[Number(d)]);
+}
+
+export function renderDistrictOverview(state) {
+  const { lang, communeFilter } = state;
+  const dict = UI_TEXT[lang];
+
+  const factsRow = document.getElementById("districtFactsRow");
+  if (factsRow) {
+    factsRow.innerHTML = DISTRICT_FACTS.map((fact) => {
+      const copy = fact[lang];
+      return `
+        <div class="fact-col">
+          <span class="fact-value">${copy.value}</span>
+          <span class="fact-label">${copy.label}</span>
+          <p class="fact-detail">${copy.detail}</p>
+        </div>
+      `;
+    }).join("");
+  }
+
+  const atlas = document.getElementById("communesAtlas");
+  if (atlas) {
+    atlas.innerHTML = DISTRICT_COMMUNES.map((c) => {
+      const copy = c[lang];
+      const hidden = communeFilter !== "all" && c.group !== communeFilter;
+      const villages = COMMUNE_VILLAGES[c.id]?.villages || [];
+      const countStr = formatNum(villages.length, lang);
+      const openLabel = dict.communeVillagesBtn.replace("{n}", countStr);
+      const subNameHtml = lang === "km" ? "" : `<span class="commune-khmer">${copy.khmer}</span>`;
+
+      return `
+        <article class="commune-item" id="commune-${c.id}" data-commune-card="${c.id}" data-commune-group="${c.group}" ${hidden ? "hidden" : ""}>
+          <button
+            type="button"
+            class="commune-media commune-media-btn"
+            data-commune-villages="${c.id}"
+            aria-label="${copy.name}: ${openLabel}"
+          >
+            <img src="${c.photo}" alt="${copy.name}, Chi Kraeng District" width="900" height="562" loading="lazy" />
+          </button>
+          <div class="commune-body">
+            <span class="commune-role">${copy.role}</span>
+            <div class="commune-head">
+              <h3>
+                <button
+                  type="button"
+                  class="commune-title-btn"
+                  data-commune-villages="${c.id}"
+                >${copy.name}</button>
+              </h3>
+              ${subNameHtml}
+            </div>
+            <p>${copy.desc}</p>
+            <div class="commune-actions">
+              <button
+                type="button"
+                class="commune-villages-toggle"
+                data-commune-villages="${c.id}"
+              >${openLabel}</button>
+              <button
+                type="button"
+                class="commune-map-link"
+                data-jump-pin="${c.mapPin || "district"}"
+                data-commune-focus="${c.id}"
+              >${dict.communeMapBtn}</button>
+            </div>
+          </div>
+        </article>
+      `;
+    }).join("");
+  }
+
+  const seasonsGrid = document.getElementById("seasonsGrid");
+  if (seasonsGrid) {
+    seasonsGrid.innerHTML = DISTRICT_SEASONS.map((season) => {
+      const copy = season[lang];
+      const badge = lang === "km" ? season.badgeKm : season.badgeEn;
+      return `
+        <div class="season-col">
+          <span class="season-badge">${badge}</span>
+          <h4>${copy.title}</h4>
+          <p>${copy.desc}</p>
+        </div>
+      `;
+    }).join("");
+  }
+}
 
 export function renderPlaces(state) {
   const { lang, activePlaceId } = state;
@@ -42,7 +144,7 @@ export function renderPlaces(state) {
   }
   if (mapBtn) {
     mapBtn.dataset.pin = current.mapPin;
-    mapBtn.innerHTML = `${dict.pinOnMap} <span aria-hidden="true">↗</span>`;
+    mapBtn.textContent = dict.pinOnMap;
   }
 
   const stackEl = document.getElementById("bentoStack");
@@ -56,7 +158,7 @@ export function renderPlaces(state) {
         <img src="${place.thumb}" alt="${p.tileTitle}" width="640" height="420" loading="lazy" />
         <div class="tile-scrim" aria-hidden="true"></div>
         <div class="tile-text">
-          <span class="tile-kicker">${place.num} • ${p.kicker}</span>
+          <span class="tile-kicker">${p.kicker}</span>
           <h4>${p.tileTitle}</h4>
         </div>
       </button>
@@ -64,25 +166,102 @@ export function renderPlaces(state) {
   }).join("");
 }
 
-export function renderActivities(state) {
-  const { lang } = state;
-  const grid = document.getElementById("activitiesGrid");
-  if (!grid) return;
+export function renderSchools(state) {
+  const { lang, schoolFilter } = state;
+  const dict = UI_TEXT[lang];
+  const listEl = document.getElementById("schoolsList");
+  if (!listEl) return;
 
-  grid.innerHTML = ACTIVITIES.map((act) => {
-    const copy = act[lang];
-    const duration = lang === "km" ? act.durationKm : act.durationEn;
+  listEl.innerHTML = SCHOOLS.map((school) => {
+    const copy = school[lang];
+    const hidden = schoolFilter !== "all" && school.level !== schoolFilter;
     return `
-      <article class="activity-card">
-        <div class="activity-top">
-          <span class="activity-num">${act.num}</span>
-          <span class="activity-duration">${duration}</span>
+      <li class="school-row" id="school-${school.id}" data-school-level="${school.level}" ${hidden ? "hidden" : ""}>
+        <div class="school-main">
+          <span class="school-level">${copy.levelLabel}</span>
+          <div class="school-title-row">
+            <h3>${copy.name}</h3>
+            <span class="school-khmer">${copy.khmer}</span>
+          </div>
+          <p class="school-desc">${copy.desc}</p>
         </div>
-        <h3>${copy.title}</h3>
-        <p>${copy.desc}</p>
-      </article>
+        <div class="school-aside">
+          <span class="school-loc">${copy.location}</span>
+          <button type="button" class="dining-map-link" data-jump-pin="${school.mapPin}">${dict.schoolLocateBtn}</button>
+        </div>
+      </li>
     `;
   }).join("");
+}
+
+export function renderActivities(state) {
+  const { lang } = state;
+  const editorialEl = document.getElementById("activitiesEditorial");
+  const ledgerEl = document.getElementById("activitiesLedger");
+
+  const featured = ACTIVITIES.filter((a) => a.featured);
+  const additional = ACTIVITIES.filter((a) => !a.featured);
+
+  if (editorialEl && featured.length >= 3) {
+    const lead = featured[0];
+    const leadCopy = lead[lang];
+    const leadDur = lang === "km" ? lead.durationKm : lead.durationEn;
+
+    const sideHtml = featured
+      .slice(1)
+      .map((act) => {
+        const copy = act[lang];
+        const dur = lang === "km" ? act.durationKm : act.durationEn;
+        return `
+          <article class="activity-side-story">
+            <figure class="activity-side-photo">
+              <img src="${act.photo}" alt="${copy.title}" width="1000" height="750" loading="lazy" />
+            </figure>
+            <div class="activity-side-body">
+              <span class="activity-story-meta">${dur}</span>
+              <h3>${copy.title}</h3>
+              <p>${copy.desc}</p>
+            </div>
+          </article>
+        `;
+      })
+      .join("");
+
+    editorialEl.innerHTML = `
+      <article class="activity-hero-story">
+        <figure class="activity-hero-photo">
+          <img src="${lead.photo}" alt="${leadCopy.title}" width="1200" height="825" loading="lazy" />
+        </figure>
+        <span class="activity-story-meta">${leadDur}</span>
+        <h3>${leadCopy.title}</h3>
+        <p>${leadCopy.desc}</p>
+      </article>
+      <div class="activity-side-stack">
+        ${sideHtml}
+      </div>
+    `;
+  }
+
+  if (ledgerEl) {
+    ledgerEl.innerHTML = additional
+      .map((act) => {
+        const copy = act[lang];
+        const dur = lang === "km" ? act.durationKm : act.durationEn;
+        return `
+          <li class="activity-ledger-row">
+            <div class="activity-ledger-thumb">
+              <img src="${act.photo}" alt="${copy.title}" width="640" height="400" loading="lazy" />
+            </div>
+            <div class="activity-ledger-copy">
+              <span class="activity-story-meta">${dur}</span>
+              <h4>${copy.title}</h4>
+              <p>${copy.desc}</p>
+            </div>
+          </li>
+        `;
+      })
+      .join("");
+  }
 }
 
 export function renderDining(state) {
@@ -96,7 +275,7 @@ export function renderDining(state) {
     const cats = spot.categories || [spot.category];
     const hidden = diningFilter !== "all" && !cats.includes(diningFilter);
     const logoHtml = spot.logo
-      ? `<img class="dining-logo" src="${spot.logo}" alt="${copy.name} logo" width="52" height="52" loading="lazy" />`
+      ? `<img class="dining-logo" src="${spot.logo}" alt="${copy.name} logo" width="56" height="56" loading="lazy" />`
       : "";
     const phonesHtml = spot.phones
       ? `<div class="dining-contact">
@@ -108,10 +287,10 @@ export function renderDining(state) {
     return `
       <article class="dining-card ${spot.featured ? "is-featured" : ""}" data-categories="${cats.join(",")}" ${hidden ? "hidden" : ""}>
         <div class="dining-media">
-          <img src="${spot.photo}" alt="${copy.name}" width="800" height="500" loading="lazy" />
-          <span class="dining-type-pill">${copy.type}</span>
+          <img src="${spot.photo}" alt="${copy.name}" width="900" height="506" loading="lazy" />
         </div>
         <div class="dining-body">
+          <span class="dining-type">${copy.type}</span>
           <div class="dining-head-wrap">
             ${logoHtml}
             <div class="dining-head">
@@ -123,7 +302,9 @@ export function renderDining(state) {
           ${phonesHtml}
           <div class="dining-meta">
             <span class="dining-hours">${copy.hours}</span>
-            <button type="button" class="dining-map-link" data-jump-pin="${spot.mapPin}">${dict.viewOnMap}</button>
+            <div class="dining-meta-actions">
+              <button type="button" class="dining-map-link" data-jump-pin="${spot.mapPin}">${dict.viewOnMap}</button>
+            </div>
           </div>
         </div>
       </article>
@@ -132,22 +313,31 @@ export function renderDining(state) {
 }
 
 export function renderGallery(state) {
-  const { lang } = state;
+  const { lang, galleryFilter } = state;
+  const dict = UI_TEXT[lang];
   const grid = document.getElementById("galleryGrid");
   if (!grid) return;
 
-  grid.innerHTML = GALLERY_ITEMS.map((item, idx) => {
-    const copy = item[lang];
-    return `
-      <button type="button" class="gallery-item ${item.wide ? "is-wide" : ""}" data-gallery-idx="${idx}" aria-label="${copy.title}">
-        <img src="${item.thumb}" alt="${copy.title}" width="${item.wide ? 900 : 640}" height="${item.wide ? 506 : 480}" loading="lazy" />
-        <div class="gallery-caption">
-          <strong>${copy.title}</strong>
-          <span>${copy.loc}</span>
-        </div>
-      </button>
-    `;
-  }).join("");
+  const visibleItems =
+    galleryFilter === "all"
+      ? GALLERY_ITEMS
+      : GALLERY_ITEMS.filter((item) => item.category === galleryFilter);
+
+  grid.innerHTML = visibleItems
+    .map((item, idx) => {
+      const copy = item[lang];
+      return `
+        <button type="button" class="gallery-item" data-gallery-idx="${idx}" aria-label="${copy.title}">
+          <img src="${item.thumb}" alt="${copy.title}" width="720" height="480" loading="lazy" />
+          <span class="photo-zoom-pill">${dict.photoZoomLabel}</span>
+          <div class="gallery-caption">
+            <strong>${copy.title}</strong>
+            <span>${copy.loc}</span>
+          </div>
+        </button>
+      `;
+    })
+    .join("");
 }
 
 export function renderFoods(state) {
@@ -159,45 +349,67 @@ export function renderFoods(state) {
     const copy = food[lang];
     const hidden = foodFilter !== "all" && food.category !== foodFilter;
 
-    if (food.photo) {
-      return `
-        <article class="food-card" data-category="${food.category}" ${hidden ? "hidden" : ""}>
-          <div class="food-photo">
-            <img src="${food.photo}" alt="${copy.name}" width="800" height="500" loading="lazy" />
-            <span class="food-badge">${copy.badge}</span>
-          </div>
-          <div class="food-body">
-            <div class="food-head">
-              <h3>${copy.name}</h3>
-              <span class="food-sub">${copy.sub}</span>
-            </div>
-            <p>${copy.desc}</p>
-            <div class="food-foot">
-              <span>${copy.where}</span>
-              <span>${copy.time}</span>
-            </div>
-          </div>
-        </article>
-      `;
-    }
-
     return `
-      <article class="food-card is-tasting ${food.tone}" data-category="${food.category}" ${hidden ? "hidden" : ""}>
+      <article class="food-card" data-category="${food.category}" ${hidden ? "hidden" : ""}>
+        <div class="food-photo">
+          <img src="${food.photo}" alt="${copy.name}" width="800" height="500" loading="lazy" />
+        </div>
         <div class="food-body">
-          <span class="food-kicker">${copy.kicker}</span>
+          <span class="food-badge-line">${copy.badge}</span>
           <div class="food-head">
             <h3>${copy.name}</h3>
             <span class="food-sub">${copy.sub}</span>
           </div>
           <p>${copy.desc}</p>
           <div class="food-foot">
-            <span>${copy.where}</span>
-            <span>${copy.time}</span>
+            <div class="food-foot-info">
+              <span>${copy.where}</span>
+              <span class="food-foot-time">${copy.time}</span>
+            </div>
           </div>
         </div>
       </article>
     `;
   }).join("");
+}
+
+export function renderDistrictMapScale(state) {
+  const { lang } = state;
+
+  const bordersGrid = document.getElementById("districtBordersGrid");
+  if (bordersGrid) {
+    bordersGrid.innerHTML = DISTRICT_BORDERS.map((b) => {
+      const dir = lang === "km" ? b.dirKm : b.dirEn;
+      const name = lang === "km" ? b.nameKm : b.nameEn;
+      const detail = lang === "km" ? b.detailKm : b.detailEn;
+      return `
+        <div class="border-cell">
+          <span class="border-dir">${dir}</span>
+          <strong>${name}</strong>
+          <p>${detail}</p>
+        </div>
+      `;
+    }).join("");
+  }
+
+  const zonesWrap = document.getElementById("districtZonesWrap");
+  if (zonesWrap) {
+    zonesWrap.innerHTML = DISTRICT_ZONES.map((z, idx) => {
+      const label = lang === "km" ? z.kmLabel : z.enLabel;
+      const communes = lang === "km" ? z.kmCommunes : z.enCommunes;
+      return `
+        <div class="zone-item">
+          <div class="zone-head">
+            <strong>${label}</strong>
+            <span class="zone-communes">${communes}</span>
+          </div>
+          <div class="zone-track" aria-hidden="true">
+            <span class="zone-fill zone-fill--${idx + 1}"></span>
+          </div>
+        </div>
+      `;
+    }).join("");
+  }
 }
 
 export function renderMapTabs(state) {
@@ -220,7 +432,7 @@ export function renderMapTabs(state) {
 
 export function updateMapIframe(state, reloadIframe = true) {
   const { lang, activeMapPin } = state;
-  const pin = MAP_PINS[activeMapPin] || MAP_PINS.bridge;
+  const pin = MAP_PINS[activeMapPin] || MAP_PINS.district;
   const label = lang === "km" ? pin.labelKm : pin.labelEn;
 
   const frame = document.getElementById("googleMapFrame");
@@ -230,7 +442,7 @@ export function updateMapIframe(state, reloadIframe = true) {
 
   if (frame && reloadIframe) {
     frame.src = pin.embed;
-    frame.title = `Google Map — ${label}`;
+    frame.title = `Google Map: ${label}`;
   }
   if (labelEl) labelEl.textContent = label;
   if (coordsEl) coordsEl.textContent = pin.coords;

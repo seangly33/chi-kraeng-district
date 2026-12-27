@@ -1,54 +1,79 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Chi Kraeng District — Kampong Kdei Guide in Siem Reap, Cambodia</title>
-  <meta name="description" content="Explore Chi Kraeng District (ស្រុកជីក្រែង) and Kampong Kdei in Siem Reap Province — Spean Praptos ancient bridge, Tom Nob Mkak reservoir, Gallery Coffee & Bakery, activities, and live Google Map." />
+  <meta name="theme-color" content="#faf7f1" id="themeColorMeta" />
+  <title>Chi Kraeng District, Kampong Kdei Guide in Siem Reap, Cambodia</title>
+  <meta name="description" content="Explore Chi Kraeng District (ស្រុកជីក្រែង) and Kampong Kdei in Siem Reap Province: 2,315 km² district size map, 11th-century Spean Praptos bridge, all 12 communes and 155 villages, public schools, local cafes, and what to do and taste." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Kantumruy+Pro:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="src/styles/tokens.css?v=7" />
-  <link rel="stylesheet" href="src/styles/base.css?v=7" />
-  <link rel="stylesheet" href="src/styles/header.css?v=7" />
-  <link rel="stylesheet" href="src/styles/sections.css?v=7" />
+  <link href="https://fonts.googleapis.com/css2?family=Battambang:wght@400;700&family=Inter:wght@400;500;600;700&family=Lora:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="src/styles/tokens.css?v=24" />
+  <link rel="stylesheet" href="src/styles/base.css?v=24" />
+  <link rel="stylesheet" href="src/styles/header.css?v=24" />
+  <link rel="stylesheet" href="src/styles/sections.css?v=24" />
 </head>
 <body>
   <a class="skip-link" href="#main-content" data-i18n="skipLink">Skip to main content</a>
 
-  <!-- Top Location Announcement Bar -->
+  <!-- Top Location & Live Weather Strip -->
   <div class="top-utility-bar">
     <div class="container top-utility-inner">
-      <span class="top-utility-loc" data-i18n="topBarLoc">Chi Kraeng District, Siem Reap Province • National Highway 6</span>
-      <span class="top-utility-info" data-i18n="topBarInfo">60 km Southeast of Siem Reap • Free Entry to Spean Praptos</span>
+      <span class="top-utility-loc" data-i18n="topBarLoc">Chi Kraeng District, Siem Reap Province, National Highway 6</span>
+      <span class="top-utility-weather" aria-live="polite">
+        <span class="top-weather-icon" id="weatherIcon" aria-hidden="true"></span>
+        <strong id="weatherTemp"></strong>
+        <span id="weatherDesc" data-i18n="weatherLoading">Checking weather in Kampong Kdei…</span>
+      </span>
     </div>
   </div>
 
-  <!-- Full-Width Architectural Sticky Header -->
+  <!-- Editorial Sticky Header -->
   <header class="site-header" id="siteHeader">
     <div class="container header-inner">
       <a href="#home" class="brand" aria-label="Chi Kraeng District Home">
         <span class="brand-labels">
           <span class="brand-name" data-i18n="brandName">Chi Kraeng District</span>
-          <span class="brand-sub" data-i18n="brandSub">ស្រុកជីក្រែង • Siem Reap</span>
+          <span class="brand-sub" data-i18n="brandSub">ស្រុកជីក្រែង, Siem Reap</span>
         </span>
       </a>
 
       <nav class="desktop-nav" aria-label="Primary Navigation">
-        <a href="#home" data-i18n="navHome">Home</a>
+        <a href="#district" data-i18n="navDistrict">12 Communes</a>
         <a href="#places" data-i18n="navPlaces">Places</a>
-        <a href="#dining" data-i18n="navDining">Eat &amp; Coffee</a>
-        <a href="#visit-map" data-i18n="navMap">Map</a>
+        <a href="#schools" data-i18n="navSchools">Schools</a>
+        <a href="#activities" data-i18n="navActivities">What to Do</a>
+        <a href="#dining" data-i18n="navDining">Cafes &amp; Shops</a>
+        <a href="#must-try" data-i18n="navFood">What to Taste</a>
+        <a href="#visit-map" data-i18n="navMap">District Map</a>
       </nav>
 
       <div class="header-utils">
+        <button type="button" class="theme-toggle" id="themeToggleBtn" aria-pressed="false" aria-label="Switch to dark mode">
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <line x1="12" y1="2" x2="12" y2="4" />
+            <line x1="12" y1="20" x2="12" y2="22" />
+            <line x1="4.93" y1="4.93" x2="6.34" y2="6.34" />
+            <line x1="17.66" y1="17.66" x2="19.07" y2="19.07" />
+            <line x1="2" y1="12" x2="4" y2="12" />
+            <line x1="20" y1="12" x2="22" y2="12" />
+            <line x1="4.93" y1="19.07" x2="6.34" y2="17.66" />
+            <line x1="17.66" y1="6.34" x2="19.07" y2="4.93" />
+          </svg>
+        </button>
+
         <div class="lang-switch" role="group" aria-label="Language Switcher">
           <button type="button" class="lang-btn is-active" data-lang-btn="en" aria-pressed="true">EN</button>
           <button type="button" class="lang-btn" data-lang-btn="km" aria-pressed="false" lang="km">ខ្មែរ</button>
         </div>
-        <a href="#visit-map" class="btn btn-primary btn-sm header-cta-desktop" data-i18n="ctaVisit">Visit Map</a>
+
         <button type="button" class="menu-toggle" id="menuToggleBtn" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Open menu">
-          <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round">
+          <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" aria-hidden="true">
             <line x1="4" y1="7" x2="20" y2="7" />
             <line x1="4" y1="12" x2="20" y2="12" />
             <line x1="4" y1="17" x2="20" y2="17" />
@@ -67,26 +92,34 @@
     </div>
     <nav class="drawer-links">
       <a href="#home" data-i18n="navHome">Home</a>
+      <a href="#district" data-i18n="navDistrict">12 Communes</a>
       <a href="#places" data-i18n="navPlaces">Places</a>
-      <a href="#dining" data-i18n="navDining">Eat &amp; Coffee</a>
-      <a href="#visit-map" data-i18n="navMap">Map</a>
+      <a href="#schools" data-i18n="navSchools">Schools</a>
+      <a href="#activities" data-i18n="navActivities">What to Do</a>
+      <a href="#dining" data-i18n="navDining">Cafes &amp; Shops</a>
+      <a href="#must-try" data-i18n="navFood">What to Taste</a>
+      <a href="#guestbook" data-i18n="navGuestbook">Guestbook</a>
+      <a href="#visit-map" data-i18n="navMap">District Map</a>
     </nav>
     <div class="drawer-footer">
+      <button type="button" class="drawer-theme-btn" id="themeToggleMobileBtn" aria-pressed="false">
+        <span id="themeToggleMobileText" data-i18n="themeLabelDark">Dark Mode</span>
+      </button>
       <div class="lang-switch" role="group" aria-label="Mobile Language Switcher">
         <button type="button" class="lang-btn is-active" data-lang-btn="en" aria-pressed="true">English</button>
         <button type="button" class="lang-btn" data-lang-btn="km" aria-pressed="false" lang="km">ភាសាខ្មែរ</button>
       </div>
-      <a href="#visit-map" class="btn btn-primary" data-i18n="ctaVisit">Visit Map</a>
+      <a href="#visit-map" class="btn btn-primary" data-i18n="ctaVisit">District Map</a>
     </div>
   </aside>
 
   <main id="main-content">
-    <!-- 1. FULL-BLEED HERO -->
+    <!-- 1. FULL-BLEED DUAL-THEME HERO (Sunlit Daylight Scrim in Light Mode, Deep Night Scrim in Dark Mode) -->
     <section class="hero" id="home" aria-labelledby="hero-heading">
       <div class="hero-bg">
         <img
           src="https://commons.wikimedia.org/wiki/Special:FilePath/Spean_Praptos_ancient_bridge_in_Cambodia_Kampong_Kdei.jpg?width=1600"
-          alt="Spean Praptos 12th-century stone bridge in Kampong Kdei, Siem Reap"
+          alt="Spean Praptos 11th-century stone bridge across the Chi Kraeng River in Kampong Kdei"
           width="1600"
           height="900"
           fetchpriority="high"
@@ -96,35 +129,61 @@
 
       <div class="container hero-inner">
         <div class="hero-content">
-          <span class="hero-badge">
-            <span class="hero-badge-dot" aria-hidden="true"></span>
-            <span data-i18n="heroBadge">Chi Kraeng District • Siem Reap Province, Cambodia</span>
-          </span>
-          <h1 id="hero-heading" class="hero-title" data-i18n-html="heroTitle">
-            Where Ancient <em>Stone</em><br />Meets Warm <em>Village</em> Life
+          <h1 id="hero-heading" class="hero-title" data-i18n="heroTitle">
+            Chi Kraeng District and Kampong Kdei
           </h1>
           <p class="hero-subtitle" data-i18n="heroSubtitle">
-            Welcome to my hometown, Kampong Kdei — home to the 12th-century Spean Praptos stone bridge, roadside iced coffee stops, warm morning bakeries, and timeless Khmer countryside.
+            Eleven centuries of laterite stone arches, twelve rural communes, 155 villages, and warm Khmer life from Highway 6 to Tonle Sap.
           </p>
           <div class="hero-actions">
-            <a href="#places" class="btn btn-primary" data-i18n="heroCtaExplore">Explore Kampong Kdei</a>
-            <a href="#visit-map" class="btn btn-glass" data-i18n="heroCtaMap">Open Live Map</a>
+            <a href="#district" class="btn btn-primary hero-cta-primary" data-i18n="heroCtaExplore">Explore the 12 Communes</a>
+            <a href="#visit-map" class="hero-text-action" data-i18n="heroCtaMap">Open District Map</a>
           </div>
 
-          <div class="hero-stats" aria-label="Kampong Kdei key facts">
+          <div class="hero-stats" aria-label="Chi Kraeng District key facts">
             <div class="hero-stat">
-              <strong data-i18n="stat1Val">12th C.</strong>
-              <span data-i18n="stat1Lbl">King Jayavarman VII</span>
+              <strong data-i18n="stat1Val">11th C.</strong>
+              <span data-i18n="stat1Lbl">Eleven centuries of stone</span>
             </div>
             <div class="hero-stat">
-              <strong data-i18n="stat2Val">21 Arches</strong>
-              <span data-i18n="stat2Lbl">86m Laterite Bridge</span>
+              <strong data-i18n="stat2Val">2,315 km²</strong>
+              <span data-i18n="stat2Lbl">2nd-largest in Siem Reap</span>
             </div>
             <div class="hero-stat">
-              <strong data-i18n="stat3Val">60 km</strong>
-              <span data-i18n="stat3Lbl">Southeast of Siem Reap</span>
+              <strong data-i18n="stat3Val">12 Communes</strong>
+              <span data-i18n="stat3Lbl">155 rural villages</span>
             </div>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1B. INSTANT BILINGUAL EXPLORE SEARCH -->
+    <section class="search-dock-section" aria-label="Search Chi Kraeng District">
+      <div class="container">
+        <div class="search-dock">
+          <label for="districtSearchInput" class="sr-only" data-i18n="searchLabel">Search Chi Kraeng District</label>
+          <div class="search-input-wrap">
+            <svg class="search-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8" />
+              <line x1="21" y1="21" x2="16.65" y2="16.65" />
+            </svg>
+            <input
+              type="search"
+              id="districtSearchInput"
+              name="districtSearch"
+              class="field-input search-field"
+              autocomplete="off"
+              data-i18n-placeholder="searchPlaceholder"
+              placeholder="Search places, 12 communes, schools, cafes, foods, or activities…"
+            />
+            <button type="button" id="districtSearchClear" class="search-clear-btn" data-i18n-aria="searchClear" aria-label="Clear search" hidden>&times;</button>
+          </div>
+          <div class="search-hint-row">
+            <span data-i18n="searchHint">Try Spean Praptos, Kampong Kdei High School, Gallery Coffee, Anlong Samnar, Khvav, or Banh Chev.</span>
+            <span class="search-status" id="districtSearchStatus" aria-live="polite"></span>
+          </div>
+          <div class="search-results" id="districtSearchResults" hidden></div>
         </div>
       </div>
     </section>
@@ -153,62 +212,86 @@
           </figure>
           <div class="collage-badge">
             <strong data-i18n="banknoteTop">5,000 Riel Icon</strong>
-            <span data-i18n="banknoteSub">Featured on Cambodia's banknote</span>
+            <span data-i18n="banknoteSub">Featured on Cambodia’s banknote</span>
           </div>
         </div>
 
         <div class="story-text">
-          <p class="eyebrow" data-i18n="storyEyebrow">MY HOMETOWN • កំពង់ក្ដី</p>
-          <h2 id="story-heading" class="section-title" data-i18n-html="storyTitle">
-            A Living Piece of <em>Angkorian</em> History
+          <h2 id="story-heading" class="section-title" data-i18n="storyTitle">
+            A living piece of Angkorian history
           </h2>
           <p data-i18n="storyP1">
-            About an hour southeast of Siem Reap city along National Highway 6 sits Kampong Kdei, the historic heart of Chi Kraeng District.
+            About an hour southeast of Siem Reap along National Highway 6 lies Chi Kraeng District, the second-largest district in Siem Reap Province, centered on the historic market town of Kampong Kdei.
           </p>
           <p data-i18n="storyP2">
-            Our village's pride is Spean Praptos — one of the longest surviving corbeled stone-arch bridges on Earth.
+            Our district’s landmark is Spean Praptos, an 86-meter corbeled stone-arch bridge guarded by multi-headed sandstone Nagas.
           </p>
-          <a href="#activities" class="inline-link">
-            <span data-i18n="storyLink">Explore places, activities &amp; cafes</span>
-            <span aria-hidden="true">→</span>
-          </a>
+          <a href="#district" class="inline-link" data-i18n="storyLink">See the 12 communes and 155 villages</a>
         </div>
       </div>
 
-      <!-- 3-Chapter Village Heritage Timeline -->
       <div class="container">
         <div class="story-chapters">
-          <article class="chapter-card">
-            <span class="chapter-year" data-i18n="storyCh1Year">12th Century</span>
+          <article class="chapter-col">
             <h3 data-i18n="storyCh1Title">The Ancient Royal Highway</h3>
+            <span class="chapter-year" data-i18n="storyCh1Year">11th Century</span>
             <p data-i18n="storyCh1Body"></p>
           </article>
-          <article class="chapter-card">
-            <span class="chapter-year" data-i18n="storyCh2Year">1960s – Today</span>
-            <h3 data-i18n="storyCh2Title">Preserved 5,000 Riel Icon</h3>
+          <article class="chapter-col">
+            <h3 data-i18n="storyCh2Title">Honored on the 5,000 Riel Note</h3>
+            <span class="chapter-year" data-i18n="storyCh2Year">1960s to Today</span>
             <p data-i18n="storyCh2Body"></p>
           </article>
-          <article class="chapter-card">
-            <span class="chapter-year" data-i18n="storyCh3Year">Living Village</span>
+          <article class="chapter-col">
             <h3 data-i18n="storyCh3Title">Warm Chi Kraeng Hospitality</h3>
+            <span class="chapter-year" data-i18n="storyCh3Year">Living District</span>
             <p data-i18n="storyCh3Body"></p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- 3. WHAT WE HAVE — BORDERLESS BENTO SHOWCASE -->
-    <section class="section-pad section-tint" id="places" aria-labelledby="places-heading">
+    <!-- 2B. VISUAL ATLAS OF ALL 12 COMMUNES & VILLAGES -->
+    <section class="section-pad section-tint" id="district" aria-labelledby="district-heading">
       <div class="container">
         <div class="section-header-split">
-          <div>
-            <p class="eyebrow" data-i18n="placesEyebrow">WHAT WE HAVE</p>
-            <h2 id="places-heading" class="section-title" data-i18n-html="placesTitle">
-              Places That Define <em>Kampong Kdei</em>
-            </h2>
+          <h2 id="district-heading" class="section-title" data-i18n="districtTitle">
+            The 12 Communes and Villages of Chi Kraeng
+          </h2>
+          <p class="section-lead" data-i18n="districtLead">
+            Covering 2,315 km² from northern reservoirs and Angkorian road ruins down to the Tonle Sap wetlands, click any of Chi Kraeng’s 12 communes to view all 155 villages.
+          </p>
+        </div>
+
+        <div class="district-facts-row" id="districtFactsRow"></div>
+
+        <div class="communes-toolbar">
+          <div class="filter-bar" role="tablist" aria-label="Filter Chi Kraeng communes">
+            <button type="button" class="filter-btn is-active" data-commune-filter="all" role="tab" aria-selected="true" data-i18n="communesFilterAll">All 12 Communes</button>
+            <button type="button" class="filter-btn" data-commune-filter="heritage" role="tab" aria-selected="false" data-i18n="communesFilterHeritage">Heritage &amp; Town</button>
+            <button type="button" class="filter-btn" data-commune-filter="water" role="tab" aria-selected="false" data-i18n="communesFilterWater">Rivers &amp; Lakes</button>
+            <button type="button" class="filter-btn" data-commune-filter="rural" role="tab" aria-selected="false" data-i18n="communesFilterRural">Farms &amp; Crafts</button>
           </div>
+        </div>
+
+        <div class="communes-atlas" id="communesAtlas"></div>
+
+        <div class="seasons-block">
+          <h3 class="seasons-subhead" data-i18n="seasonsHeading">When to visit Chi Kraeng</h3>
+          <div class="seasons-grid" id="seasonsGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. EIGHT PLACES ACROSS TOWN & VILLAGES -->
+    <section class="section-pad" id="places" aria-labelledby="places-heading">
+      <div class="container">
+        <div class="section-header-split">
+          <h2 id="places-heading" class="section-title" data-i18n="placesTitle">
+            Eight Places Across Town and Villages
+          </h2>
           <p class="section-lead" data-i18n="placesLead">
-            Tap any landmark to explore its local story and pin it directly on the live Google Map.
+            Explore historic landmarks inside Kampong Kdei town and rural village sites across Kouk Thlok, Chi Kraeng, Khvav, and Anlong Samnar.
           </p>
         </div>
 
@@ -218,52 +301,78 @@
             <div class="bento-featured-scrim" aria-hidden="true"></div>
             <div class="bento-featured-content">
               <div class="bento-meta">
-                <span class="glass-tag" id="featuredTag"></span>
+                <span class="bento-tag" id="featuredTag"></span>
                 <span class="bento-sub-khmer" id="featuredSub"></span>
               </div>
               <h3 id="featuredTitle"></h3>
               <p id="featuredDesc"></p>
               <div class="bento-footer">
                 <div class="bento-tips" id="featuredTips"></div>
-                <button type="button" class="btn btn-light btn-sm" id="featuredMapBtn" data-pin="bridge"></button>
+                <div class="bento-footer-actions">
+                  <button type="button" class="btn btn-hero-outline btn-sm" id="featuredMapBtn" data-pin="bridge">Pin on map</button>
+                </div>
               </div>
             </div>
           </article>
 
-          <div class="bento-stack" id="bentoStack" role="tablist" aria-label="Kampong Kdei landmarks"></div>
+          <div class="bento-stack" id="bentoStack" role="tablist" aria-label="Chi Kraeng District landmarks"></div>
         </div>
       </div>
     </section>
 
-    <!-- 3B. TOURIST ACTIVITIES & THINGS TO DO -->
+    <!-- 3A. PUBLIC SCHOOLS IN CHI KRAENG DISTRICT -->
+    <section class="section-pad section-tint" id="schools" aria-labelledby="schools-heading">
+      <div class="container">
+        <div class="section-header-stack">
+          <h2 id="schools-heading" class="section-title" data-i18n="schoolsTitle">
+            Public Schools in Chi Kraeng District
+          </h2>
+          <p class="section-lead" data-i18n="schoolsLead">
+            Public high schools, lower secondary schools, and village primary schools serving students across Chi Kraeng’s 12 communes under the Ministry of Education, Youth and Sport.
+          </p>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter Chi Kraeng public schools">
+            <button type="button" class="filter-btn is-active" data-school-filter="all" role="tab" aria-selected="true" data-i18n="schoolsFilterAll">All Schools</button>
+            <button type="button" class="filter-btn" data-school-filter="high" role="tab" aria-selected="false" data-i18n="schoolsFilterHigh">High Schools</button>
+            <button type="button" class="filter-btn" data-school-filter="secondary" role="tab" aria-selected="false" data-i18n="schoolsFilterSecondary">Secondary Schools</button>
+            <button type="button" class="filter-btn" data-school-filter="primary" role="tab" aria-selected="false" data-i18n="schoolsFilterPrimary">Primary Schools</button>
+          </div>
+        </div>
+
+        <ul class="schools-list" id="schoolsList"></ul>
+      </div>
+    </section>
+
+    <!-- 3B. THINGS TO DO: PHOTO-LED EDITORIAL SPREAD + RULED LEDGER -->
     <section class="section-pad" id="activities" aria-labelledby="activities-heading">
       <div class="container">
         <div class="section-header-split">
-          <div>
-            <p class="eyebrow" data-i18n="activitiesEyebrow">THINGS TO DO</p>
-            <h2 id="activities-heading" class="section-title" data-i18n-html="activitiesTitle">
-              Tourist <em>Activities</em> &amp; Experiences
-            </h2>
-          </div>
+          <h2 id="activities-heading" class="section-title" data-i18n="activitiesTitle">
+            What to Do in Chi Kraeng District
+          </h2>
           <p class="section-lead" data-i18n="activitiesLead">
-            Whether you have an hour on National Highway 6 or a slow afternoon in Chi Kraeng, here is how to experience Kampong Kdei like a local.
+            Local suggestions for sunrise bridge walks, village cycling, pagoda visits, basket weaving, and relaxing lakeside afternoons.
           </p>
         </div>
 
-        <div class="activities-grid" id="activitiesGrid"></div>
+        <div class="activities-editorial" id="activitiesEditorial"></div>
+
+        <div class="activities-ledger-wrap">
+          <h3 class="activities-ledger-heading" data-i18n="activitiesLedgerTitle">More local experiences</h3>
+          <ol class="activities-ledger" id="activitiesLedger"></ol>
+        </div>
       </div>
     </section>
 
-    <!-- 4. RESTAURANTS, COFFEE & BAKERY -->
+    <!-- 4. LOCAL CAFES, DINING & PHSAR KAMPONG KDEI SHOPS -->
     <section class="section-pad section-tint" id="dining" aria-labelledby="dining-heading">
       <div class="container">
-        <div class="section-header-center">
-          <p class="eyebrow" data-i18n="diningEyebrow">RESTAURANT, COFFEE &amp; BAKERY</p>
-          <h2 id="dining-heading" class="section-title" data-i18n-html="diningTitle">
-            Where Locals <em>Eat, Sip &amp; Gather</em>
+        <div class="section-header-stack">
+          <h2 id="dining-heading" class="section-title" data-i18n="diningTitle">
+            Local Cafes, Dining and Phsar Kampong Kdei Shops
           </h2>
           <p class="section-lead" data-i18n="diningLead">
-            From family Khmer kitchens near the bridge to roadside iced coffee spots and fresh morning bakeries along National Highway 6.
+            Visit trusted family businesses in Kampong Kdei alongside morning market stalls and lakeside huts at Tom Nob Mkak.
           </p>
 
           <div class="filter-bar" role="tablist" aria-label="Filter cafes, dining, and Phsar Kampong Kdei shops">
@@ -279,35 +388,38 @@
       </div>
     </section>
 
-    <!-- 5. VILLAGE PHOTO GALLERY -->
-    <section class="section-pad section-tint" id="gallery" aria-labelledby="gallery-heading">
+    <!-- 5. DISTRICT, COMMUNE & VILLAGE PHOTO GALLERY -->
+    <section class="section-pad" id="gallery" aria-labelledby="gallery-heading">
       <div class="container">
-        <div class="section-header-split">
-          <div>
-            <p class="eyebrow" data-i18n="galleryEyebrow">VILLAGE GALLERY</p>
-            <h2 id="gallery-heading" class="section-title" data-i18n-html="galleryTitle">
-              Postcards from <em>Kampong Kdei</em>
-            </h2>
-          </div>
+        <div class="section-header-stack">
+          <h2 id="gallery-heading" class="section-title" data-i18n="galleryTitle">
+            Chi Kraeng District, Commune and Village Gallery
+          </h2>
           <p class="section-lead" data-i18n="galleryLead">
-            Click any photograph to open the full-screen gallery viewer.
+            Click any district, commune, or village photograph to open full screen and zoom in.
           </p>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter Chi Kraeng photo gallery">
+            <button type="button" class="filter-btn is-active" data-gallery-filter="all" role="tab" aria-selected="true" data-i18n="galleryFilterAll">All 18 Photos</button>
+            <button type="button" class="filter-btn" data-gallery-filter="bridge" role="tab" aria-selected="false" data-i18n="galleryFilterBridge">Bridge &amp; Town</button>
+            <button type="button" class="filter-btn" data-gallery-filter="village" role="tab" aria-selected="false" data-i18n="galleryFilterVillage">Communes &amp; Villages</button>
+            <button type="button" class="filter-btn" data-gallery-filter="water" role="tab" aria-selected="false" data-i18n="galleryFilterWater">Rivers &amp; Lakes</button>
+          </div>
         </div>
 
         <div class="gallery-grid" id="galleryGrid"></div>
       </div>
     </section>
 
-    <!-- 6. WHAT YOU MUST TRY (LOCAL FOOD) -->
-    <section class="section-pad" id="must-try" aria-labelledby="food-heading">
+    <!-- 6. WHAT TO TASTE: AUTHENTIC LOCAL FOOD -->
+    <section class="section-pad section-tint" id="must-try" aria-labelledby="food-heading">
       <div class="container">
-        <div class="section-header-center">
-          <p class="eyebrow" data-i18n="foodEyebrow">WHAT YOU MUST TRY</p>
-          <h2 id="food-heading" class="section-title" data-i18n-html="foodTitle">
-            Authentic Flavors of <em>Our Market</em>
+        <div class="section-header-stack">
+          <h2 id="food-heading" class="section-title" data-i18n="foodTitle">
+            What to Taste in Chi Kraeng
           </h2>
           <p class="section-lead" data-i18n="foodLead">
-            Do not leave Kampong Kdei without tasting smoky bamboo sticky rice, fresh morning noodles, and sizzling village snacks.
+            Recommended local dishes to taste: hand-made morning noodles, crispy Banh Chev, charcoal-grilled catfish, and Tonle Sap specialties.
           </p>
 
           <div class="filter-bar" role="tablist" aria-label="Filter must-try dishes">
@@ -322,23 +434,86 @@
       </div>
     </section>
 
-    <!-- 7. LIVE GOOGLE MAP & VISITOR JOURNAL -->
-    <section class="section-pad section-tint" id="visit-map" aria-labelledby="map-heading">
+    <!-- 7. CHI KRAENG 2D TOURIST MAP, DISTRICT SIZE & LIVE GOOGLE MAP -->
+    <section class="section-pad" id="visit-map" aria-labelledby="map-heading">
       <div class="container">
         <div class="section-header-split">
-          <div>
-            <p class="eyebrow" data-i18n="mapEyebrow">PLAN YOUR VISIT</p>
-            <h2 id="map-heading" class="section-title" data-i18n-html="mapTitle">
-              Find Us on <em>Google Maps</em>
-            </h2>
-          </div>
+          <h2 id="map-heading" class="section-title" data-i18n="mapTitle">
+            Chi Kraeng District 2D Tourist Map and Live Google Map
+          </h2>
           <p class="section-lead" data-i18n="mapLead">
-            Switch pins below to locate Spean Praptos Bridge, local cafes, Kampong Kdei Market, and Wat Kampong Kdei.
+            Tap any of the 12 communes on the 2D tourist map to preview its photo, distance from Kampong Kdei, and jump straight to Google Maps.
           </p>
         </div>
 
+        <!-- Interactive 2D Tourist Map of Chi Kraeng & All 12 Communes -->
+        <div class="map2d-shell">
+          <div class="map2d-toolbar">
+            <h3 class="map2d-heading" data-i18n="map2dHeading">Interactive 2D Map of Chi Kraeng’s 12 Communes</h3>
+            <div class="map2d-controls">
+              <div class="map2d-legend" aria-hidden="true">
+                <span class="map2d-legend-item"><span class="map2d-swatch map2d-swatch--road"></span><span data-i18n="map2dLegendRoad">National Highway 6</span></span>
+                <span class="map2d-legend-item"><span class="map2d-swatch map2d-swatch--ancient"></span><span data-i18n="map2dLegendAncient">Ancient Route 66</span></span>
+                <span class="map2d-legend-item"><span class="map2d-swatch map2d-swatch--river"></span><span data-i18n="map2dLegendRiver">Chi Kraeng River &amp; Tom Nob Mkak</span></span>
+                <span class="map2d-legend-item"><span class="map2d-swatch map2d-swatch--capital"></span><span data-i18n="map2dLegendCapital">Kampong Kdei Hub</span></span>
+              </div>
+              <button type="button" class="btn btn-outline btn-sm is-active" id="map2dTogglePins" aria-pressed="true" data-i18n="map2dTogglePins">Show landmark pins</button>
+            </div>
+          </div>
+
+          <div class="map2d-layout">
+            <div class="map2d-stage" id="district2dStage"></div>
+
+            <aside class="map2d-inspector" aria-live="polite">
+              <figure class="map2d-card-photo">
+                <img
+                  id="map2dCardImg"
+                  src="https://commons.wikimedia.org/wiki/Special:FilePath/Kampong_Kdei_morning_-_panoramio.jpg?width=900"
+                  alt="Kampong Kdei, Chi Kraeng District"
+                  width="900"
+                  height="562"
+                  loading="lazy"
+                />
+              </figure>
+              <div class="map2d-card-body">
+                <span class="map2d-card-role" id="map2dCardRole">District Capital, 16 Villages</span>
+                <div class="map2d-card-title-row">
+                  <h4 id="map2dCardName">Kampong Kdei</h4>
+                  <span class="map2d-card-sub" id="map2dCardSub">កំពង់ក្ដី</span>
+                </div>
+                <span class="map2d-card-dist" id="map2dCardDist">District Capital on Highway 6</span>
+                <p id="map2dCardDesc"></p>
+                <div class="map2d-villages-box">
+                  <strong class="map2d-villages-heading" id="map2dCardVillagesHeading">All 16 villages in Kampong Kdei</strong>
+                  <ol class="map2d-villages-list" id="map2dCardVillages"></ol>
+                </div>
+                <div class="map2d-card-actions">
+                  <button type="button" class="btn btn-primary btn-sm" id="map2dCardPhotosBtn">View all 16 village photos</button>
+                  <button type="button" class="btn btn-outline btn-sm" id="map2dCardGoogleBtn" data-pin="market" data-i18n="map2dOpenGoogle">Focus on Google Map below</button>
+                  <a class="btn btn-outline btn-sm" id="map2dCardAtlasLink" href="#commune-kampong-kdei" data-i18n="map2dSeeAtlas">View in 12 Communes list</a>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </div>
+
+        <!-- District Size, 4-Direction Borders & Landscape Scale -->
+        <div class="district-scale-band">
+          <div class="scale-head">
+            <h3 data-i18n="mapSizeTitle">District Size and Borders</h3>
+            <p data-i18n="mapSizeSubtitle">2,315 km², about 22% of Siem Reap Province across 12 communes and 155 villages.</p>
+          </div>
+
+          <div class="borders-grid" id="districtBordersGrid"></div>
+
+          <div class="zones-block">
+            <h4 data-i18n="mapZoneHeading">North to South Village Landscape</h4>
+            <div class="zones-list" id="districtZonesWrap"></div>
+          </div>
+        </div>
+
         <div class="map-layout">
-          <div class="map-card">
+          <div class="map-card" id="googleMapCard">
             <div class="map-toolbar">
               <div class="filter-bar" id="mapPinTabs" role="tablist" aria-label="Google Map locations"></div>
             </div>
@@ -346,8 +521,8 @@
             <div class="map-frame-wrap">
               <iframe
                 id="googleMapFrame"
-                title="Google Map of Kampong Kdei"
-                src="https://maps.google.com/maps?q=13.12667,104.33889+(Spean+Praptos+Kampong+Kdei+Bridge)&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                title="Google Map of Chi Kraeng District"
+                src="https://maps.google.com/maps?q=Chi+Kraeng+District,+Siem+Reap,+Cambodia&t=&z=11&ie=UTF8&iwloc=&output=embed"
                 loading="lazy"
                 referrerpolicy="no-referrer-when-downgrade"
                 allowfullscreen
@@ -356,55 +531,125 @@
 
             <div class="map-footer">
               <div class="map-coords">
-                <strong id="activePinLabel">Spean Praptos Ancient Bridge</strong>
-                <span id="activePinCoords">13.12667° N, 104.33889° E • Plus Code: 48GQ+MM3</span>
+                <strong id="activePinLabel">Chi Kraeng District Footprint (12 Communes, 155 Villages)</strong>
+                <span id="activePinCoords">2,315 km², 13.1277° N, 104.3426° E, Siem Reap Province</span>
               </div>
               <div class="map-links">
-                <a id="openGoogleMapsLink" class="btn btn-primary btn-sm" href="https://www.google.com/maps/search/?api=1&query=13.12667,104.33889" target="_blank" rel="noopener noreferrer" data-i18n="openGoogleMaps">
-                  Open in Google Maps ↗
+                <a id="openGoogleMapsLink" class="btn btn-primary btn-sm" href="https://www.google.com/maps/search/?api=1&query=Chi+Kraeng+District+Siem+Reap+Cambodia" target="_blank" rel="noopener noreferrer" data-i18n="openGoogleMaps">
+                  Open Google Maps
                 </a>
-                <a class="btn btn-soft btn-sm" href="https://www.google.com/maps/dir/Siem+Reap,+Cambodia/Spean+Praptos,+Kampong+Kdei,+Cambodia" target="_blank" rel="noopener noreferrer" data-i18n="directionsSiemReap">
+                <a class="btn btn-outline btn-sm" href="https://www.google.com/maps/dir/Siem+Reap,+Cambodia/Spean+Praptos,+Kampong+Kdei,+Cambodia" target="_blank" rel="noopener noreferrer" data-i18n="directionsSiemReap">
                   Directions from Siem Reap
                 </a>
               </div>
             </div>
           </div>
 
-          <aside class="visitor-card" aria-label="Visitor Information">
-            <p class="eyebrow" data-i18n="guideEyebrow">VISITOR JOURNAL</p>
-            <h3 data-i18n="guideTitle">Tips for Your Trip</h3>
+          <aside class="visitor-card" aria-label="Practical Visitor Notes">
+            <h3 data-i18n="guideTitle">Practical Visitor Notes</h3>
 
             <ul class="guide-list">
               <li>
-                <span class="guide-num" aria-hidden="true">01</span>
-                <div>
-                  <strong data-i18n="guide1Title">Getting Here</strong>
-                  <p data-i18n="guide1Body"></p>
-                </div>
+                <strong data-i18n="guide1Title">Getting here</strong>
+                <p data-i18n="guide1Body"></p>
               </li>
               <li>
-                <span class="guide-num" aria-hidden="true">02</span>
-                <div>
-                  <strong data-i18n="guide2Title">Best Time to Visit</strong>
-                  <p data-i18n="guide2Body"></p>
-                </div>
+                <strong data-i18n="guide2Title">Best time of day</strong>
+                <p data-i18n="guide2Body"></p>
               </li>
               <li>
-                <span class="guide-num" aria-hidden="true">03</span>
-                <div>
-                  <strong data-i18n="guide3Title">Easy Road-Trip Pairing</strong>
-                  <p data-i18n="guide3Body"></p>
-                </div>
+                <strong data-i18n="guide3Title">Getting around</strong>
+                <p data-i18n="guide3Body"></p>
               </li>
               <li>
-                <span class="guide-num" aria-hidden="true">04</span>
-                <div>
-                  <strong data-i18n="guide4Title">Local Etiquette</strong>
-                  <p data-i18n="guide4Body"></p>
-                </div>
+                <strong data-i18n="guide4Title">Village etiquette</strong>
+                <p data-i18n="guide4Body"></p>
               </li>
             </ul>
           </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7B. VISITOR GUESTBOOK -->
+    <section class="section-pad section-tint" id="guestbook" aria-labelledby="guestbook-heading">
+      <div class="container">
+        <div class="section-header-split">
+          <h2 id="guestbook-heading" class="section-title" data-i18n="guestbookTitle">
+            Visitor Guestbook
+          </h2>
+          <p class="section-lead" data-i18n="guestbookLead">
+            Visited Kampong Kdei or planning a stop along Highway 6? Leave a short memory, travel tip, or greeting.
+          </p>
+        </div>
+
+        <div class="guestbook-layout">
+          <div class="guestbook-form-card">
+            <form class="guestbook-form" id="guestbookForm" novalidate>
+              <div class="form-row-2">
+                <div class="field-group">
+                  <label class="field-label" for="gbName" data-i18n="gbNameLabel">Your name</label>
+                  <input
+                    type="text"
+                    id="gbName"
+                    name="visitorName"
+                    class="field-input"
+                    autocomplete="name"
+                    maxlength="60"
+                    data-i18n-placeholder="gbNamePlaceholder"
+                    placeholder="For example, Sokha or Alex…"
+                  />
+                  <p class="field-error" id="gbNameError" role="alert" hidden></p>
+                </div>
+
+                <div class="field-group">
+                  <label class="field-label" for="gbFrom" data-i18n="gbFromLabel">From (optional)</label>
+                  <input
+                    type="text"
+                    id="gbFrom"
+                    name="visitorFrom"
+                    class="field-input"
+                    autocomplete="address-level2"
+                    maxlength="60"
+                    data-i18n-placeholder="gbFromPlaceholder"
+                    placeholder="For example, Siem Reap, Phnom Penh…"
+                  />
+                </div>
+              </div>
+
+              <div class="field-group">
+                <label class="field-label" for="gbSpot" data-i18n="gbSpotLabel">Favorite Chi Kraeng spot</label>
+                <select id="gbSpot" name="favoriteSpot" class="field-select"></select>
+              </div>
+
+              <div class="field-group">
+                <div class="field-label-row">
+                  <label class="field-label" for="gbMessage" data-i18n="gbMessageLabel">Your note or tip</label>
+                  <span class="field-counter" id="gbCharCounter">0/280</span>
+                </div>
+                <textarea
+                  id="gbMessage"
+                  name="visitorMessage"
+                  class="field-textarea"
+                  maxlength="280"
+                  data-i18n-placeholder="gbMessagePlaceholder"
+                  placeholder="Share a memory, food recommendation, or greeting…"
+                ></textarea>
+                <p class="field-error" id="gbMessageError" role="alert" hidden></p>
+              </div>
+
+              <button type="submit" class="btn btn-primary" data-i18n="gbSubmitBtn">Post note</button>
+              <p class="guestbook-status" id="gbStatus" aria-live="polite"></p>
+              <p class="guestbook-notice" data-i18n="gbLocalNotice">Notes are stored locally in this browser.</p>
+            </form>
+          </div>
+
+          <div>
+            <div class="guestbook-notes-head">
+              <span class="guestbook-count" id="gbCount">3 visitor notes</span>
+            </div>
+            <div class="guestbook-list" id="guestbookList" aria-live="polite"></div>
+          </div>
         </div>
       </div>
     </section>
@@ -421,8 +666,8 @@
       <div class="closing-scrim" aria-hidden="true"></div>
       <div class="container">
         <blockquote class="closing-quote">
-          <p data-i18n-html="closingQuote">
-            Every stone arch holds eight centuries of memory,<br />and every smile in <em>Kampong Kdei</em> welcomes you home.
+          <p data-i18n="closingQuote">
+            Every stone arch holds eleven centuries of memory, and every smile in Chi Kraeng District welcomes you home.
           </p>
         </blockquote>
       </div>
@@ -431,33 +676,84 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div>
-        <span class="footer-brand" data-i18n="brandName">Kampong Kdei</span>
-        <span> • </span>
-        <span data-i18n="footerLocation">Chi Kraeng District, Siem Reap Province, Cambodia</span>
+      <div class="footer-row">
+        <div>
+          <span class="footer-brand" data-i18n="brandName">Chi Kraeng District</span>
+          <span data-i18n="footerLocation">Kampong Kdei, Siem Reap Province, Cambodia</span>
+        </div>
+        <div data-i18n="footerGreeting" lang="km">សូមស្វាគមន៍មកកាន់ស្រុកជីក្រែង</div>
       </div>
-      <div data-i18n="footerGreeting" lang="km">សូមស្វាគមន៍មកកាន់ភូមិកំពង់ក្ដី</div>
+      <p class="footer-credits" data-i18n="footerCredits">
+        Photographs: local business assets and Wikimedia Commons contributors (CC BY / CC BY-SA).
+      </p>
     </div>
   </footer>
 
-  <!-- Full-Screen Photo Gallery Lightbox -->
+  <!-- Commune Villages Photo Modal (Opens Only When Clicking Any Commune) -->
+  <div class="commune-modal-backdrop" id="communeModal" role="dialog" aria-modal="true" aria-labelledby="communeModalTitle" hidden>
+    <div class="commune-modal-sheet">
+      <div class="commune-modal-head">
+        <div class="commune-modal-titles">
+          <span class="commune-role" id="communeModalRole"></span>
+          <h3 id="communeModalTitle"></h3>
+          <span class="commune-modal-count" id="communeModalCount"></span>
+        </div>
+        <div class="commune-modal-controls">
+          <button type="button" class="btn btn-outline btn-sm" id="communeModalPrev">Prev</button>
+          <button type="button" class="btn btn-outline btn-sm" id="communeModalNext">Next</button>
+          <button type="button" class="btn btn-outline btn-sm" id="communeModalMapBtn">Locate on map</button>
+          <button type="button" class="btn btn-primary btn-sm" id="communeModalClose">Close</button>
+        </div>
+      </div>
+      <div class="commune-modal-body" id="communeModalBody">
+        <p class="commune-modal-desc" id="communeModalDesc"></p>
+        <ol class="village-photo-grid" id="communeModalGrid"></ol>
+      </div>
+    </div>
+  </div>
+
+  <!-- Full-Screen Click-to-Zoom Photo Lightbox -->
   <div class="lightbox" id="galleryLightbox" role="dialog" aria-modal="true" aria-label="Photo gallery viewer" hidden>
     <div class="lightbox-stage">
-      <img id="lightboxImg" src="https://commons.wikimedia.org/wiki/Special:FilePath/Spean_Praptos_ancient_bridge_in_Cambodia_Kampong_Kdei.jpg?width=1400" alt="Spean Praptos Panoramic Span" width="1400" height="900" />
+      <div class="lightbox-viewport" id="lightboxViewport">
+        <img id="lightboxImg" src="https://commons.wikimedia.org/wiki/Special:FilePath/Spean_Praptos_ancient_bridge_in_Cambodia_Kampong_Kdei.jpg?width=1600" alt="Spean Praptos Panoramic Span" width="1600" height="1000" draggable="false" />
+      </div>
       <div class="lightbox-bar">
-        <div>
-          <strong id="lightboxTitle"></strong>
+        <div class="lightbox-meta">
+          <div class="lightbox-title-row">
+            <strong id="lightboxTitle"></strong>
+            <span class="lightbox-counter" id="lightboxCounter"></span>
+          </div>
           <span id="lightboxLoc"></span>
+          <span class="lightbox-hint" data-i18n="lightboxZoomHint">Click photo or use + / − to zoom, drag to pan</span>
         </div>
         <div class="lightbox-controls">
-          <button type="button" class="lb-btn" id="lightboxPrev" aria-label="Previous photo">←</button>
-          <button type="button" class="lb-btn" id="lightboxNext" aria-label="Next photo">→</button>
-          <button type="button" class="lb-btn" id="lightboxClose" aria-label="Close gallery">&times;</button>
+          <div class="lightbox-zoom-group" role="group" aria-label="Zoom controls">
+            <button type="button" class="lb-btn" id="lightboxZoomOut" aria-label="Zoom out">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12" /></svg>
+            </button>
+            <button type="button" class="lb-btn lb-zoom-pct" id="lightboxZoomReset" aria-label="Reset zoom">100%</button>
+            <button type="button" class="lb-btn" id="lightboxZoomIn" aria-label="Zoom in">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19" /><line x1="5" y1="12" x2="19" y2="12" /></svg>
+            </button>
+          </div>
+          <button type="button" class="lb-btn" id="lightboxPrev" aria-label="Previous photo">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6" /></svg>
+            <span id="lightboxPrevText" data-i18n="lightboxPrev">Prev</span>
+          </button>
+          <button type="button" class="lb-btn" id="lightboxNext" aria-label="Next photo">
+            <span id="lightboxNextText" data-i18n="lightboxNext">Next</span>
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6" /></svg>
+          </button>
+          <button type="button" class="lb-btn lb-btn--close" id="lightboxClose" aria-label="Close gallery">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18" /><line x1="6" y1="6" x2="18" y2="18" /></svg>
+            <span id="lightboxCloseText" data-i18n="lightboxClose">Close</span>
+          </button>
         </div>
       </div>
     </div>
   </div>
 
-  <script type="module" src="src/js/main.js"></script>
+  <script type="module" src="src/js/main.js?v=24"></script>
 </body>
 </html>
