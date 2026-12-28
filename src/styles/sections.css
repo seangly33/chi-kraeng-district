@@ -1979,6 +1979,123 @@ html[lang="km"] .official-map-caption {
   color: var(--color-ink-secondary);
 }
 
+.commune-area-block {
+  padding-top: var(--space-5);
+  border-top: 1px solid var(--color-hairline);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.commune-area-head {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.commune-area-head h4 {
+  margin: 0;
+  font-size: var(--text-lead);
+  font-weight: 600;
+  color: var(--color-ink);
+}
+
+.commune-area-note {
+  margin: 0;
+  font-size: var(--text-meta);
+  color: var(--color-ink-muted);
+  max-width: 72ch;
+}
+
+.commune-area-grid {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-3) var(--space-8);
+}
+
+.commune-area-item {
+  width: 100%;
+  min-height: 44px;
+  padding: var(--space-3) var(--space-2);
+  border: 0;
+  border-bottom: 1px solid var(--color-hairline);
+  border-radius: var(--radius-xs);
+  background: transparent;
+  color: var(--color-ink);
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  cursor: pointer;
+  transition: transform var(--dur-fast) var(--ease-out);
+}
+
+.commune-area-item:hover {
+  background: var(--color-primary-soft);
+}
+
+.commune-area-item:active {
+  transform: translateY(1px);
+}
+
+.commune-area-top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+}
+
+.commune-area-label {
+  display: inline-flex;
+  align-items: baseline;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.commune-area-rank {
+  font-size: var(--text-meta);
+  font-weight: 700;
+  color: var(--color-accent-dark);
+  font-variant-numeric: tabular-nums;
+}
+
+.commune-area-name {
+  font-size: var(--text-small);
+  font-weight: 600;
+  color: var(--color-ink);
+  line-height: 1.5;
+}
+
+html[lang="km"] .commune-area-name {
+  line-height: 1.65;
+}
+
+.commune-area-meta {
+  font-size: var(--text-meta);
+  font-weight: 500;
+  color: var(--color-ink-secondary);
+  font-variant-numeric: tabular-nums;
+}
+
+.commune-area-track {
+  height: 6px;
+  border-radius: var(--radius-xs);
+  background: var(--color-hairline);
+  overflow: hidden;
+}
+
+.commune-area-fill {
+  display: block;
+  height: 100%;
+  width: var(--area-pct, 10%);
+  border-radius: var(--radius-xs);
+  background: var(--color-primary);
+}
+
 .zones-block {
   padding-top: var(--space-5);
   border-top: 1px solid var(--color-hairline);
@@ -2034,17 +2151,17 @@ html[lang="km"] .official-map-caption {
 }
 
 .zone-fill--1 {
-  width: 35%;
+  width: 53.4%;
 }
 
 .zone-fill--2 {
-  width: 35%;
+  width: 30.7%;
   background: var(--color-accent);
   color: var(--color-accent-ink);
 }
 
 .zone-fill--3 {
-  width: 30%;
+  width: 15.9%;
   background: var(--color-primary-hover);
 }
 
@@ -2359,6 +2476,7 @@ html[lang="km"] .closing-quote p {
   .search-results,
   .district-facts-row,
   .communes-atlas,
+  .commune-area-grid,
   .story-chapters,
   .seasons-grid,
   .dining-grid,

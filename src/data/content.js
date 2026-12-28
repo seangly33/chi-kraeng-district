@@ -8,7 +8,7 @@ export const UI_TEXT = {
     metaTitle: "Chi Kraeng District, Kampong Kdei Guide in Siem Reap, Cambodia",
     skipLink: "Skip to main content",
     topBarLoc: "Chi Kraeng District, Siem Reap Province, National Highway 6",
-    topBarInfo: "2,315 km², 12 communes, 155 villages, 60 km southeast of Siem Reap",
+    topBarInfo: "2,379.09 km², Code 1704, 12 communes, 155 villages, 60 km from Siem Reap",
     brandName: "Chi Kraeng District",
     brandSub: "ស្រុកជីក្រែង, Siem Reap",
     navHome: "Home",
@@ -33,8 +33,8 @@ export const UI_TEXT = {
     heroCtaMap: "Open District Map",
     stat1Val: "11th C.",
     stat1Lbl: "Eleven centuries of stone",
-    stat2Val: "2,315 km²",
-    stat2Lbl: "2nd-largest in Siem Reap",
+    stat2Val: "2,379 km²",
+    stat2Lbl: "Code 1704, 60 km from Siem Reap",
     stat3Val: "12 Communes",
     stat3Lbl: "155 rural villages",
 
@@ -56,7 +56,7 @@ export const UI_TEXT = {
 
     storyTitle: "A living piece of Angkorian history",
     storyP1:
-      "About an hour southeast of Siem Reap along National Highway 6 lies Chi Kraeng District, the second-largest district in Siem Reap Province, centered on the historic market town of Kampong Kdei. Across eleven centuries, this river crossing has linked Angkor toward Kampong Thom and the eastern royal highway.",
+      "Located about 60 km southeast of Siem Reap Provincial Hall along National Highway 6, Chi Kraeng District (Code 1704) spans roughly 2,379.09 km² around the historic market town of Kampong Kdei. Remarkably, from 1917 to 1921 Chi Kraeng was even established as its own province before returning to district status.",
     storyP2:
       "Our district’s landmark is Spean Praptos, an 86-meter corbeled stone-arch bridge guarded by multi-headed sandstone Nagas. Heavy vehicles now use a nearby bypass, leaving the ancient stone deck peaceful for morning walks, cycling, and village gatherings.",
     storyLink: "See the 12 communes and 155 villages",
@@ -64,20 +64,20 @@ export const UI_TEXT = {
     storyCh1Title: "The Ancient Royal Highway",
     storyCh1Body:
       "Built along Cambodia’s eastern imperial highway linking Angkor toward Sambor Prei Kuk and Preah Khan of Kampong Svay, served by rest houses and hospital chapels.",
-    storyCh2Year: "1960s to Today",
-    storyCh2Title: "Honored on the 5,000 Riel Note",
+    storyCh2Year: "1917 to 1921",
+    storyCh2Title: "Once Chi Kraeng Province",
     storyCh2Body:
-      "Conserved by archaeologists and protected with a modern road bypass, Spean Praptos appears proudly on Cambodia’s 5,000 Riel banknote.",
-    storyCh3Year: "Living District",
-    storyCh3Title: "Warm Chi Kraeng Hospitality",
+      "According to the Siem Reap Provincial Administration (citing research by H.E. Academician Dr. Sorn Samnang), Chi Kraeng Province existed from 1917 until 1921, when it was reorganized back into Chi Kraeng District.",
+    storyCh3Year: "1960s to Today",
+    storyCh3Title: "5,000 Riel Icon and Living District",
     storyCh3Body:
-      "From dawn market woks and sugar-palm paddies to evening incense beside the Naga sculptures, everyday village life beats gently around eleven centuries of stone.",
+      "Conserved with a modern road bypass and honored on Cambodia’s 5,000 Riel note, Spean Praptos anchors everyday Khmer market life, rice paddies, and warm hospitality.",
     banknoteTop: "5,000 Riel Icon",
     banknoteSub: "Featured on Cambodia’s banknote",
 
     districtTitle: "The 12 Communes and Villages of Chi Kraeng",
     districtLead:
-      "Covering 2,315 km² from northern farmlands and Angkorian road heritage down to the Tonle Sap wetlands, click any commune to view all 155 official village names.",
+      "Covering approx. 2,379.09 km² from Khvav (555.73 km²) in the north to Kampong Kdei (31.47 km²) and Tonle Sap, click any commune to view all 155 official village names.",
     communesFilterAll: "All 12 Communes",
     communesFilterHeritage: "Heritage & Town",
     communesFilterWater: "Rivers & Lakes",
@@ -145,7 +145,11 @@ export const UI_TEXT = {
     officialMapCaption: "Official NCDD administrative boundary map of Chi Kraeng District (Code 1704) in Siem Reap Province (Wikimedia Commons, CC BY-SA 4.0). Click map to zoom.",
     officialMapZoomAria: "Zoom official Chi Kraeng District administrative boundary map",
     mapSizeTitle: "District Size and Borders",
-    mapSizeSubtitle: "2,315 km², about 22% of Siem Reap Province across 12 communes and 155 villages.",
+    mapSizeSubtitle: "Approx. 2,379.09 km² (Code 1704) across 12 communes and 155 villages, about 60 km from Siem Reap Provincial Hall.",
+    communeAreaTitle: "All 12 Communes Ranked by Area (Largest to Smallest)",
+    communeAreaNote:
+      "Approximate areas from UN OCHA and the 2025 Inter-Ministerial Prakas (MLMUPC & Ministry of Interior, pp. 331-336); figures may vary with administrative updates. Click any commune to view its villages.",
+    communeAreaMeta: "{area} km², {n} villages",
     mapZoneHeading: "North to South Village Landscape",
     openGoogleMaps: "Open Google Maps",
     directionsSiemReap: "Directions from Siem Reap",
@@ -167,7 +171,8 @@ export const UI_TEXT = {
     closingQuote:
       "Every stone arch holds eleven centuries of memory, and every smile in Chi Kraeng District welcomes you home.",
     footerLocation: "Kampong Kdei, Siem Reap Province, Cambodia",
-    footerCredits: "Photographs: local business assets and Wikimedia Commons contributors (CC BY / CC BY-SA).",
+    footerCredits:
+      "Data sources: UN OCHA, 2025 Inter-Ministerial Prakas (MLMUPC & MoI), Gazetteer 2023, Siem Reap Provincial Data Book 2009, Siem Reap Provincial Administration (H.E. Academician Dr. Sorn Samnang), Cambodia Geography, local business assets, and Wikimedia Commons (CC BY / CC BY-SA).",
     footerGreeting: "សូមស្វាគមន៍មកកាន់ស្រុកជីក្រែង",
     lightboxPrev: "Prev",
     lightboxNext: "Next",
@@ -178,7 +183,7 @@ export const UI_TEXT = {
     metaTitle: "ស្រុកជីក្រែង មគ្គុទ្ទេសក៍ទេសចរណ៍កំពង់ក្ដី ខេត្តសៀមរាប",
     skipLink: "រំលងទៅមាតិកាសំខាន់",
     topBarLoc: "ស្រុកជីក្រែង ខេត្តសៀមរាប ផ្លូវជាតិលេខ៦",
-    topBarInfo: "ផ្ទៃដី ២,៣១៥ គ.ម² ឃុំទាំង ១២ ភូមិ ១៥៥ ចម្ងាយ ៦០ គ.ម ពីក្រុងសៀមរាប",
+    topBarInfo: "កូដ ១៧០៤ ផ្ទៃដី ២,៣៧៩.០៩ គ.ម² ឃុំ ១២ ភូមិ ១៥៥ ចម្ងាយ ៦០ គ.ម ពីសាលាខេត្ត",
     brandName: "ស្រុកជីក្រែង",
     brandSub: "កំពង់ក្ដី ខេត្តសៀមរាប",
     navHome: "ទំព័រដើម",
@@ -203,8 +208,8 @@ export const UI_TEXT = {
     heroCtaMap: "មើលផែនទីស្រុក",
     stat1Val: "សតវត្សទី១១",
     stat1Lbl: "មរតកថ្មបុរាណ ១១សតវត្ស",
-    stat2Val: "២,៣១៥ គ.ម²",
-    stat2Lbl: "ស្រុកធំលំដាប់ទី២ ក្នុងខេត្តសៀមរាប",
+    stat2Val: "២,៣៧៩ គ.ម²",
+    stat2Lbl: "កូដ ១៧០៤ ចម្ងាយ ៦០ គ.ម ពីសាលាខេត្ត",
     stat3Val: "១២ ឃុំ",
     stat3Lbl: "១៥៥ ភូមិជនបទ",
 
@@ -226,7 +231,7 @@ export const UI_TEXT = {
 
     storyTitle: "មរតកសម័យអង្គរដែលនៅរស់រវើក",
     storyP1:
-      "ស្ថិតនៅចម្ងាយប្រមាណមួយម៉ោងភាគអាគ្នេយ៍ពីក្រុងសៀមរាបតាមផ្លូវជាតិលេខ៦ ស្រុកជីក្រែងគឺជាស្រុកធំលំដាប់ទី២ ក្នុងខេត្តសៀមរាប ដែលមានទីរួមស្រុកកំពង់ក្ដីជាបេះដូងប្រវត្តិសាស្ត្រ។ អស់រយៈពេល ១១សតវត្ស ទីនេះជាច្រកផ្លូវដ៏សំខាន់តភ្ជាប់ពីអង្គរទៅខេត្តកំពង់ធំ។",
+      "សាលាស្រុកជីក្រែងស្ថិតនៅចម្ងាយប្រមាណ ៦០ គីឡូម៉ែត្រ ពីសាលាខេត្តសៀមរាប តាមផ្លូវជាតិលេខ៦ មានកូដរដ្ឋបាល ១៧០៤ និងផ្ទៃដីប្រមាណ ២,៣៧៩.០៩ គីឡូម៉ែត្រការ៉េ។ គួរឱ្យចាប់អារម្មណ៍ ស្រុកជីក្រែងធ្លាប់ជាខេត្តមួយ (ខេត្តជីក្រែង) ពីឆ្នាំ ១៩១៧ ដល់ឆ្នាំ ១៩២១ មុនពេលក្លាយជាស្រុកជីក្រែងវិញ។",
     storyP2:
       "មោទនភាពរបស់ប្រជាជនស្រុកជីក្រែងគឺ ស្ពានប្រាប់ទិស (ស្ពានកំពង់ក្ដី) ដែលមានប្រវែង ៨៦ ម៉ែត្រ និងប្រឡោះទឹក ២១។ បច្ចុប្បន្នរថយន្តធំៗត្រូវបានបង្វែរទៅផ្លូវវាង ដើម្បីឱ្យអ្នកភូមិ និងភ្ញៀវទេសចរដើរកម្សាន្តក្បែរក្បាលនាគថ្មភក់ដោយសុវត្ថិភាព។",
     storyLink: "មើលឃុំទាំង ១២ និងភូមិទាំង ១៥៥",
@@ -234,20 +239,20 @@ export const UI_TEXT = {
     storyCh1Title: "ផ្លូវហ្លួងសម័យអង្គរ",
     storyCh1Body:
       "ស្ថិតលើផ្លូវបុរាណភាគខាងកើតដ៏សំខាន់តភ្ជាប់ពីអង្គរទៅប្រាសាទសំបូរព្រៃគុក និងព្រះខ័នកំពង់ស្វាយ ដោយមានធម្មសាលា និងអរោគ្យសាលាតាមដងផ្លូវ។",
-    storyCh2Year: "ទសវត្ស១៩៦០ ដល់បច្ចុប្បន្ន",
-    storyCh2Title: "និមិត្តរូបក្រដាសប្រាក់ ៥,០០០ រៀល",
+    storyCh2Year: "ឆ្នាំ ១៩១៧ ដល់ ១៩២១",
+    storyCh2Title: "ធ្លាប់ជាខេត្តជីក្រែង",
     storyCh2Body:
-      "ត្រូវបានជួសជុលអភិរក្ស និងបង្វែរផ្លូវរថយន្តធំៗចេញ ហើយស្ពានប្រាប់ទិសត្រូវបានដាក់បង្ហាញលើក្រដាសប្រាក់ ៥,០០០ រៀល។",
-    storyCh3Year: "ជីវភាពបច្ចុប្បន្ន",
-    storyCh3Title: "ភាពកក់ក្ដៅនៃអ្នកស្រុកជីក្រែង",
+      "យោងតាមរដ្ឋបាលខេត្តសៀមរាប (ដកស្រង់ពីការស្រាវជ្រាវរបស់ ឯកឧត្តម បណ្ឌិតសភាចារ្យ ស៊ន សំណាង) នៅឆ្នាំ ១៩១៧ មានខេត្តជីក្រែង រហូតដល់ឆ្នាំ ១៩២១ ទើបក្លាយមកជាស្រុកជីក្រែងវិញ។",
+    storyCh3Year: "ទសវត្ស១៩៦០ ដល់បច្ចុប្បន្ន",
+    storyCh3Title: "និមិត្តរូបក្រដាសប្រាក់ ៥,០០០ រៀល និងជីវភាពរស់រវើក",
     storyCh3Body:
-      "ចាប់ពីផ្សារព្រឹក និងវាលស្រែដើមត្នោត រហូតដល់ការអុជធូបក្បែរក្បាលនាគ ជីវភាពប្រចាំថ្ងៃរបស់អ្នកស្រុកផ្សារភ្ជាប់នឹងប្រវត្តិសាស្ត្រ ១១សតវត្ស។",
+      "ស្ពានប្រាប់ទិសត្រូវបានអភិរក្ស និងដាក់បង្ហាញលើក្រដាសប្រាក់ ៥,០០០ រៀល ខណៈជីវភាពផ្សារព្រឹក វាលស្រែដើមត្នោត និងភាពរាក់ទាក់អ្នកស្រុកនៅតែរស់រវើក។",
     banknoteTop: "ក្រដាសប្រាក់ ៥,០០០ រៀល",
     banknoteSub: "រូបស្ពានកំពង់ក្ដីលើក្រដាសប្រាក់ជាតិ",
 
     districtTitle: "ឃុំទាំង ១២ និងភូមិក្នុងស្រុកជីក្រែង",
     districtLead:
-      "គ្របដណ្ដប់លើផ្ទៃដី ២,៣១៥ គ.ម² ពីដីស្រែភាគខាងជើង និងផ្លូវបុរាណសម័យអង្គរ រហូតដល់វាលទំនាបបឹងទន្លេសាប ចុចលើឃុំណាមួយដើម្បីមើលឈ្មោះភូមិទាំងអស់។",
+      "គ្របដណ្ដប់លើផ្ទៃដីប្រមាណ ២,៣៧៩.០៩ គ.ម² ពីឃុំខ្វាវ (៥៥៥.៧៣ គ.ម²) ដល់ឃុំកំពង់ក្ដី (៣១.៤៧ គ.ម²) និងបឹងទន្លេសាប ចុចលើឃុំណាមួយដើម្បីមើលឈ្មោះភូមិទាំងអស់។",
     communesFilterAll: "ឃុំទាំង ១២",
     communesFilterHeritage: "ប្រវត្តិសាស្ត្រ និងទីរួមស្រុក",
     communesFilterWater: "ស្ទឹង និងទន្លេសាប",
@@ -315,7 +320,11 @@ export const UI_TEXT = {
     officialMapCaption: "ផែនទីព្រំប្រទល់រដ្ឋបាលផ្លូវការនៃស្រុកជីក្រែង (កូដ ១៧០៤) ក្នុងខេត្តសៀមរាប (ប្រភព៖ NCDD / Wikimedia Commons CC BY-SA 4.0)។ ចុចលើផែនទីដើម្បីពង្រីកមើល។",
     officialMapZoomAria: "ពង្រីកមើលផែនទីព្រំប្រទល់រដ្ឋបាលផ្លូវការនៃស្រុកជីក្រែង",
     mapSizeTitle: "ទំហំផ្ទៃដី និងព្រំប្រទល់ស្រុក",
-    mapSizeSubtitle: "ផ្ទៃដីសរុប ២,៣១៥ គ.ម² ប្រហែល ២២% នៃខេត្តសៀមរាប មាន ១២ ឃុំ និង ១៥៥ ភូមិ។",
+    mapSizeSubtitle: "ផ្ទៃដីប្រមាណ ២,៣៧៩.០៩ គ.ម² (កូដ ១៧០៤) ចែកជា ១២ ឃុំ និង ១៥៥ ភូមិ ចម្ងាយប្រមាណ ៦០ គ.ម ពីសាលាខេត្តសៀមរាប។",
+    communeAreaTitle: "ឃុំទាំង ១២ តាមទំហំផ្ទៃដី (ពីធំទៅតូច)",
+    communeAreaNote:
+      "ផ្ទៃដីជាតួលេខប្រហាក់ប្រហែល ដកស្រង់ពី UN OCHA និងប្រកាសអន្តរក្រសួងឆ្នាំ ២០២៥ (ក្រសួងរៀបចំដែនដី និងក្រសួងមហាផ្ទៃ ទំព័រ ៣៣១-៣៣៦)។ ចុចលើឃុំណាមួយដើម្បីមើលឈ្មោះភូមិទាំងអស់។",
+    communeAreaMeta: "{area} គ.ម², {n} ភូមិ",
     mapZoneHeading: "ភូមិសាស្ត្រភូមិពីជើងទៅត្បូង",
     openGoogleMaps: "បើកក្នុង Google Maps",
     directionsSiemReap: "ផ្លូវទៅពីក្រុងសៀមរាប",
@@ -337,7 +346,8 @@ export const UI_TEXT = {
     closingQuote:
       "រាល់ប្រឡោះស្ពានថ្មផ្ទុកនូវការចងចាំ១១សតវត្ស ហើយស្នាមញញឹមអ្នកស្រុកជីក្រែងតែងស្វាគមន៍អ្នកជានិច្ច។",
     footerLocation: "កំពង់ក្ដី ខេត្តសៀមរាប ប្រទេសកម្ពុជា",
-    footerCredits: "រូបភាព៖ ហាងក្នុងស្រុក និងអ្នករួមចំណែកលើ Wikimedia Commons (CC BY / CC BY-SA)។",
+    footerCredits:
+      "ប្រភពទិន្នន័យ៖ UN OCHA ប្រកាសអន្តរក្រសួងឆ្នាំ ២០២៥ (ទំព័រ ៣៣១-៣៣៦) Gazetteer ២០២៣ សៀវភៅទិន្នន័យខេត្តសៀមរាប ២០០៩ រដ្ឋបាលខេត្តសៀមរាប (ឯកឧត្តម បណ្ឌិតសភាចារ្យ ស៊ន សំណាង) ភូមិសាស្ត្រកម្ពុជា និង Wikimedia Commons (CC BY / CC BY-SA)។",
     footerGreeting: "សូមស្វាគមន៍មកកាន់ស្រុកជីក្រែង",
     lightboxPrev: "មុន",
     lightboxNext: "បន្ទាប់",
@@ -349,53 +359,53 @@ export const DISTRICT_FACTS = [
   {
     id: "area",
     en: {
-      value: "2,315 km²",
-      label: "Second-largest district in Siem Reap",
-      detail: "About 22% of Siem Reap Province, stretching east to Kampong Thom."
+      value: "2,379.09 km²",
+      label: "Administrative Code 1704",
+      detail: "Approx. 60 km from Siem Reap Provincial Hall, stretching east to Kampong Thom."
     },
     km: {
-      value: "២,៣១៥ គ.ម²",
-      label: "ស្រុកធំលំដាប់ទី២ ក្នុងខេត្តសៀមរាប",
-      detail: "ប្រហែល ២២% នៃផ្ទៃដីខេត្តសៀមរាប លាតសន្ធឹងជាប់ព្រំប្រទល់ខេត្តកំពង់ធំ។"
+      value: "២,៣៧៩.០៩ គ.ម²",
+      label: "កូដរដ្ឋបាល ១៧០៤",
+      detail: "សាលាស្រុកស្ថិតនៅចម្ងាយប្រមាណ ៦០ គ.ម ពីសាលាខេត្តសៀមរាប ជាប់ព្រំប្រទល់កំពង់ធំ។"
     }
   },
   {
     id: "communes",
     en: {
       value: "12 Communes",
-      label: "155 rural villages",
-      detail: "Centered on Kampong Kdei town with rice, river, and heritage communities."
+      label: "155 official villages",
+      detail: "Largest is Khvav (555.73 km²); smallest is Kampong Kdei (31.47 km², 16 villages)."
     },
     km: {
       value: "១២ ឃុំ",
-      label: "១៥៥ ភូមិជនបទ",
-      detail: "មានទីរួមស្រុកកំពង់ក្ដីជាមជ្ឈមណ្ឌល ដោយមានសហគមន៍វាលស្រែ ស្ទឹង និងប្រវត្តិសាស្ត្រ។"
+      label: "១៥៥ ភូមិផ្លូវការ",
+      detail: "ឃុំធំជាងគេគឺ ឃុំខ្វាវ (៥៥៥.៧៣ គ.ម²) និងឃុំតូចជាងគេគឺ ឃុំកំពង់ក្ដី (៣១.៤៧ គ.ម²)។"
     }
   },
   {
-    id: "people",
+    id: "history-province",
     en: {
-      value: "143,300+",
-      label: "Residents and farming families",
-      detail: "Known for rice harvests, freshwater fishing, traditional prahok, and hospitality."
+      value: "1917 to 1921",
+      label: "Once Chi Kraeng Province",
+      detail: "Briefly a separate province before returning to district status (Dr. Sorn Samnang)."
     },
     km: {
-      value: "១៤៣,៣០០+ នាក់",
-      label: "ប្រជាជន និងគ្រួសារកសិករ",
-      detail: "ល្បីខាងកសិកម្មស្រូវ នេសាទត្រីទឹកសាប ធ្វើប្រហុកប្រពៃណី និងភាពរាក់ទាក់។"
+      value: "១៩១៧ ដល់ ១៩២១",
+      label: "ធ្លាប់ជាខេត្តជីក្រែង",
+      detail: "មានខេត្តជីក្រែងពីឆ្នាំ ១៩១៧ ដល់ ១៩២១ ទើបក្លាយមកជាស្រុកជីក្រែងវិញ (បណ្ឌិតសភាចារ្យ ស៊ន សំណាង)។"
     }
   },
   {
     id: "waterways",
     en: {
-      value: "Tonle Sap Basin",
-      label: "Rivers and Angkor Route 66",
-      detail: "Fed by the Chi Kraeng River and Tom Nob Mkak reservoir, crossed by ancient royal roads."
+      value: "143,300+ People",
+      label: "Chi Kraeng River to Tonle Sap",
+      detail: "Known for rice harvests, freshwater fishing, traditional prahok, and warm hospitality."
     },
     km: {
-      value: "អាងទន្លេសាប",
-      label: "ស្ទឹងជីក្រែង និងផ្លូវបុរាណ",
-      detail: "ភ្ជាប់ដោយស្ទឹងជីក្រែង និងទំនប់ម្កាក់ ព្រមទាំងផ្លូវបុរាណសម័យអង្គរឆ្លងកាត់។"
+      value: "១៤៣,៣០០+ នាក់",
+      label: "ស្ទឹងជីក្រែង និងទន្លេសាប",
+      detail: "ល្បីខាងកសិកម្មស្រូវ នេសាទត្រីទឹកសាប ធ្វើប្រហុកប្រពៃណី និងភាពរាក់ទាក់។"
     }
   }
 ];
@@ -437,243 +447,255 @@ export const DISTRICT_BORDERS = [
 
 export const DISTRICT_ZONES = [
   {
-    share: 35,
-    enLabel: "Northern Uplands & Reservoirs (35%)",
-    kmLabel: "តំបន់ភាគខាងជើង និងអាងទឹក (៣៥%)",
-    enCommunes: "Khvav, Pongro Leu, Ruessei Lok, Kouk Thlok Leu",
-    kmCommunes: "ខ្វាវ ពង្រលើ ឫស្សីលក គោកធ្លកលើ"
+    share: 53.4,
+    enLabel: "Northern Uplands & Reservoirs (53.4%, 1,271 km²)",
+    kmLabel: "តំបន់ភាគខាងជើង និងអាងទឹក (៥៣.៤%, ១,២៧១ គ.ម²)",
+    enCommunes: "Khvav, Pongro Leu, Kouk Thlok Leu, Ruessei Lok",
+    kmCommunes: "ខ្វាវ ពង្រលើ គោកធ្លកលើ ឫស្សីលក"
   },
   {
-    share: 35,
-    enLabel: "Central Highway 6 Towns & Heritage (35%)",
-    kmLabel: "ទីរួមស្រុកផ្លូវជាតិលេខ៦ និងបេតិកភណ្ឌ (៣៥%)",
-    enCommunes: "Sangvaeuy, Kouk Thlok Kraom, Kampong Kdei, Pongro Kraom",
-    kmCommunes: "សង្វើយ គោកធ្លកក្រោម កំពង់ក្ដី ពង្រក្រោម"
+    share: 30.7,
+    enLabel: "Southern Rivers, Farms & Tonle Sap (30.7%, 730 km²)",
+    kmLabel: "ដងស្ទឹង វាលស្រែ និងទន្លេសាបភាគខាងត្បូង (៣០.៧%, ៧៣០ គ.ម²)",
+    enCommunes: "Anlong Samnar, Spean Tnaot, Lveaeng Ruessei, Chi Kraeng",
+    kmCommunes: "អន្លង់សំណរ ស្ពានត្នោត ល្វែងឫស្សី ជីក្រែង"
   },
   {
-    share: 30,
-    enLabel: "Southern Rivers, Farms & Tonle Sap (30%)",
-    kmLabel: "ដងស្ទឹង វាលស្រែ និងទន្លេសាបភាគខាងត្បូង (៣០%)",
-    enCommunes: "Chi Kraeng, Anlong Samnar, Spean Tnaot, Lveaeng Ruessei",
-    kmCommunes: "ជីក្រែង អន្លង់សំណរ ស្ពានត្នោត ល្វែងឫស្សី"
+    share: 15.9,
+    enLabel: "Central Highway 6 Towns & Heritage (15.9%, 378 km²)",
+    kmLabel: "ទីរួមស្រុកផ្លូវជាតិលេខ៦ និងបេតិកភណ្ឌ (១៥.៩%, ៣៧៨ គ.ម²)",
+    enCommunes: "Kouk Thlok Kraom, Pongro Kraom, Sangvaeuy, Kampong Kdei",
+    kmCommunes: "គោកធ្លកក្រោម ពង្រក្រោម សង្វើយ កំពង់ក្ដី"
   }
 ];
 
 export const DISTRICT_COMMUNES = [
   {
     id: "kampong-kdei",
+    areaKm2: 31.47,
     group: "heritage",
     mapPin: "commune-kampong-kdei",
     photo: "https://commons.wikimedia.org/wiki/Special:FilePath/Kampong_Kdei_morning_-_panoramio.jpg?width=900",
     en: {
       name: "Kampong Kdei",
       khmer: "កំពង់ក្ដី",
-      role: "District Capital & Spean Praptos, 16 Villages",
-      desc: "Historic market town along National Highway 6 hosting the 11th-century Spean Praptos bridge (Rumloung Village), Phsar Kampong Kdei, Kampong Kdei High School, Wat Kampong Kdei, and Gallery Coffee & Bakery."
+      role: "District Capital, 31.47 km², 16 Villages",
+      desc: "Smallest commune by area yet the bustling district capital along National Highway 6, hosting 11th-century Spean Praptos (Rumloung Village), Phsar Kampong Kdei, Kampong Kdei High School, Wat Kampong Kdei, and Gallery Coffee & Bakery."
     },
     km: {
       name: "កំពង់ក្ដី",
       khmer: "Kampong Kdei",
-      role: "ទីរួមស្រុកជីក្រែង និងស្ពានប្រាប់ទិស ១៦ ភូមិ",
-      desc: "ទីរួមស្រុកជីក្រែងតាមផ្លូវជាតិលេខ៦ ដែលជាទីតាំងស្ពានប្រាប់ទិស (ភូមិរំលោង) ផ្សារកំពង់ក្ដី វិទ្យាល័យកំពង់ក្ដី វត្តកំពង់ក្ដី និងហ្គាឡឺរី កាហ្វេ។"
+      role: "ទីរួមស្រុកជីក្រែង ៣១.៤៧ គ.ម² ១៦ ភូមិ",
+      desc: "ឃុំមានផ្ទៃដីតូចជាងគេក្នុងស្រុក (៣១.៤៧ គ.ម²) ប៉ុន្តែជាទីរួមស្រុកជីក្រែងដ៏មមាញឹក មានស្ពានប្រាប់ទិស (ភូមិរំលោង) ផ្សារកំពង់ក្ដី វិទ្យាល័យកំពង់ក្ដី វត្តកំពង់ក្ដី និងហ្គាឡឺរី កាហ្វេ។"
     }
   },
   {
     id: "kouk-thlok-kraom",
+    areaKm2: 133.28,
     group: "rural",
     mapPin: "commune-kouk-thlok-kraom",
     photo: "https://commons.wikimedia.org/wiki/Special:FilePath/Chi_Kraeng_District_1.jpg?width=900",
     en: {
       name: "Kouk Thlok Kraom",
       khmer: "គោកធ្លកក្រោម",
-      role: "Western Highway 6 Rice Plains, 18 Villages",
-      desc: "Largest commune by village count (18 villages including Thmei, Krabei Riel, Kampong Mkak, and Boeng Thum), stretching west of Kampong Kdei across broad rice fields."
+      role: "Western Rice Plains, 133.28 km², 18 Villages",
+      desc: "Most villages in the district (18 villages including Thmei, Krabei Riel, Kampong Mkak, and Boeng Thum), spanning 133.28 km² west of Kampong Kdei along Highway 6."
     },
     km: {
       name: "គោកធ្លកក្រោម",
       khmer: "Kouk Thlok Kraom",
-      role: "វាលស្រែភាគខាងលិចកំពង់ក្ដី ១៨ ភូមិ",
-      desc: "ឃុំមានភូមិច្រើនជាងគេក្នុងស្រុក (១៨ ភូមិ រួមមាន ភូមិថ្មី ក្របីរៀល កំពង់ម្កាក់ និងបឹងធំ) ស្ថិតនៅភាគខាងលិចទីរួមស្រុកកំពង់ក្ដីតាមផ្លូវជាតិលេខ៦។"
+      role: "វាលស្រែភាគខាងលិច ១៣៣.២៨ គ.ម² ១៨ ភូមិ",
+      desc: "ឃុំមានភូមិច្រើនជាងគេក្នុងស្រុក (១៨ ភូមិ លើផ្ទៃដី ១៣៣.២៨ គ.ម² រួមមាន ភូមិថ្មី ក្របីរៀល កំពង់ម្កាក់ និងបឹងធំ) ស្ថិតនៅភាគខាងលិចកំពង់ក្ដីតាមផ្លូវជាតិលេខ៦។"
     }
   },
   {
     id: "chi-kraeng",
+    areaKm2: 66.7,
     group: "water",
     mapPin: "commune-chi-kraeng",
     photo: "https://commons.wikimedia.org/wiki/Special:FilePath/Chi_Kraeng,_Cambodia_-_panoramio.jpg?width=900",
     en: {
       name: "Chi Kraeng",
       khmer: "ជីក្រែង",
-      role: "Namesake Riverside Commune, 14 Villages",
+      role: "Riverside Commune, 66.70 km², 14 Villages",
       desc: "Southwest riverside timber stilt villages beneath sugar palms along the Chi Kraeng River, home to Wat Chi Kraeng Primary School, Wat Chi Kraeng (Pring Village), and Wat Kandal (Beng Village)."
     },
     km: {
       name: "ជីក្រែង",
       khmer: "Chi Kraeng",
-      role: "ឃុំដងស្ទឹងជីក្រែង ១៤ ភូមិ",
+      role: "ឃុំដងស្ទឹងជីក្រែង ៦៦.៧០ គ.ម² ១៤ ភូមិ",
       desc: "ភូមិផ្ទះឈើខ្ពស់ៗតាមដងស្ទឹងជីក្រែងភាគនិរតី សាលាបឋមសិក្សាវត្តជីក្រែង វត្តជីក្រែងនៅភូមិព្រីង និងវត្តកណ្ដាលនៅភូមិបេង។"
     }
   },
   {
     id: "anlong-samnar",
+    areaKm2: 278.43,
     group: "water",
     mapPin: "commune-anlong-samnar",
     photo: "https://commons.wikimedia.org/wiki/Special:FilePath/Houses_on_the_water_in_Kampong_Phlouk.jpg?width=900",
     en: {
       name: "Anlong Samnar",
       khmer: "អន្លង់សំណរ",
-      role: "Tonle Sap Lake Gateway, 16 Villages",
-      desc: "Southwestern lake-edge fishing villages bordering the Tonle Sap wetlands and Wat Anlong Samnar, renowned for seasonal freshwater harvests and traditional prahok making."
+      role: "Tonle Sap Gateway, 278.43 km², 16 Villages",
+      desc: "Third-largest commune (278.43 km²) with southwestern lake-edge fishing villages bordering the Tonle Sap wetlands and Wat Anlong Samnar, renowned for seasonal freshwater harvests and traditional prahok."
     },
     km: {
       name: "អន្លង់សំណរ",
       khmer: "Anlong Samnar",
-      role: "ច្រកបឹងទន្លេសាប ១៦ ភូមិ",
-      desc: "ភូមិនេសាទភាគនិរតីជាប់វាលទំនាបបឹងទន្លេសាប និងវត្តអន្លង់សំណរ ល្បីខាងនេសាទត្រីទឹកសាប និងការធ្វើប្រហុកប្រពៃណី។"
+      role: "ច្រកបឹងទន្លេសាប ២៧៨.៤៣ គ.ម² ១៦ ភូមិ",
+      desc: "ឃុំធំលំដាប់ទី៣ (២៧៨.៤៣ គ.ម²) មានភូមិនេសាទជាប់វាលទំនាបបឹងទន្លេសាប និងវត្តអន្លង់សំណរ ល្បីខាងនេសាទត្រីទឹកសាប និងការធ្វើប្រហុកប្រពៃណី។"
     }
   },
   {
     id: "khvav",
+    areaKm2: 555.73,
     group: "heritage",
     mapPin: "commune-khvav",
     photo: "https://commons.wikimedia.org/wiki/Special:FilePath/2014-Cambodge_Spean_preah_Toe%C3%BBs_(12).jpg?width=900",
     en: {
       name: "Khvav",
       khmer: "ខ្វាវ",
-      role: "Spean Ta Ong & Ancient Royal Road, 10 Villages",
-      desc: "Northeastern heritage commune along Angkor’s eastern Royal Road, home to the ancient 70-meter Spean Ta Ong stone bridge (Chong Spean Village), Preah Theat Khvav, Wat Chas, and Po Ring Secondary School."
+      role: "Largest Commune, 555.73 km², 10 Villages",
+      desc: "Largest commune in Chi Kraeng (555.73 km²) along Angkor’s eastern Royal Road, home to the ancient 70-meter Spean Ta Ong stone bridge (Chong Spean Village), Preah Theat Khvav, Wat Chas, and Po Ring Secondary School."
     },
     km: {
       name: "ខ្វាវ",
       khmer: "Khvav",
-      role: "ស្ពានតាអុង និងផ្លូវបុរាណ ១០ ភូមិ",
-      desc: "ឃុំបេតិកភណ្ឌភាគឦសានលើផ្លូវហ្លួងបុរាណសម័យអង្គរ ដែលមានស្ពានតាអុងប្រវែងជាង ៧០ ម៉ែត្រ (ភូមិចុងស្ពាន) ព្រះធាតុខ្វាវ វត្តចាស់ និងអនុវិទ្យាល័យពោធិ៍រីង។"
+      role: "ឃុំធំជាងគេក្នុងស្រុក ៥៥៥.៧៣ គ.ម² ១០ ភូមិ",
+      desc: "ឃុំធំជាងគេក្នុងស្រុកជីក្រែង (៥៥៥.៧៣ គ.ម²) លើផ្លូវហ្លួងបុរាណសម័យអង្គរ ដែលមានស្ពានតាអុងប្រវែងជាង ៧០ ម៉ែត្រ (ភូមិចុងស្ពាន) ព្រះធាតុខ្វាវ វត្តចាស់ និងអនុវិទ្យាល័យពោធិ៍រីង។"
     }
   },
   {
     id: "kouk-thlok-leu",
+    areaKm2: 214.24,
     group: "water",
     mapPin: "commune-kouk-thlok-leu",
     photo: "https://commons.wikimedia.org/wiki/Special:FilePath/West_Baray_Reservoir.jpg?width=900",
     en: {
       name: "Kouk Thlok Leu",
       khmer: "គោកធ្លកលើ",
-      role: "Tom Nob Mkak Reservoir & Plains, 13 Villages",
-      desc: "Directly north of Kampong Kdei, home to Tom Nob Mkak irrigation reservoir (Mkak Village), lakeside picnic huts, wide rice paddies, and towering sugar palms."
+      role: "Tom Nob Mkak, 214.24 km², 13 Villages",
+      desc: "Fourth-largest commune (214.24 km²) directly north of Kampong Kdei, home to Tom Nob Mkak irrigation reservoir (Mkak Village), lakeside picnic huts, wide rice paddies, and towering sugar palms."
     },
     km: {
       name: "គោកធ្លកលើ",
       khmer: "Kouk Thlok Leu",
-      role: "ទំនប់ម្កាក់ និងវាលស្រែភាគខាងជើង ១៣ ភូមិ",
-      desc: "ស្ថិតនៅភាគខាងជើងកំពង់ក្ដី ជាទីតាំងទំនប់ម្កាក់ (ភូមិម្កាក់) ដែលមានកញ្ចុះកម្សាន្តមាត់ទឹក វាលស្រែធំទូលាយ និងដើមត្នោតខ្ពស់ៗ។"
+      role: "ទំនប់ម្កាក់ ២១៤.២៤ គ.ម² ១៣ ភូមិ",
+      desc: "ឃុំធំលំដាប់ទី៤ (២១៤.២៤ គ.ម²) ភាគខាងជើងកំពង់ក្ដី ជាទីតាំងទំនប់ម្កាក់ (ភូមិម្កាក់) ដែលមានកញ្ចុះកម្សាន្តមាត់ទឹក វាលស្រែធំទូលាយ និងដើមត្នោតខ្ពស់ៗ។"
     }
   },
   {
     id: "lveaeng-ruessei",
+    areaKm2: 190.85,
     group: "rural",
     mapPin: "commune-lveaeng-ruessei",
     photo: "https://commons.wikimedia.org/wiki/Special:FilePath/Cambodia-Palm_sugar-02-2007-gje.jpg?width=900",
     en: {
       name: "Lveaeng Ruessei",
       khmer: "ល្វែងឫស្សី",
-      role: "Southeastern Farms & Crafts, 13 Villages",
-      desc: "Southeastern Highway 6 commune bordering Stoung District in Kampong Thom, known for shaded bamboo groves, sugar-palm groves, family orchards, and seasonal farming."
+      role: "Southeastern Farms, 190.85 km², 13 Villages",
+      desc: "Southeastern Highway 6 commune (190.85 km²) bordering Stoung District in Kampong Thom, known for shaded bamboo groves, sugar-palm groves, family orchards, and seasonal farming."
     },
     km: {
       name: "ល្វែងឫស្សី",
       khmer: "Lveaeng Ruessei",
-      role: "ជនបទភាគអាគ្នេយ៍ ១៣ ភូមិ",
-      desc: "ឃុំភាគអាគ្នេយ៍តាមផ្លូវជាតិលេខ៦ ជាប់ស្រុកស្ទោង ខេត្តកំពង់ធំ ល្បីដោយគុម្ពឫស្សី ដើមត្នោត ចម្ការគ្រួសារ និងកសិកម្មស្រូវ។"
+      role: "ជនបទភាគអាគ្នេយ៍ ១៩០.៨៥ គ.ម² ១៣ ភូមិ",
+      desc: "ឃុំភាគអាគ្នេយ៍តាមផ្លូវជាតិលេខ៦ (១៩០.៨៥ គ.ម²) ជាប់ស្រុកស្ទោង ខេត្តកំពង់ធំ ល្បីដោយគុម្ពឫស្សី ដើមត្នោត ចម្ការគ្រួសារ និងកសិកម្មស្រូវ។"
     }
   },
   {
     id: "pongro-kraom",
+    areaKm2: 124.89,
     group: "rural",
     mapPin: "commune-pongro-kraom",
     photo: "https://commons.wikimedia.org/wiki/Special:FilePath/Cambodia_Rice_Fields_(9728057191).jpg?width=900",
     en: {
       name: "Pongro Kraom",
       khmer: "ពង្រក្រោម",
-      role: "Eastern Rice Plains & Canals, 13 Villages",
-      desc: "Fertile agricultural villages east-northeast of Kampong Kdei (including Pongro 1, Pongro 2, and Sambour) lined with irrigation canals and seasonal paddy fields."
+      role: "Eastern Rice Plains, 124.89 km², 13 Villages",
+      desc: "Fertile agricultural villages (124.89 km²) east-northeast of Kampong Kdei including Pongro 1, Pongro 2, and Sambour, lined with irrigation canals and seasonal paddy fields."
     },
     km: {
       name: "ពង្រក្រោម",
       khmer: "Pongro Kraom",
-      role: "វាលស្រែ និងប្រឡាយភាគខាងកើត ១៣ ភូមិ",
-      desc: "សហគមន៍កសិកម្មភាគឦសានក្បែរកំពង់ក្ដី (រួមមានភូមិពង្រ ១ ពង្រ ២ និងសំបួរ) សម្បូរប្រឡាយទឹក និងដំណាំស្រូវ។"
+      role: "វាលស្រែភាគខាងកើត ១២៤.៨៩ គ.ម² ១៣ ភូមិ",
+      desc: "សហគមន៍កសិកម្មភាគឦសានក្បែរកំពង់ក្ដី (១២៤.៨៩ គ.ម² រួមមានភូមិពង្រ ១ ពង្រ ២ និងសំបួរ) សម្បូរប្រឡាយទឹក និងដំណាំស្រូវ។"
     }
   },
   {
     id: "pongro-leu",
+    areaKm2: 385.85,
     group: "rural",
     mapPin: "commune-pongro-leu",
     photo: "https://commons.wikimedia.org/wiki/Special:FilePath/House_1_-_panoramio.jpg?width=900",
     en: {
       name: "Pongro Leu",
       khmer: "ពង្រលើ",
-      role: "Northern Villages & High School, 10 Villages",
-      desc: "Welcoming north-northeastern settlements of raised Khmer timber stilt houses, village pagodas, and Hun Sen Pongro Leu High School serving surrounding communes."
+      role: "2nd-Largest Commune, 385.85 km², 10 Villages",
+      desc: "Second-largest commune in Chi Kraeng (385.85 km²), featuring raised Khmer timber stilt houses, village pagodas, and Hun Sen Pongro Leu High School serving northern communes."
     },
     km: {
       name: "ពង្រលើ",
       khmer: "Pongro Leu",
-      role: "ភូមិផ្ទះឈើ និងវិទ្យាល័យពង្រលើ ១០ ភូមិ",
-      desc: "ភូមិភាគជើងឈៀងកើតដែលមានផ្ទះឈើខ្ពស់ៗប្រពៃណីខ្មែរ វត្តអារាម និងវិទ្យាល័យ ហ៊ុន សែន ពង្រលើ បម្រើសិស្សានុសិស្សក្នុងតំបន់។"
+      role: "ឃុំធំលំដាប់ទី២ ៣៨៥.៨៥ គ.ម² ១០ ភូមិ",
+      desc: "ឃុំធំលំដាប់ទី២ ក្នុងស្រុកជីក្រែង (៣៨៥.៨៥ គ.ម²) មានផ្ទះឈើខ្ពស់ៗប្រពៃណីខ្មែរ វត្តអារាម និងវិទ្យាល័យ ហ៊ុន សែន ពង្រលើ បម្រើសិស្សានុសិស្សក្នុងតំបន់។"
     }
   },
   {
     id: "ruessei-lok",
+    areaKm2: 115.32,
     group: "rural",
     mapPin: "commune-ruessei-lok",
     photo: "https://commons.wikimedia.org/wiki/Special:FilePath/House_2_-_panoramio.jpg?width=900",
     en: {
       name: "Ruessei Lok",
       khmer: "ឫស្សីលក",
-      role: "Northwestern Countryside, 8 Villages",
-      desc: "Spacious northwestern farmlands, timber family homesteads, Chamroeun Rath Primary School, and quiet woodland edges with cool morning breezes."
+      role: "Northwestern Plains, 115.32 km², 8 Villages",
+      desc: "Spacious northwestern farmlands (115.32 km²), timber family homesteads, Chamroeun Rath Primary School, and quiet woodland edges with cool morning breezes."
     },
     km: {
       name: "ឫស្សីលក",
       khmer: "Ruessei Lok",
-      role: "ជនបទភាគពាយ័ព្យ ៨ ភូមិ",
-      desc: "វាលស្រែធំទូលាយភាគពាយ័ព្យ ផ្ទះឈើជនបទ សាលាបឋមសិក្សាចំរើនរដ្ឋ និងខ្យល់ព្រឹកត្រជាក់ស្រស់ថ្លា។"
+      role: "ជនបទភាគពាយ័ព្យ ១១៥.៣២ គ.ម² ៨ ភូមិ",
+      desc: "វាលស្រែធំទូលាយភាគពាយ័ព្យ (១១៥.៣២ គ.ម²) ផ្ទះឈើជនបទ សាលាបឋមសិក្សាចំរើនរដ្ឋ និងខ្យល់ព្រឹកត្រជាក់ស្រស់ថ្លា។"
     }
   },
   {
     id: "sangvaeuy",
+    areaKm2: 88.02,
     group: "rural",
     mapPin: "commune-sangvaeuy",
     photo: "https://commons.wikimedia.org/wiki/Special:FilePath/Chi_Kraeng_District_2.jpg?width=900",
     en: {
       name: "Sangvaeuy",
       khmer: "សង្វើយ",
-      role: "Western Highway 6 Gateway, 9 Villages",
-      desc: "Expansive green rice plains along the western approach from Soutr Nikom toward Kampong Kdei, dotted with sugar palms and tranquil farming villages."
+      role: "Western Gateway, 88.02 km², 9 Villages",
+      desc: "Expansive green rice plains (88.02 km²) along the western approach from Soutr Nikom toward Kampong Kdei, dotted with sugar palms and tranquil farming villages."
     },
     km: {
       name: "សង្វើយ",
       khmer: "Sangvaeuy",
-      role: "ច្រកផ្លូវជាតិលេខ៦ ភាគខាងលិច ៩ ភូមិ",
-      desc: "វាលស្រែខៀវស្រងាត់ភាគលិចឈៀងជើង តភ្ជាប់ពីស្រុកសូទ្រនិគមមកកាន់ទីរួមស្រុកកំពង់ក្ដី អមដោយដើមត្នោត និងភូមិកសិកម្ម។"
+      role: "ច្រកភាគខាងលិច ៨៨.០២ គ.ម² ៩ ភូមិ",
+      desc: "វាលស្រែខៀវស្រងាត់ភាគលិចឈៀងជើង (៨៨.០២ គ.ម²) តភ្ជាប់ពីស្រុកសូទ្រនិគមមកកាន់ទីរួមស្រុកកំពង់ក្ដី អមដោយដើមត្នោត និងភូមិកសិកម្ម។"
     }
   },
   {
     id: "spean-tnaot",
+    areaKm2: 194.24,
     group: "rural",
     mapPin: "commune-spean-tnaot",
     photo: "https://commons.wikimedia.org/wiki/Special:FilePath/Cambodia_Rice_Fields_(9731295674).jpg?width=900",
     en: {
       name: "Spean Tnaot",
       khmer: "ស្ពានត្នោត",
-      role: "Southeastern Highway 6 Villages, 15 Villages",
-      desc: "Fertile agricultural villages just southeast of Kampong Kdei along National Highway 6, hosting Spean Tnaot Secondary & Primary School and sugar-palm farm lanes."
+      role: "Highway 6 Farms, 194.24 km², 15 Villages",
+      desc: "Fifth-largest commune (194.24 km²) just southeast of Kampong Kdei along National Highway 6, hosting Spean Tnaot Secondary & Primary School and sugar-palm farm lanes."
     },
     km: {
       name: "ស្ពានត្នោត",
       khmer: "Spean Tnaot",
-      role: "ភូមិផ្លូវជាតិលេខ៦ ភាគអាគ្នេយ៍ ១៥ ភូមិ",
-      desc: "ភូមិកសិកម្មស្ថិតនៅភាគត្បូងឈៀងកើតកំពង់ក្ដីតាមផ្លូវជាតិលេខ៦ ដែលមានអនុវិទ្យាល័យ និងសាលាបឋមសិក្សាស្ពានត្នោត និងវាលស្រែដើមត្នោត។"
+      role: "ផ្លូវជាតិលេខ៦ ភាគអាគ្នេយ៍ ១៩៤.២៤ គ.ម² ១៥ ភូមិ",
+      desc: "ឃុំធំលំដាប់ទី៥ (១៩៤.២៤ គ.ម²) ភាគត្បូងឈៀងកើតកំពង់ក្ដីតាមផ្លូវជាតិលេខ៦ ដែលមានអនុវិទ្យាល័យ និងសាលាបឋមសិក្សាស្ពានត្នោត និងវាលស្រែដើមត្នោត។"
     }
   }
 ];
@@ -1663,11 +1685,11 @@ export const MAP_PINS = {
   // Real District & Verified Landmarks
   district: {
     group: "landmarks",
-    tabEn: "Full District (2,315 km²)",
-    tabKm: "ស្រុកជីក្រែងទាំងមូល (២,៣១៥ គ.ម²)",
-    labelEn: "Chi Kraeng District Footprint (12 Communes, 155 Villages)",
-    labelKm: "ផ្ទៃដីស្រុកជីក្រែងទាំងមូល (១២ ឃុំ ១៥៥ ភូមិ)",
-    coords: "2,315 km², 13.1297° N, 104.3392° E, Siem Reap Province",
+    tabEn: "Full District (2,379 km²)",
+    tabKm: "ស្រុកជីក្រែងទាំងមូល (២,៣៧៩ គ.ម²)",
+    labelEn: "Chi Kraeng District Footprint (Code 1704, 12 Communes, 155 Villages)",
+    labelKm: "ផ្ទៃដីស្រុកជីក្រែងទាំងមូល (កូដ ១៧០៤, ១២ ឃុំ ១៥៥ ភូមិ)",
+    coords: "Approx. 2,379.09 km², 60 km from Siem Reap Provincial Hall, 13.1297° N, 104.3392° E",
     embed: "https://maps.google.com/maps?q=Chi+Kraeng+District,+Siem+Reap,+Cambodia&t=&z=11&ie=UTF8&iwloc=&output=embed",
     external: "https://www.google.com/maps/search/?api=1&query=Chi+Kraeng+District+Siem+Reap+Cambodia"
   },
@@ -1732,13 +1754,13 @@ export const MAP_PINS = {
     external: "https://www.google.com/maps/search/?api=1&query=Tom+Nob+Mkak+Chi+Kraeng+Siem+Reap+Cambodia"
   },
 
-  // All 12 Communes (Exact Verified GPS Coordinates from Wikidata / NCDD)
+  // All 12 Communes (Exact Verified GPS Coordinates + 2025 Official Areas)
   "commune-kampong-kdei": {
     group: "communes",
     tabEn: "Kampong Kdei",
     tabKm: "ឃុំកំពង់ក្ដី",
-    labelEn: "Kampong Kdei Commune (Code 170403, 16 Villages)",
-    labelKm: "ឃុំកំពង់ក្ដី (កូដ ១៧០៤០៣, ១៦ ភូមិ)",
+    labelEn: "Kampong Kdei Commune (Code 170403, 31.47 km², 16 Villages)",
+    labelKm: "ឃុំកំពង់ក្ដី (កូដ ១៧០៤០៣, ៣១.៤៧ គ.ម², ១៦ ភូមិ)",
     coords: "13.1208° N, 104.3493° E, Chi Kraeng District",
     embed: "https://maps.google.com/maps?q=13.1208,104.3493&t=&z=13&ie=UTF8&iwloc=&output=embed",
     external: "https://www.google.com/maps/search/?api=1&query=13.1208,104.3493"
@@ -1747,8 +1769,8 @@ export const MAP_PINS = {
     group: "communes",
     tabEn: "Kouk Thlok Kraom",
     tabKm: "ឃុំគោកធ្លកក្រោម",
-    labelEn: "Kouk Thlok Kraom Commune (Code 170405, 18 Villages)",
-    labelKm: "ឃុំគោកធ្លកក្រោម (កូដ ១៧០៤០៥, ១៨ ភូមិ)",
+    labelEn: "Kouk Thlok Kraom Commune (Code 170405, 133.28 km², 18 Villages)",
+    labelKm: "ឃុំគោកធ្លកក្រោម (កូដ ១៧០៤០៥, ១៣៣.២៨ គ.ម², ១៨ ភូមិ)",
     coords: "13.1442° N, 104.2879° E, Chi Kraeng District",
     embed: "https://maps.google.com/maps?q=13.1442,104.2879&t=&z=13&ie=UTF8&iwloc=&output=embed",
     external: "https://www.google.com/maps/search/?api=1&query=13.1442,104.2879"
@@ -1757,8 +1779,8 @@ export const MAP_PINS = {
     group: "communes",
     tabEn: "Kouk Thlok Leu",
     tabKm: "ឃុំគោកធ្លកលើ",
-    labelEn: "Kouk Thlok Leu Commune (Code 170406, 13 Villages)",
-    labelKm: "ឃុំគោកធ្លកលើ (កូដ ១៧០៤០៦, ១៣ ភូមិ)",
+    labelEn: "Kouk Thlok Leu Commune (Code 170406, 214.24 km², 13 Villages)",
+    labelKm: "ឃុំគោកធ្លកលើ (កូដ ១៧០៤០៦, ២១៤.២៤ គ.ម², ១៣ ភូមិ)",
     coords: "13.2077° N, 104.3438° E, Chi Kraeng District",
     embed: "https://maps.google.com/maps?q=13.2077,104.3438&t=&z=13&ie=UTF8&iwloc=&output=embed",
     external: "https://www.google.com/maps/search/?api=1&query=13.2077,104.3438"
@@ -1767,8 +1789,8 @@ export const MAP_PINS = {
     group: "communes",
     tabEn: "Chi Kraeng",
     tabKm: "ឃុំជីក្រែង",
-    labelEn: "Chi Kraeng Commune (Code 170402, 14 Villages)",
-    labelKm: "ឃុំជីក្រែង (កូដ ១៧០៤០២, ១៤ ភូមិ)",
+    labelEn: "Chi Kraeng Commune (Code 170402, 66.70 km², 14 Villages)",
+    labelKm: "ឃុំជីក្រែង (កូដ ១៧០៤០២, ៦៦.៧០ គ.ម², ១៤ ភូមិ)",
     coords: "13.0874° N, 104.2642° E, Chi Kraeng District",
     embed: "https://maps.google.com/maps?q=13.0874,104.2642&t=&z=13&ie=UTF8&iwloc=&output=embed",
     external: "https://www.google.com/maps/search/?api=1&query=13.0874,104.2642"
@@ -1777,8 +1799,8 @@ export const MAP_PINS = {
     group: "communes",
     tabEn: "Anlong Samnar",
     tabKm: "ឃុំអន្លង់សំណរ",
-    labelEn: "Anlong Samnar Commune (Code 170401, 16 Villages)",
-    labelKm: "ឃុំអន្លង់សំណរ (កូដ ១៧០៤០១, ១៦ ភូមិ)",
+    labelEn: "Anlong Samnar Commune (Code 170401, 278.43 km², 16 Villages)",
+    labelKm: "ឃុំអន្លង់សំណរ (កូដ ១៧០៤០១, ២៧៨.៤៣ គ.ម², ១៦ ភូមិ)",
     coords: "12.9586° N, 104.2223° E, Tonle Sap Basin",
     embed: "https://maps.google.com/maps?q=12.9586,104.2223&t=&z=13&ie=UTF8&iwloc=&output=embed",
     external: "https://www.google.com/maps/search/?api=1&query=12.9586,104.2223"
@@ -1787,8 +1809,8 @@ export const MAP_PINS = {
     group: "communes",
     tabEn: "Khvav",
     tabKm: "ឃុំខ្វាវ",
-    labelEn: "Khvav Commune (Code 170404, 10 Villages)",
-    labelKm: "ឃុំខ្វាវ (កូដ ១៧០៤០៤, ១០ ភូមិ)",
+    labelEn: "Khvav Commune (Code 170404, 555.73 km², 10 Villages)",
+    labelKm: "ឃុំខ្វាវ (កូដ ១៧០៤០៤, ៥៥៥.៧៣ គ.ម², ១០ ភូមិ)",
     coords: "13.4290° N, 104.5054° E, Northeastern Chi Kraeng",
     embed: "https://maps.google.com/maps?q=13.4290,104.5054&t=&z=13&ie=UTF8&iwloc=&output=embed",
     external: "https://www.google.com/maps/search/?api=1&query=13.4290,104.5054"
@@ -1797,8 +1819,8 @@ export const MAP_PINS = {
     group: "communes",
     tabEn: "Lveaeng Ruessei",
     tabKm: "ឃុំល្វែងឫស្សី",
-    labelEn: "Lveaeng Ruessei Commune (Code 170407, 13 Villages)",
-    labelKm: "ឃុំល្វែងឫស្សី (កូដ ១៧០៤០៧, ១៣ ភូមិ)",
+    labelEn: "Lveaeng Ruessei Commune (Code 170407, 190.85 km², 13 Villages)",
+    labelKm: "ឃុំល្វែងឫស្សី (កូដ ១៧០៤០៧, ១៩០.៨៥ គ.ម², ១៣ ភូមិ)",
     coords: "13.0646° N, 104.4317° E, Southeastern Chi Kraeng",
     embed: "https://maps.google.com/maps?q=13.0646,104.4317&t=&z=13&ie=UTF8&iwloc=&output=embed",
     external: "https://www.google.com/maps/search/?api=1&query=13.0646,104.4317"
@@ -1807,8 +1829,8 @@ export const MAP_PINS = {
     group: "communes",
     tabEn: "Pongro Kraom",
     tabKm: "ឃុំពង្រក្រោម",
-    labelEn: "Pongro Kraom Commune (Code 170408, 13 Villages)",
-    labelKm: "ឃុំពង្រក្រោម (កូដ ១៧០៤០៨, ១៣ ភូមិ)",
+    labelEn: "Pongro Kraom Commune (Code 170408, 124.89 km², 13 Villages)",
+    labelKm: "ឃុំពង្រក្រោម (កូដ ១៧០៤០៨, ១២៤.៨៩ គ.ម², ១៣ ភូមិ)",
     coords: "13.1589° N, 104.4032° E, Chi Kraeng District",
     embed: "https://maps.google.com/maps?q=13.1589,104.4032&t=&z=13&ie=UTF8&iwloc=&output=embed",
     external: "https://www.google.com/maps/search/?api=1&query=13.1589,104.4032"
@@ -1817,8 +1839,8 @@ export const MAP_PINS = {
     group: "communes",
     tabEn: "Pongro Leu",
     tabKm: "ឃុំពង្រលើ",
-    labelEn: "Pongro Leu Commune (Code 170409, 10 Villages)",
-    labelKm: "ឃុំពង្រលើ (កូដ ១៧០៤០៩, ១០ ភូមិ)",
+    labelEn: "Pongro Leu Commune (Code 170409, 385.85 km², 10 Villages)",
+    labelKm: "ឃុំពង្រលើ (កូដ ១៧០៤០៩, ៣៨៥.៨៥ គ.ម², ១០ ភូមិ)",
     coords: "13.2866° N, 104.4111° E, Northern Chi Kraeng",
     embed: "https://maps.google.com/maps?q=13.2866,104.4111&t=&z=13&ie=UTF8&iwloc=&output=embed",
     external: "https://www.google.com/maps/search/?api=1&query=13.2866,104.4111"
@@ -1827,8 +1849,8 @@ export const MAP_PINS = {
     group: "communes",
     tabEn: "Ruessei Lok",
     tabKm: "ឃុំឫស្សីលក",
-    labelEn: "Ruessei Lok Commune (Code 170410, 8 Villages)",
-    labelKm: "ឃុំឫស្សីលក (កូដ ១៧០៤១០, ៨ ភូមិ)",
+    labelEn: "Ruessei Lok Commune (Code 170410, 115.32 km², 8 Villages)",
+    labelKm: "ឃុំឫស្សីលក (កូដ ១៧០៤១០, ១១៥.៣២ គ.ម², ៨ ភូមិ)",
     coords: "13.2221° N, 104.2106° E, Northwestern Chi Kraeng",
     embed: "https://maps.google.com/maps?q=13.2221,104.2106&t=&z=13&ie=UTF8&iwloc=&output=embed",
     external: "https://www.google.com/maps/search/?api=1&query=13.2221,104.2106"
@@ -1837,8 +1859,8 @@ export const MAP_PINS = {
     group: "communes",
     tabEn: "Sangvaeuy",
     tabKm: "ឃុំសង្វើយ",
-    labelEn: "Sangvaeuy Commune (Code 170411, 9 Villages)",
-    labelKm: "ឃុំសង្វើយ (កូដ ១៧០៤១១, ៩ ភូមិ)",
+    labelEn: "Sangvaeuy Commune (Code 170411, 88.02 km², 9 Villages)",
+    labelKm: "ឃុំសង្វើយ (កូដ ១៧០៤១១, ៨៨.០២ គ.ម², ៩ ភូមិ)",
     coords: "13.1830° N, 104.2429° E, Western Chi Kraeng",
     embed: "https://maps.google.com/maps?q=13.1830,104.2429&t=&z=13&ie=UTF8&iwloc=&output=embed",
     external: "https://www.google.com/maps/search/?api=1&query=13.1830,104.2429"
@@ -1847,8 +1869,8 @@ export const MAP_PINS = {
     group: "communes",
     tabEn: "Spean Tnaot",
     tabKm: "ឃុំស្ពានត្នោត",
-    labelEn: "Spean Tnaot Commune (Code 170412, 15 Villages)",
-    labelKm: "ឃុំស្ពានត្នោត (កូដ ១៧០៤១២, ១៥ ភូមិ)",
+    labelEn: "Spean Tnaot Commune (Code 170412, 194.24 km², 15 Villages)",
+    labelKm: "ឃុំស្ពានត្នោត (កូដ ១៧០៤១២, ១៩៤.២៤ គ.ម², ១៥ ភូមិ)",
     coords: "13.0743° N, 104.3672° E, Southeastern Chi Kraeng",
     embed: "https://maps.google.com/maps?q=13.0743,104.3672&t=&z=13&ie=UTF8&iwloc=&output=embed",
     external: "https://www.google.com/maps/search/?api=1&query=13.0743,104.3672"

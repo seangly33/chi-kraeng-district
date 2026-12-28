@@ -4,8 +4,8 @@
  * 3-column directory with Prev/Next commune switching and a verified Google Map jump.
  */
 
-import { UI_TEXT, DISTRICT_COMMUNES } from "../data/content.js?v=28";
-import { COMMUNE_VILLAGES } from "../data/villages.js?v=28";
+import { UI_TEXT, DISTRICT_COMMUNES } from "../data/content.js?v=29";
+import { COMMUNE_VILLAGES } from "../data/villages.js?v=29";
 
 const KHMER_DIGITS = ["០", "១", "២", "៣", "៤", "៥", "៦", "៧", "៨", "៩"];
 
@@ -51,9 +51,18 @@ export function createCommuneModal({ getLang, onLocateOnMap }) {
       titleEl.textContent = lang === "km" ? `ឃុំ${copy.name}` : `${copy.name} Commune`;
     }
     if (countEl) {
-      countEl.textContent = dict.villagesListHeading
+      const listLabel = dict.villagesListHeading
         .replace("{n}", countStr)
         .replace("{commune}", copy.name);
+      if (typeof commune.areaKm2 === "number") {
+        const areaStr = formatNum(commune.areaKm2.toFixed(2), lang);
+        countEl.textContent =
+          lang === "km"
+            ? `ផ្ទៃដី ${areaStr} គ.ម², ${listLabel}`
+            : `${areaStr} km², ${listLabel}`;
+      } else {
+        countEl.textContent = listLabel;
+      }
     }
     if (descEl) descEl.textContent = copy.desc;
 

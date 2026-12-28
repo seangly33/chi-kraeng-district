@@ -5,9 +5,9 @@
  * district 2D & Google maps, mobile drawer & lightbox.
  */
 
-import { GALLERY_ITEMS, PLACES } from "../data/content.js?v=28";
-import { getInitialLang, applyLanguage } from "./i18n.js?v=28";
-import { getInitialTheme, applyTheme } from "./theme.js?v=28";
+import { GALLERY_ITEMS, PLACES } from "../data/content.js?v=29";
+import { getInitialLang, applyLanguage } from "./i18n.js?v=29";
+import { getInitialTheme, applyTheme } from "./theme.js?v=29";
 import {
   renderDistrictOverview,
   renderPlaces,
@@ -19,11 +19,11 @@ import {
   renderDistrictMapScale,
   renderMapTabs,
   updateMapIframe
-} from "./renderers.js?v=28";
-import { createLightbox } from "./lightbox.js?v=28";
-import { createWeatherWidget } from "./weather.js?v=28";
-import { createExplorerSearch } from "./search.js?v=28";
-import { createCommuneModal } from "./communeModal.js?v=28";
+} from "./renderers.js?v=29";
+import { createLightbox } from "./lightbox.js?v=29";
+import { createWeatherWidget } from "./weather.js?v=29";
+import { createExplorerSearch } from "./search.js?v=29";
+import { createCommuneModal } from "./communeModal.js?v=29";
 
 const initialParams = new URLSearchParams(window.location.search);
 
@@ -270,6 +270,15 @@ function initInteractions() {
     });
   }
 
+  const communeAreaRank = document.getElementById("communeAreaRank");
+  if (communeAreaRank) {
+    communeAreaRank.addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-commune-villages]");
+      if (!btn) return;
+      communeModal.open(btn.dataset.communeVillages);
+    });
+  }
+
   // Schools level filter
   document.querySelectorAll("[data-school-filter]").forEach((btn) => {
     btn.addEventListener("click", () => {
@@ -404,11 +413,11 @@ function initInteractions() {
         src: "https://commons.wikimedia.org/wiki/Special:FilePath/1704_Chi_Kraeng_District.svg",
         en: {
           title: "Official Chi Kraeng District Boundary Map (Code 1704)",
-          loc: "2,315 km², 12 Communes & 155 Villages (NCDD / Wikimedia Commons)"
+          loc: "Approx. 2,379.09 km², 12 Communes & 155 Villages (UN OCHA / NCDD / Wikimedia Commons)"
         },
         km: {
           title: "ផែនទីព្រំប្រទល់រដ្ឋបាលផ្លូវការនៃស្រុកជីក្រែង (កូដ ១៧០៤)",
-          loc: "ផ្ទៃដី ២,៣១៥ គ.ម² មាន ១២ ឃុំ និង ១៥៥ ភូមិ (NCDD / Wikimedia Commons)"
+          loc: "ផ្ទៃដីប្រមាណ ២,៣៧៩.០៩ គ.ម² មាន ១២ ឃុំ និង ១៥៥ ភូមិ (UN OCHA / NCDD / Wikimedia Commons)"
         }
       }
     ];

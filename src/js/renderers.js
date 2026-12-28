@@ -18,8 +18,8 @@ import {
   GALLERY_ITEMS,
   MUST_TRY_FOODS,
   MAP_PINS
-} from "../data/content.js?v=28";
-import { COMMUNE_VILLAGES } from "../data/villages.js?v=28";
+} from "../data/content.js?v=29";
+import { COMMUNE_VILLAGES } from "../data/villages.js?v=29";
 
 const KHMER_DIGITS = ["០", "១", "២", "៣", "៤", "៥", "៦", "៧", "៨", "៩"];
 
@@ -375,6 +375,7 @@ export function renderFoods(state) {
 
 export function renderDistrictMapScale(state) {
   const { lang } = state;
+  const dict = UI_TEXT[lang];
 
   const bordersGrid = document.getElementById("districtBordersGrid");
   if (bordersGrid) {
@@ -390,6 +391,41 @@ export function renderDistrictMapScale(state) {
         </div>
       `;
     }).join("");
+  }
+
+  const areaRankEl = document.getElementById("communeAreaRank");
+  if (areaRankEl) {
+    const ranked = [...DISTRICT_COMMUNES].sort((a, b) => (b.areaKm2 || 0) - (a.areaKm2 || 0));
+    const maxArea = ranked[0]?.areaKm2 || 1;
+    areaRankEl.innerHTML = ranked
+      .map((c, idx) => {
+        const copy = c[lang];
+        const villageCount = COMMUNE_VILLAGES[c.id]?.villages?.length || 0;
+        const rankStr = formatNum(String(idx + 1).padStart(2, "0"), lang);
+        const areaStr = formatNum((c.areaKm2 || 0).toFixed(2), lang);
+        const countStr = formatNum(villageCount, lang);
+        const meta = dict.communeAreaMeta.replace("{area}", areaStr).replace("{n}", countStr);
+        const pct = Math.max(5.5, ((c.areaKm2 || 0) / maxArea) * 100).toFixed(1);
+        const titleText = lang === "km" ? `ឃុំ${copy.name}` : copy.name;
+
+        return `
+          <li>
+            <button type="button" class="commune-area-item" data-commune-villages="${c.id}">
+              <div class="commune-area-top">
+                <span class="commune-area-label">
+                  <span class="commune-area-rank">${rankStr}</span>
+                  <strong class="commune-area-name">${titleText}</strong>
+                </span>
+                <span class="commune-area-meta">${meta}</span>
+              </div>
+              <div class="commune-area-track" aria-hidden="true">
+                <span class="commune-area-fill" style="--area-pct:${pct}%"></span>
+              </div>
+            </button>
+          </li>
+        `;
+      })
+      .join("");
   }
 
   const zonesWrap = document.getElementById("districtZonesWrap");

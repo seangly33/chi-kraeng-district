@@ -3,7 +3,7 @@
  * Syncs <html lang>, localStorage, URL query (?lang=km), [data-i18n], placeholders, and aria-labels.
  */
 
-import { UI_TEXT } from "../data/content.js?v=28";
+import { UI_TEXT } from "../data/content.js?v=29";
 
 const STORAGE_KEY = "kampong_kdei_lang";
 

@@ -12,8 +12,8 @@ import {
   ACTIVITIES,
   DINING_SPOTS,
   MUST_TRY_FOODS
-} from "../data/content.js?v=28";
-import { COMMUNE_VILLAGES } from "../data/villages.js?v=28";
+} from "../data/content.js?v=29";
+import { COMMUNE_VILLAGES } from "../data/villages.js?v=29";
 
 function buildSearchIndex() {
   const entries = [];
