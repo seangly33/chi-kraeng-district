@@ -12,8 +12,8 @@ import {
   ACTIVITIES,
   DINING_SPOTS,
   MUST_TRY_FOODS
-} from "../data/content.js?v=30";
-import { COMMUNE_VILLAGES } from "../data/villages.js?v=30";
+} from "../data/content.js?v=31";
+import { COMMUNE_VILLAGES } from "../data/villages.js?v=31";
 
 const KHMER_DIGITS = ["០", "១", "២", "៣", "៤", "៥", "៦", "៧", "៨", "៩"];
 

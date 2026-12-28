@@ -5,9 +5,9 @@
  * district 2D & Google maps, mobile drawer & lightbox.
  */
 
-import { GALLERY_ITEMS, PLACES } from "../data/content.js?v=30";
-import { getInitialLang, applyLanguage } from "./i18n.js?v=30";
-import { getInitialTheme, applyTheme } from "./theme.js?v=30";
+import { GALLERY_ITEMS, PLACES } from "../data/content.js?v=31";
+import { getInitialLang, applyLanguage } from "./i18n.js?v=31";
+import { getInitialTheme, applyTheme } from "./theme.js?v=31";
 import {
   renderDistrictOverview,
   renderPlaces,
@@ -19,11 +19,12 @@ import {
   renderDistrictMapScale,
   renderMapTabs,
   updateMapIframe
-} from "./renderers.js?v=30";
-import { createLightbox } from "./lightbox.js?v=30";
-import { createWeatherWidget } from "./weather.js?v=30";
-import { createExplorerSearch } from "./search.js?v=30";
-import { createCommuneModal } from "./communeModal.js?v=30";
+} from "./renderers.js?v=31";
+import { createLightbox } from "./lightbox.js?v=31";
+import { createWeatherWidget } from "./weather.js?v=31";
+import { createExplorerSearch } from "./search.js?v=31";
+import { createCommuneModal } from "./communeModal.js?v=31";
+import { createCommuneMap2D } from "./communeMap2d.js?v=31";
 
 const initialParams = new URLSearchParams(window.location.search);
 
@@ -43,6 +44,15 @@ const lightbox = createLightbox(() => state.lang);
 const weather = createWeatherWidget(() => state.lang);
 const communeModal = createCommuneModal({
   getLang: () => state.lang,
+  onLocateOnMap: (pinKey) => {
+    jumpToMap(pinKey);
+  }
+});
+const communeMap2d = createCommuneMap2D({
+  getLang: () => state.lang,
+  onOpenVillages: (communeId) => {
+    communeModal.open(communeId);
+  },
   onLocateOnMap: (pinKey) => {
     jumpToMap(pinKey);
   }
@@ -135,6 +145,7 @@ function renderAll(reloadMap = false) {
   renderGallery(state);
   renderFoods(state);
   renderDistrictMapScale(state);
+  communeMap2d.render();
   renderMapTabs(state);
   updateMapIframe(state, reloadMap);
   syncFilterButtons();
@@ -275,7 +286,9 @@ function initInteractions() {
     communeAreaRank.addEventListener("click", (e) => {
       const btn = e.target.closest("[data-commune-villages]");
       if (!btn) return;
-      communeModal.open(btn.dataset.communeVillages);
+      const cid = btn.dataset.communeVillages;
+      communeMap2d.select(cid);
+      communeModal.open(cid);
     });
   }
 

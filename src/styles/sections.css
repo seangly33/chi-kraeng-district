@@ -1909,7 +1909,389 @@ html[lang="km"] .lb-btn {
   font-weight: 500;
 }
 
-/* 7. REAL LIVE GOOGLE MAP, OFFICIAL BOUNDARY MAP, DISTRICT SIZE & BORDERS */
+/* 7. REAL LIVE GOOGLE MAP, 2D COMMUNE SIZE MAP, OFFICIAL BOUNDARY MAP, SIZE & BORDERS */
+.commune-map2d-band {
+  margin-top: var(--space-10);
+  padding: var(--space-8) 0 var(--space-2);
+  border-top: 1px solid var(--color-hairline);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.commune-map2d-head {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.commune-map2d-head h3 {
+  margin: 0;
+  font-size: clamp(1.45rem, 2.3vw, 1.85rem);
+  font-weight: 600;
+  color: var(--color-ink);
+}
+
+.commune-map2d-head p {
+  margin: 0;
+  max-width: 72ch;
+  font-size: var(--text-body);
+  color: var(--color-ink-secondary);
+}
+
+.commune-map2d-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.28fr) minmax(0, 0.82fr);
+  gap: var(--space-8);
+  align-items: start;
+}
+
+.commune-map2d-stage {
+  background: var(--color-surface);
+  color: var(--color-ink);
+  border: 1px solid var(--color-hairline);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.commune-map2d-svg-wrap {
+  padding: var(--space-4);
+  background: var(--color-surface-tint);
+}
+
+.map2d-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 620px;
+}
+
+.map2d-commune {
+  cursor: pointer;
+  outline: none;
+}
+
+.map2d-shape {
+  stroke: var(--color-choro-stroke);
+  stroke-width: 1.6;
+  stroke-linejoin: round;
+  transition: opacity var(--dur-fast) var(--ease-out);
+}
+
+.map2d-commune[data-size-tier="1"] .map2d-shape { fill: var(--color-choro-1); }
+.map2d-commune[data-size-tier="2"] .map2d-shape { fill: var(--color-choro-2); }
+.map2d-commune[data-size-tier="3"] .map2d-shape { fill: var(--color-choro-3); }
+.map2d-commune[data-size-tier="4"] .map2d-shape { fill: var(--color-choro-4); }
+.map2d-commune[data-size-tier="5"] .map2d-shape { fill: var(--color-choro-5); }
+
+.map2d-commune:hover .map2d-shape {
+  opacity: 0.86;
+  stroke: var(--color-ink);
+  stroke-width: 2.2;
+}
+
+.map2d-commune:focus-visible .map2d-shape {
+  stroke: var(--color-ink);
+  stroke-width: 3;
+}
+
+.map2d-commune.is-active .map2d-shape {
+  fill: var(--color-choro-active);
+  stroke: var(--color-ink);
+  stroke-width: 2.4;
+}
+
+.map2d-lbl-name,
+.map2d-lbl-area {
+  text-anchor: middle;
+  font-family: var(--font-sans);
+  paint-order: stroke;
+  stroke-linejoin: round;
+}
+
+.map2d-lbl-name {
+  font-size: 11.5px;
+  font-weight: 700;
+  fill: var(--color-ink);
+  stroke: var(--color-choro-halo-light);
+  stroke-width: 3.4px;
+}
+
+.map2d-lbl-area {
+  font-size: 10.5px;
+  font-weight: 600;
+  fill: var(--color-ink-secondary);
+  stroke: var(--color-choro-halo-light);
+  stroke-width: 3px;
+  font-variant-numeric: tabular-nums;
+}
+
+.map2d-label-group[data-size-tier="4"] .map2d-lbl-name,
+.map2d-label-group[data-size-tier="5"] .map2d-lbl-name,
+.map2d-label-group.is-active .map2d-lbl-name {
+  fill: var(--color-hero-ink);
+  stroke: var(--color-choro-halo-dark);
+}
+
+.map2d-label-group[data-size-tier="4"] .map2d-lbl-area,
+.map2d-label-group[data-size-tier="5"] .map2d-lbl-area,
+.map2d-label-group.is-active .map2d-lbl-area {
+  fill: var(--color-hero-ink-muted);
+  stroke: var(--color-choro-halo-dark);
+}
+
+.map2d-callout {
+  cursor: pointer;
+}
+
+.map2d-leader-line {
+  fill: none;
+  stroke: var(--color-accent-dark);
+  stroke-width: 1.6;
+  stroke-dasharray: 3 3;
+}
+
+.map2d-capital-dot {
+  fill: var(--color-accent);
+  stroke: var(--color-choro-stroke);
+  stroke-width: 1.8;
+}
+
+.map2d-bridge-dot {
+  fill: var(--color-hero-ink);
+  stroke: var(--color-accent-dark);
+  stroke-width: 1.6;
+}
+
+.map2d-callout-name {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 700;
+  fill: var(--color-ink);
+  paint-order: stroke;
+  stroke: var(--color-choro-halo-light);
+  stroke-width: 3px;
+}
+
+.map2d-callout-area {
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-weight: 600;
+  fill: var(--color-accent-dark);
+  font-variant-numeric: tabular-nums;
+}
+
+.map2d-compass-arrow {
+  fill: var(--color-ink);
+}
+
+.map2d-compass-n {
+  text-anchor: middle;
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 700;
+  fill: var(--color-ink);
+}
+
+.map2d-scale-dark {
+  fill: var(--color-ink);
+}
+
+.map2d-scale-light {
+  fill: var(--color-surface);
+  stroke: var(--color-ink);
+  stroke-width: 1;
+}
+
+.map2d-scale-txt {
+  text-anchor: middle;
+  font-family: var(--font-sans);
+  font-size: 10.5px;
+  font-weight: 600;
+  fill: var(--color-ink-secondary);
+  font-variant-numeric: tabular-nums;
+}
+
+.commune-map2d-bar {
+  padding: var(--space-4) var(--space-5);
+  border-top: 1px solid var(--color-hairline);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.map2d-legend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.map2d-legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--color-ink-secondary);
+  font-variant-numeric: tabular-nums;
+}
+
+.map2d-swatch {
+  width: 14px;
+  height: 14px;
+  border-radius: var(--radius-xs);
+  border: 1px solid var(--color-hairline);
+}
+
+.map2d-swatch--t1 { background: var(--color-choro-1); }
+.map2d-swatch--t2 { background: var(--color-choro-2); }
+.map2d-swatch--t3 { background: var(--color-choro-3); }
+.map2d-swatch--t4 { background: var(--color-choro-4); }
+.map2d-swatch--t5 { background: var(--color-choro-5); }
+
+.map2d-source-tag {
+  font-size: 0.78rem;
+  color: var(--color-ink-muted);
+}
+
+.commune-map2d-inspector {
+  background: var(--color-surface);
+  color: var(--color-ink);
+  border: 1px solid var(--color-hairline);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  padding: var(--space-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.map2d-ins-head {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.map2d-ins-badges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+.map2d-ins-rank {
+  font-size: var(--text-meta);
+  font-weight: 700;
+  color: var(--color-accent-dark);
+}
+
+.map2d-ins-code {
+  font-size: var(--text-meta);
+  font-weight: 600;
+  color: var(--color-ink-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.map2d-ins-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.35rem, 2vw, 1.65rem);
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--color-ink);
+}
+
+html[lang="km"] .map2d-ins-title {
+  line-height: 1.55;
+}
+
+.map2d-ins-khmer {
+  font-family: var(--font-khmer);
+  font-size: var(--text-small);
+  font-weight: 600;
+  line-height: 1.65;
+  color: var(--color-primary);
+}
+
+.map2d-ins-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-3);
+  padding: var(--space-4) 0;
+  border-top: 1px solid var(--color-hairline);
+  border-bottom: 1px solid var(--color-hairline);
+}
+
+.map2d-metric {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.map2d-metric-label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--color-ink-muted);
+}
+
+.map2d-metric-val {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  font-variant-numeric: tabular-nums;
+}
+
+.map2d-ins-bar-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.map2d-ins-bar-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-2);
+  font-size: 0.8rem;
+  color: var(--color-ink-secondary);
+  font-variant-numeric: tabular-nums;
+}
+
+.map2d-ins-track {
+  height: 8px;
+  border-radius: var(--radius-xs);
+  background: var(--color-hairline);
+  overflow: hidden;
+}
+
+.map2d-ins-fill {
+  display: block;
+  height: 100%;
+  width: var(--area-pct, 10%);
+  border-radius: var(--radius-xs);
+  background: var(--color-primary);
+}
+
+.map2d-ins-desc {
+  margin: 0;
+  font-size: var(--text-small);
+  color: var(--color-ink-secondary);
+}
+
+.map2d-ins-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
 .district-scale-band {
   margin-top: var(--space-10);
   padding: var(--space-8) 0 var(--space-4);
@@ -2442,6 +2824,7 @@ html[lang="km"] .closing-quote p {
   .story-grid,
   .bento-showcase,
   .activities-editorial,
+  .commune-map2d-grid,
   .official-map-layout,
   .map-layout {
     grid-template-columns: minmax(0, 1fr);
@@ -2621,6 +3004,16 @@ html[lang="km"] .closing-quote p {
   }
 
   .bento-footer-actions {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .map2d-ins-metrics {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-3);
+  }
+
+  .map2d-ins-actions {
     display: grid;
     grid-template-columns: minmax(0, 1fr);
   }

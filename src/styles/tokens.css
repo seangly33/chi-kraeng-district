@@ -44,6 +44,17 @@
   --color-lightbox-btn-hover: rgba(246, 244, 238, 0.26);
   --color-map-paper: #f8f5ee;
 
+  /* 2D Real Commune Size Choropleth Tokens (Light Heritage Paper) */
+  --color-choro-1: #e4eadb;
+  --color-choro-2: #c6d9be;
+  --color-choro-3: #96bc95;
+  --color-choro-4: #5a8f67;
+  --color-choro-5: #2c6343;
+  --color-choro-stroke: #faf7f1;
+  --color-choro-active: #a86438;
+  --color-choro-halo-light: rgba(250, 247, 241, 0.92);
+  --color-choro-halo-dark: rgba(18, 34, 24, 0.85);
+
   /* Photographic Hero & Dark-Band Scrims (Classic Spean Praptos Banner Look in Both Modes) */
   --color-hero-bg: #16221a;
   --color-hero-ink: #f7f5ef;
@@ -171,6 +182,17 @@ html[data-theme="dark"] {
   --color-body-scrim-mid: rgba(20, 31, 24, 0.94);
   --color-body-scrim-bot: rgba(16, 24, 19, 0.96);
   --color-section-tint-bg: rgba(22, 34, 27, 0.88);
+
+  /* 2D Real Commune Size Choropleth Tokens (Deep Forest Dark) */
+  --color-choro-1: #203126;
+  --color-choro-2: #284231;
+  --color-choro-3: #335c41;
+  --color-choro-4: #3f7852;
+  --color-choro-5: #529968;
+  --color-choro-stroke: #101813;
+  --color-choro-active: #c8864b;
+  --color-choro-halo-light: rgba(16, 24, 19, 0.9);
+  --color-choro-halo-dark: rgba(12, 20, 15, 0.92);
 
   --shadow-xs: 0 1px 3px rgba(0, 0, 0, 0.28);
   --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.28);

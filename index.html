@@ -9,10 +9,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Battambang:wght@400;700&family=Inter:wght@400;500;600;700&family=Lora:wght@500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="src/styles/tokens.css?v=30" />
-  <link rel="stylesheet" href="src/styles/base.css?v=30" />
-  <link rel="stylesheet" href="src/styles/header.css?v=30" />
-  <link rel="stylesheet" href="src/styles/sections.css?v=30" />
+  <link rel="stylesheet" href="src/styles/tokens.css?v=31" />
+  <link rel="stylesheet" href="src/styles/base.css?v=31" />
+  <link rel="stylesheet" href="src/styles/header.css?v=31" />
+  <link rel="stylesheet" href="src/styles/sections.css?v=31" />
 </head>
 <body>
   <a class="skip-link" href="#main-content" data-i18n="skipLink">Skip to main content</a>
@@ -509,6 +509,28 @@
           </aside>
         </div>
 
+        <!-- Interactive 2D Commune Size Map (Exact UN OCHA / geoBoundaries Polygons) -->
+        <div class="commune-map2d-band" id="communeSizeMapBand">
+          <div class="commune-map2d-head">
+            <h3 data-i18n="map2dTitle">2D Commune Size Map of Chi Kraeng District</h3>
+            <p data-i18n="map2dSubtitle">
+              Real administrative boundaries for all 12 communes shaded by official 2025 area (555.73 km² Khvav down to 31.47 km² Kampong Kdei). Click any commune on the map to inspect its size and villages.
+            </p>
+          </div>
+
+          <div class="commune-map2d-grid">
+            <div class="commune-map2d-stage">
+              <div class="commune-map2d-svg-wrap" id="communeMap2dSvgWrap"></div>
+              <div class="commune-map2d-bar">
+                <div class="map2d-legend" id="communeMap2dLegend" aria-label="Commune area size legend"></div>
+                <span class="map2d-source-tag" data-i18n="map2dSource">Boundaries: UN OCHA / geoBoundaries ADM3 (CC BY 4.0)</span>
+              </div>
+            </div>
+
+            <aside class="commune-map2d-inspector" id="communeMap2dInspector" aria-live="polite" aria-label="Selected commune size details"></aside>
+          </div>
+        </div>
+
         <!-- Official Administrative Boundary Map, District Size & Borders -->
         <div class="district-scale-band">
           <div class="official-map-layout">
@@ -678,6 +700,6 @@
     </div>
   </div>
 
-  <script type="module" src="src/js/main.js?v=30"></script>
+  <script type="module" src="src/js/main.js?v=31"></script>
 </body>
 </html>
