@@ -9,10 +9,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Battambang:wght@400;700&family=Inter:wght@400;500;600;700&family=Lora:wght@500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="src/styles/tokens.css?v=29" />
-  <link rel="stylesheet" href="src/styles/base.css?v=29" />
-  <link rel="stylesheet" href="src/styles/header.css?v=29" />
-  <link rel="stylesheet" href="src/styles/sections.css?v=29" />
+  <link rel="stylesheet" href="src/styles/tokens.css?v=30" />
+  <link rel="stylesheet" href="src/styles/base.css?v=30" />
+  <link rel="stylesheet" href="src/styles/header.css?v=30" />
+  <link rel="stylesheet" href="src/styles/sections.css?v=30" />
 </head>
 <body>
   <a class="skip-link" href="#main-content" data-i18n="skipLink">Skip to main content</a>
@@ -615,7 +615,23 @@
       </div>
       <div class="commune-modal-body" id="communeModalBody">
         <p class="commune-modal-desc" id="communeModalDesc"></p>
+        <div class="commune-modal-filter">
+          <label for="communeModalSearch" class="sr-only" data-i18n="communeModalSearchLabel">Filter villages in this commune</label>
+          <input
+            type="search"
+            id="communeModalSearch"
+            name="communeModalSearch"
+            class="field-input commune-modal-input"
+            autocomplete="off"
+            data-i18n-placeholder="communeModalSearchPlaceholder"
+            placeholder="Filter villages by English name, Khmer name, or Gazetteer code…"
+          />
+        </div>
         <ol class="village-photo-grid" id="communeModalGrid"></ol>
+        <p class="commune-modal-empty" id="communeModalEmpty" hidden></p>
+        <p class="commune-modal-source" id="communeModalSource" data-i18n="communeModalSource">
+          Official village names and 8-digit administrative codes from Cambodia Gazetteer 2023 (NCDD / NIS) and 2025 Inter-Ministerial Prakas.
+        </p>
       </div>
     </div>
   </div>
@@ -662,6 +678,6 @@
     </div>
   </div>
 
-  <script type="module" src="src/js/main.js?v=29"></script>
+  <script type="module" src="src/js/main.js?v=30"></script>
 </body>
 </html>

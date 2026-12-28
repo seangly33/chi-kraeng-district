@@ -12,8 +12,20 @@ import {
   ACTIVITIES,
   DINING_SPOTS,
   MUST_TRY_FOODS
-} from "../data/content.js?v=29";
-import { COMMUNE_VILLAGES } from "../data/villages.js?v=29";
+} from "../data/content.js?v=30";
+import { COMMUNE_VILLAGES } from "../data/villages.js?v=30";
+
+const KHMER_DIGITS = ["០", "១", "២", "៣", "៤", "៥", "៦", "៧", "៨", "៩"];
+
+function formatNum(value, lang) {
+  const str = String(value);
+  if (lang !== "km") return str;
+  return str.replace(/\d/g, (d) => KHMER_DIGITS[Number(d)]);
+}
+
+function toAsciiDigits(str) {
+  return str.replace(/[០-៩]/g, (ch) => String(KHMER_DIGITS.indexOf(ch)));
+}
 
 function buildSearchIndex() {
   const entries = [];
@@ -36,6 +48,9 @@ function buildSearchIndex() {
   DISTRICT_COMMUNES.forEach((c) => {
     const vData = COMMUNE_VILLAGES[c.id];
     const villages = vData ? vData.villages : [];
+    const cCode = vData ? vData.code : "";
+    const areaEn = typeof c.areaKm2 === "number" ? `${c.areaKm2.toFixed(2)} km²` : "";
+    const areaKm = typeof c.areaKm2 === "number" ? `${formatNum(c.areaKm2.toFixed(2), "km")} គ.ម²` : "";
 
     entries.push({
       tripKey: null,
@@ -45,24 +60,30 @@ function buildSearchIndex() {
       kmCat: "ឃុំ",
       enTitle: `${c.en.name} (${c.en.khmer})`,
       kmTitle: `ឃុំ${c.km.name}`,
-      enSub: `${c.en.role}, ${villages.length} villages`,
-      kmSub: `${c.km.role}`,
-      haystack: `${c.en.name} ${c.en.khmer} ${c.en.role} ${c.en.desc} ${c.km.name} ${c.km.role} ${c.km.desc}`.toLowerCase()
+      enSub: `${cCode ? `Code ${cCode}, ` : ""}${c.en.role}`,
+      kmSub: `${cCode ? `កូដ ${formatNum(cCode, "km")}, ` : ""}${c.km.role}`,
+      haystack: `${c.en.name} ${c.en.khmer} ${c.en.role} ${c.en.desc} ${c.km.name} ${c.km.role} ${c.km.desc} ${cCode}`.toLowerCase()
     });
 
     villages.forEach((v, vIdx) => {
+      const codeEn = v.code ? `Code ${v.code}, ` : "";
+      const codeKm = v.code ? `កូដ ${formatNum(v.code, "km")}, ` : "";
+      const noteEn = v.noteEn ? `, ${v.noteEn}` : "";
+      const noteKm = v.noteKm ? `, ${v.noteKm}` : "";
+
       entries.push({
         tripKey: null,
         section: `#commune-${c.id}`,
         communeId: c.id,
+        villageCode: v.code || null,
         villageIdx: vIdx,
         enCat: "Village",
         kmCat: "ភូមិ",
         enTitle: `${v.en} (${v.km})`,
         kmTitle: `ភូមិ${v.km}`,
-        enSub: `${c.en.name} Commune`,
-        kmSub: `ឃុំ${c.km.name}`,
-        haystack: `${v.en} ${v.km} ភូមិ${v.km} ${c.en.name} ${c.km.name}`.toLowerCase()
+        enSub: `${codeEn}${c.en.name} Commune${areaEn ? ` (${areaEn})` : ""}${noteEn}`,
+        kmSub: `${codeKm}ឃុំ${c.km.name}${areaKm ? ` (${areaKm})` : ""}${noteKm}`,
+        haystack: `${v.en} ${v.km} ភូមិ${v.km} ${v.code || ""} ${v.noteEn || ""} ${v.noteKm || ""} ${c.en.name} ${c.km.name} ${cCode}`.toLowerCase()
       });
     });
   });
@@ -138,7 +159,7 @@ export function createExplorerSearch({ getLang, onSelectPlace, onSelectCommune, 
     if (!input || !resultsEl || !statusEl) return;
     const lang = getLang();
     const dict = UI_TEXT[lang];
-    const query = input.value.trim().toLowerCase();
+    const query = toAsciiDigits(input.value.trim().toLowerCase());
 
     if (clearBtn) clearBtn.hidden = query.length === 0;
 
@@ -201,7 +222,7 @@ export function createExplorerSearch({ getLang, onSelectPlace, onSelectCommune, 
         if (item.placeId && onSelectPlace) onSelectPlace(item.placeId);
         if (item.communeId && onSelectCommune) {
           e.preventDefault();
-          onSelectCommune(item.communeId);
+          onSelectCommune(item.communeId, item.villageCode || null);
         }
         if (item.schoolId && onSelectSchool) {
           e.preventDefault();

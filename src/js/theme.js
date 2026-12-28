@@ -3,7 +3,7 @@
  * Persists preference in localStorage and syncs <html data-theme> and theme-color meta.
  */
 
-import { UI_TEXT } from "../data/content.js?v=29";
+import { UI_TEXT } from "../data/content.js?v=30";
 
 const STORAGE_KEY = "chi_kraeng_theme";
 const THEME_COLORS = {

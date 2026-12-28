@@ -5,9 +5,9 @@
  * district 2D & Google maps, mobile drawer & lightbox.
  */
 
-import { GALLERY_ITEMS, PLACES } from "../data/content.js?v=29";
-import { getInitialLang, applyLanguage } from "./i18n.js?v=29";
-import { getInitialTheme, applyTheme } from "./theme.js?v=29";
+import { GALLERY_ITEMS, PLACES } from "../data/content.js?v=30";
+import { getInitialLang, applyLanguage } from "./i18n.js?v=30";
+import { getInitialTheme, applyTheme } from "./theme.js?v=30";
 import {
   renderDistrictOverview,
   renderPlaces,
@@ -19,11 +19,11 @@ import {
   renderDistrictMapScale,
   renderMapTabs,
   updateMapIframe
-} from "./renderers.js?v=29";
-import { createLightbox } from "./lightbox.js?v=29";
-import { createWeatherWidget } from "./weather.js?v=29";
-import { createExplorerSearch } from "./search.js?v=29";
-import { createCommuneModal } from "./communeModal.js?v=29";
+} from "./renderers.js?v=30";
+import { createLightbox } from "./lightbox.js?v=30";
+import { createWeatherWidget } from "./weather.js?v=30";
+import { createExplorerSearch } from "./search.js?v=30";
+import { createCommuneModal } from "./communeModal.js?v=30";
 
 const initialParams = new URLSearchParams(window.location.search);
 
@@ -77,11 +77,11 @@ const search = createExplorerSearch({
     state.activePlaceId = placeId;
     renderPlaces(state);
   },
-  onSelectCommune: (communeId) => {
+  onSelectCommune: (communeId, villageCode = null) => {
     state.communeFilter = "all";
     syncFilterButtons();
     renderDistrictOverview(state);
-    communeModal.open(communeId);
+    communeModal.open(communeId, villageCode);
   },
   onSelectSchool: (schoolId) => {
     state.schoolFilter = "all";

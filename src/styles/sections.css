@@ -759,10 +759,19 @@ html[lang="km"] .commune-map-link {
 }
 
 .commune-modal-desc {
-  margin: 0 0 var(--space-6);
+  margin: 0 0 var(--space-5);
   max-width: 68ch;
   font-size: var(--text-small);
   color: var(--color-ink-secondary);
+}
+
+.commune-modal-filter {
+  margin-bottom: var(--space-5);
+  max-width: 460px;
+}
+
+.commune-modal-input {
+  width: 100%;
 }
 
 .village-photo-grid {
@@ -779,9 +788,15 @@ html[lang="km"] .commune-map-link {
   grid-template-columns: 32px minmax(0, 1fr);
   align-items: baseline;
   gap: var(--space-2);
-  padding: var(--space-3) 0;
+  padding: var(--space-3) var(--space-2);
   border-bottom: 1px solid var(--color-hairline);
+  border-radius: var(--radius-xs);
   min-width: 0;
+}
+
+.village-dir-card.is-highlighted {
+  background: var(--color-primary-soft);
+  border-bottom-color: var(--color-primary);
 }
 
 .village-dir-names {
@@ -789,6 +804,37 @@ html[lang="km"] .commune-map-link {
   flex-direction: column;
   gap: var(--space-1);
   min-width: 0;
+}
+
+.village-code {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--color-ink-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.village-note {
+  font-size: var(--text-meta);
+  color: var(--color-accent-dark);
+  line-height: 1.5;
+}
+
+html[lang="km"] .village-note {
+  line-height: 1.7;
+}
+
+.commune-modal-empty {
+  margin: var(--space-5) 0 0;
+  font-size: var(--text-small);
+  color: var(--color-ink-muted);
+}
+
+.commune-modal-source {
+  margin: var(--space-6) 0 0;
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--color-hairline);
+  font-size: var(--text-meta);
+  color: var(--color-ink-muted);
 }
 
 .photo-zoom-pill {

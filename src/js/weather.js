@@ -3,7 +3,7 @@
  * Compact, unobtrusive live temperature & condition via Open-Meteo (free, no API key).
  */
 
-import { UI_TEXT } from "../data/content.js?v=29";
+import { UI_TEXT } from "../data/content.js?v=30";
 
 const WEATHER_URL =
   "https://api.open-meteo.com/v1/forecast?latitude=13.1267&longitude=104.3389&current=temperature_2m,relative_humidity_2m,weather_code,wind_speed_10m&timezone=Asia%2FBangkok";

@@ -86,6 +86,11 @@ export const UI_TEXT = {
     communeVillagesBtn: "View {n} villages",
     communeModalPrev: "Previous",
     communeModalNext: "Next",
+    communeModalSearchLabel: "Filter villages in this commune",
+    communeModalSearchPlaceholder: "Filter villages by name or Gazetteer code (e.g. 17040309)…",
+    communeModalEmpty: "No villages match that filter in this commune.",
+    communeModalSource: "Official village names and 8-digit administrative codes from Cambodia Gazetteer 2023 (NCDD / NIS) and 2025 Inter-Ministerial Prakas.",
+    villageCodePrefix: "Code",
     villagesListHeading: "All {n} villages in {commune}",
     seasonsHeading: "When to visit Chi Kraeng",
 
@@ -261,6 +266,11 @@ export const UI_TEXT = {
     communeVillagesBtn: "មើលភូមិទាំង {n}",
     communeModalPrev: "ឃុំមុន",
     communeModalNext: "ឃុំបន្ទាប់",
+    communeModalSearchLabel: "ស្វែងរកភូមិក្នុងឃុំនេះ",
+    communeModalSearchPlaceholder: "ស្វែងរកឈ្មោះភូមិ ឬលេខកូដភូមិ (ឧទាហរណ៍ 17040309)…",
+    communeModalEmpty: "រកមិនឃើញឈ្មោះភូមិដែលត្រូវគ្នាក្នុងឃុំនេះទេ។",
+    communeModalSource: "ប្រភព៖ ឈ្មោះ និងលេខកូដភូមិផ្លូវការ ៨ ខ្ទង់ ពី Gazetteer ២០២៣ (NCDD / NIS) និងប្រកាសអន្តរក្រសួងឆ្នាំ ២០២៥។",
+    villageCodePrefix: "កូដ",
     villagesListHeading: "ភូមិទាំង {n} ក្នុងឃុំ{commune}",
     seasonsHeading: "រដូវកាលល្អសម្រាប់ការមកលេងស្រុកជីក្រែង",
 
